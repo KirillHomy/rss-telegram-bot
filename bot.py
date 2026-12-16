@@ -49,7 +49,7 @@ MAX_TOKENS = int(os.environ.get("MAX_TOKENS") or 4000)
 MAX_POSTS_PER_RUN = int(os.environ.get("MAX_POSTS_PER_RUN") or 5)
 MAX_POSTS_PER_DAY = int(os.environ.get("MAX_POSTS_PER_DAY") or 40)
 MAX_AGE_HOURS = float(os.environ.get("MAX_AGE_HOURS") or 6)  # never post older news
-DEDUP_HOURS = 24  # compare with what was posted in this window
+DEDUP_HOURS = 36  # compare with what was posted in this window
 DRY_RUN = os.environ.get("DRY_RUN") == "1"  # print instead of sending to Telegram
 DRY_RUN_AI = os.environ.get("DRY_RUN_AI") == "1"  # in DRY_RUN, also call the AI
 
@@ -57,11 +57,17 @@ USER_TEMPLATE = (
     "Ось {text}. Видай мені одразу без зайвих слів готовий пост для телеграм каналу."
     "Джерело інформації ось {link} . Не додавай хештеги."
 )
-DEDUP_TEMPLATE = (
-    "\n\nЗа останню добу в каналі вже були пости на ці теми:\n{recent}\n"
-    "Якщо ця новість про ту саму подію, що й один з цих постів, і не додає суттєво нових фактів, "
-    "відповідай лише одним словом SKIP і більше нічого."
+DEDUP_SYSTEM = (
+    "Ти перевіряєш дублікати для новинного телеграм-каналу. Тобі дають нову новість (будь-якою мовою) "
+    "і список уже опублікованих постів. Дубль — це та сама подія або та сама заява, навіть якщо "
+    "про неї пише інше видання, іншою мовою, з іншим заголовком чи з дрібними уточненнями "
+    "(трохи інші цифри, нова цитата, інший ракурс). Не дубль — інша подія, або продовження історії "
+    "з суттєво новим фактом (наприклад, обмін завершився, з'явились офіційні підсумки, "
+    "нове рішення). Спільна загальна тема (саміт, вербування, ППО, обстріли) — ще не дубль: "
+    "дубль лише тоді, коли головний факт новини той самий (хто, що зробив, де). "
+    "Якщо сумніваєшся — NEW. Відповідай одним рядком: DUP <номер поста> або NEW."
 )
+DEDUP_USER = "Опубліковані пости:\n{recent}\n\nНова новість:\n{item}"
 
 # Mentions of Ukraine in English, Ukrainian, Russian, German, French, Spanish, Italian, Polish.
 UKRAINE_RE = re.compile(
@@ -70,9 +76,15 @@ UKRAINE_RE = re.compile(
 )
 
 # Podcasts, videos and opinion pieces are not news: skip them.
-SKIP_URL_PARTS = ("/audio/", "/video/", "/videos/", "/podcast", "/commentisfree/", "/opinion/", "/opinions/")
-SKIP_TAGS = {"opinion", "op-ed", "editorial", "comment", "video", "podcast", "podcasts", "meinung", "kommentar"}
-SKIP_TITLE_PARTS = ("the guardian view", "| editorial", "- the latest", "– the latest", "podcast")
+# Live blogs and daily digests retell news the channel already has: skip them too.
+SKIP_URL_PARTS = ("/audio/", "/video/", "/videos/", "/podcast", "/commentisfree/", "/opinion/", "/opinions/",
+                  "/live/", "/liveblog", "/live-", "/ticker")
+SKIP_TAGS = {"opinion", "op-ed", "editorial", "comment", "video", "podcast", "podcasts", "meinung", "kommentar",
+             "live", "liveblog"}
+SKIP_TITLE_PARTS = ("the guardian view", "| editorial", "- the latest", "– the latest", "podcast",
+                    "live:", "live updates", "as it happened", "en direct", "war latest", "liveblog",
+                    "live-ticker", "liveticker", "news-ticker", "– live", "- live",
+                    "war briefing", "war updates")
 
 CAPTION_LIMIT = 1024  # Telegram limit for photo captions
 MESSAGE_LIMIT = 4096
@@ -237,14 +249,9 @@ def ask_ai(model: str, system: str, user: str) -> requests.Response:
     )
 
 
-def rewrite(text: str, link: str, recent: list[dict]) -> str:
-    """Ukrainian post, or "SKIP" if the channel already covered this story."""
-    system = PROMPT_FILE.read_text(encoding="utf-8").replace("{link}", link)
-    user = USER_TEMPLATE.format(text=text, link=link)
-    if recent:
-        user += DEDUP_TEMPLATE.format(recent="\n".join(f"- {r['headline']}" for r in recent[-40:]))
+def chat(system: str, user: str, models: list[str]) -> str:
     errors = []
-    for model in [LLM_MODEL] + FALLBACK_MODELS:
+    for model in models:
         for attempt in range(3):
             r = ask_ai(model, system, user)
             if r.status_code >= 500 or (r.status_code == 429 and attempt < 2 and "day" not in r.text.lower()):
@@ -263,9 +270,55 @@ def rewrite(text: str, link: str, recent: list[dict]) -> str:
     raise RuntimeError("AI request failed: " + " | ".join(errors))
 
 
+def rewrite(text: str, link: str) -> str:
+    system = PROMPT_FILE.read_text(encoding="utf-8").replace("{link}", link)
+    return chat(system, USER_TEMPLATE.format(text=text, link=link), [LLM_MODEL] + FALLBACK_MODELS)
+
+
 def headline(post: str) -> str:
     first = next((line for line in post.splitlines() if line.strip()), post)
     return re.sub(r"[*_`]", "", first).strip()[:160]
+
+
+def summary(post: str) -> str:
+    """Headline + first paragraph of a post: enough for the duplicate check."""
+    lines = [l.strip() for l in post.splitlines() if l.strip() and not l.strip().startswith("🔗")]
+    return re.sub(r"[*_`]", "", " ".join(lines[:2]))[:400]
+
+
+# ---------- duplicates ----------
+
+WORD_RE = re.compile(r"[\w'’-]{4,}", re.U)
+
+
+def words(title: str) -> set[str]:
+    return {w.lower().strip("'’-") for w in WORD_RE.findall(title)}
+
+
+def similar_title(title: str, others: list[str]) -> str | None:
+    """Same story with (almost) the same title, e.g. one outlet in two feeds."""
+    a = words(title)
+    if len(a) < 3:
+        return None
+    for other in others:
+        b = words(other)
+        if b and len(a & b) / len(a | b) >= 0.6:
+            return other
+    return None
+
+
+def is_duplicate(text: str, posted: list[dict]) -> str | None:
+    """Asks the AI whether this news is already in the channel. Returns the matching post."""
+    if not posted:
+        return None
+    posted = posted[-40:]
+    listing = "\n".join(f"{i + 1}. {p.get('summary') or p['headline']}" for i, p in enumerate(posted))
+    answer = chat(DEDUP_SYSTEM, DEDUP_USER.format(recent=listing, item=text[:1500]),
+                  FALLBACK_MODELS[:1] + [LLM_MODEL] if FALLBACK_MODELS else [LLM_MODEL])
+    m = re.search(r"\bDUP\D*(\d+)", answer.upper())
+    if m and 1 <= int(m.group(1)) <= len(posted):
+        return posted[int(m.group(1)) - 1]["headline"]
+    return "?" if answer.upper().startswith("DUP") else None
 
 
 # ---------- Telegram ----------
@@ -364,20 +417,27 @@ def main() -> int:
         print(f"- {title[:90]}")
 
         try:
-            if DRY_RUN and not DRY_RUN_AI:
+            # 1) almost the same title as something already handled: no AI needed
+            same = similar_title(title, [r["src"] for r in recent if r.get("src")])
+            # 2) the AI compares with what the channel already posted
+            if not same and (not DRY_RUN or DRY_RUN_AI):
+                same = is_duplicate(text, [r for r in recent if r.get("posted")])
+            if same:
+                print(f"  skip: duplicate of «{same[:80]}»")
+                recent.append({"t": time.time(), "src": title, "headline": f"(dup) {title[:150]}",
+                               "posted": False})
+            elif DRY_RUN and not DRY_RUN_AI:
                 print(f"  image: {find_image(entry, html)}\n  text: {text[:200]!r}")
-                continue
-            post = rewrite(text, link, [r for r in recent if r.get("posted")])
-            if post.strip().strip(".").upper() == "SKIP":
-                print("  skip: already covered in the channel")
-                recent.append({"t": time.time(), "headline": f"(skip) {title[:150]}", "posted": False})
+                recent.append({"t": time.time(), "src": title, "headline": title, "posted": False})
             else:
+                post = rewrite(text, link)
                 image = find_image(entry, html)
                 if DRY_RUN:
                     print(f"  image: {image}\n  ---\n{post}\n  ---")
                 else:
                     publish(post, image)
-                recent.append({"t": time.time(), "headline": headline(post), "posted": True})
+                recent.append({"t": time.time(), "src": title, "headline": headline(post),
+                               "summary": summary(post), "posted": True})
                 posted += 1
         except Exception as e:  # keep the item unseen, retry next run
             print(f"  FAILED: {e}")
