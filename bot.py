@@ -69,6 +69,27 @@ def item_id(entry) -> str:
     return entry.get("link") or entry.get("id") or entry.get("title", "")
 
 
+# Podcasts, videos and opinion pieces are not news: skip them.
+SKIP_URL_PARTS = ("/audio/", "/video/", "/videos/", "/podcast", "/commentisfree/", "/opinion/")
+SKIP_TAGS = {"opinion", "op-ed", "editorial", "comment", "video", "podcast", "podcasts"}
+SKIP_TITLE_PARTS = ("the guardian view", "| editorial", "- the latest", "– the latest", "podcast")
+
+
+def skip_reason(entry) -> str | None:
+    link = entry.get("link", "").lower()
+    for part in SKIP_URL_PARTS:
+        if part in link:
+            return f"url {part}"
+    tags = {(t.get("term") or "").strip().lower() for t in entry.get("tags", [])}
+    if tags & SKIP_TAGS:
+        return f"tag {', '.join(sorted(tags & SKIP_TAGS))}"
+    title = entry.get("title", "").lower()
+    for part in SKIP_TITLE_PARTS:
+        if part in title:
+            return f"title '{part}'"
+    return None
+
+
 def item_time(entry) -> float | None:
     t = entry.get("published_parsed") or entry.get("updated_parsed")
     return calendar.timegm(t) if t else None
@@ -216,9 +237,16 @@ def main() -> int:
     seen_set = set(seen)
 
     now = time.time()
-    new, skipped_old = [], 0
+    new, skipped_old, skipped_type = [], 0, 0
     for e in entries:
         if item_id(e) in seen_set:
+            continue
+        reason = skip_reason(e)
+        if reason:
+            print(f"  skip ({reason}): {e.get('title', '')[:80]}")
+            seen.append(item_id(e))
+            seen_set.add(item_id(e))
+            skipped_type += 1
             continue
         t = item_time(e)
         if t and now - t > MAX_AGE_HOURS * 3600:
@@ -228,9 +256,10 @@ def main() -> int:
         seen_set.add(item_id(e))
         new.append(e)
     new.sort(key=lambda e: item_time(e) or now)  # oldest first
-    if skipped_old and not DRY_RUN:
+    if (skipped_old or skipped_type) and not DRY_RUN:
         save_seen(seen)
-    print(f"{len(new)} new, {skipped_old} skipped as older than {MAX_AGE_HOURS}h.")
+    print(f"{len(new)} new, {skipped_old} skipped as older than {MAX_AGE_HOURS}h, "
+          f"{skipped_type} skipped as podcast/video/opinion.")
 
     failed = False
     for entry in new[:MAX_POSTS_PER_RUN]:
