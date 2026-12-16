@@ -20,10 +20,12 @@ https://www.lemonde.fr/en/rss/une.xml                         украина  # 
 https://www.politico.eu/feed/                                 украина  # Politico Europe (англ.)
 https://feeds.washingtonpost.com/rss/world                    украина  # The Washington Post (англ.)
 
-# --- Можно включить ---
-# https://feeds.bbci.co.uk/news/world/europe/rss.xml          украина  # BBC
-# https://www.euronews.com/rss?level=theme&name=news          украина  # Euronews
-# https://rss.dw.com/rdf/rss-en-world                         украина  # Deutsche Welle
-# https://feeds.skynews.com/feeds/rss/world.xml               украина  # Sky News
+# --- Ещё общие ленты: только новости про Украину ---
+https://feeds.bbci.co.uk/news/world/europe/rss.xml          украина  # BBC
+https://www.euronews.com/rss?level=theme&name=news          украина  # Euronews
+https://rss.dw.com/rdf/rss-en-world                         украина  # Deutsche Welle
+https://feeds.skynews.com/feeds/rss/world.xml               украина  # Sky News
+
+# --- Отключены ---
 # https://www.kyivpost.com/feed                               все      # Kyiv Post (украинское издание на англ.)
 # https://meduza.io/rss/en/all                                украина  # Meduza (российское независимое, англ.)
