@@ -1,0 +1,29 @@
+# Откуда бот берёт новости. Одна лента на строку: ссылка и режим.
+#   все      — брать всё из ленты (лента и так только про Украину)
+#   украина  — брать только новости, где упоминается Украина (для общих лент о мире)
+# Чтобы отключить ленту, поставьте # в начале строки.
+# Язык не важен: бот всё равно пишет пост на украинском.
+
+# --- Ленты только про Украину ---
+https://kyivindependent.com/news-archive/rss/                 все      # Kyiv Independent (англ.)
+https://www.theguardian.com/world/ukraine/rss                 все      # The Guardian (англ.)
+https://www.independent.co.uk/topic/ukraine/rss               все      # The Independent (англ.)
+https://www.lemonde.fr/ukraine/rss_full.xml                   все      # Le Monde (франц.)
+https://www.spiegel.de/thema/ukraine_konflikt/index.rss       все      # Der Spiegel (нем.)
+
+# --- Общие ленты о мире: только новости про Украину ---
+https://rss.nytimes.com/services/xml/rss/nyt/Europe.xml       украина  # The New York Times (англ.)
+https://www.france24.com/en/europe/rss                        украина  # France 24 (англ.)
+https://feeds.npr.org/1004/rss.xml                            украина  # NPR (англ.)
+https://www.tagesschau.de/infoservices/alle-meldungen-100~rss2.xml  украина  # Tagesschau (нем.)
+https://www.lemonde.fr/en/rss/une.xml                         украина  # Le Monde English
+https://www.politico.eu/feed/                                 украина  # Politico Europe (англ.)
+https://feeds.washingtonpost.com/rss/world                    украина  # The Washington Post (англ.)
+
+# --- Можно включить ---
+# https://feeds.bbci.co.uk/news/world/europe/rss.xml          украина  # BBC
+# https://www.euronews.com/rss?level=theme&name=news          украина  # Euronews
+# https://rss.dw.com/rdf/rss-en-world                         украина  # Deutsche Welle
+# https://feeds.skynews.com/feeds/rss/world.xml               украина  # Sky News
+# https://www.kyivpost.com/feed                               все      # Kyiv Post (украинское издание на англ.)
+# https://meduza.io/rss/en/all                                украина  # Meduza (российское независимое, англ.)

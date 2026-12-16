@@ -36,13 +36,14 @@ jobs:
           LLM_BASE_URL: ${{ vars.LLM_BASE_URL }}
           LLM_MODEL: ${{ vars.LLM_MODEL }}
           MAX_POSTS_PER_RUN: ${{ vars.MAX_POSTS_PER_RUN }}
+          MAX_POSTS_PER_DAY: ${{ vars.MAX_POSTS_PER_DAY }}
 
-      - name: Save seen.json
+      - name: Save bot state
         if: always()
         run: |
           git config user.name "rss-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add seen.json || exit 0
+          git add seen.json recent.json 2>/dev/null || git add seen.json || exit 0
           git diff --cached --quiet && exit 0
-          git commit -m "Update seen.json"
+          git commit -m "Update bot state"
           git push
