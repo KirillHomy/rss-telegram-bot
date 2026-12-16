@@ -346,17 +346,25 @@ def tg(method: str, payload: dict) -> dict:
     return r.json()
 
 
-def publish(post: str, image: str | None) -> None:
+def publish(post: str, image: str | None) -> int | None:
+    """Sends the post; returns the channel message id (for links in the digest)."""
     post = post[:MESSAGE_LIMIT]
     if image:
         try:
             if len(post) <= CAPTION_LIMIT:
-                tg("sendPhoto", {"chat_id": CHAT_ID, "photo": image, "caption": post})
-                return
-            tg("sendPhoto", {"chat_id": CHAT_ID, "photo": image})
+                return tg("sendPhoto", {"chat_id": CHAT_ID, "photo": image, "caption": post})["result"]["message_id"]
+            first = tg("sendPhoto", {"chat_id": CHAT_ID, "photo": image})["result"]["message_id"]
+            tg("sendMessage", {"chat_id": CHAT_ID, "text": post})
+            return first
         except RuntimeError as e:
             print(f"  photo failed, sending text only: {e}")
-    tg("sendMessage", {"chat_id": CHAT_ID, "text": post})
+    return tg("sendMessage", {"chat_id": CHAT_ID, "text": post})["result"]["message_id"]
+
+
+def post_url(msg_id: int | None) -> str | None:
+    if msg_id and CHAT_ID.startswith("@"):
+        return f"https://t.me/{CHAT_ID[1:]}/{msg_id}"
+    return None
 
 
 # ---------- main ----------
@@ -432,12 +440,14 @@ def main() -> int:
             else:
                 post = rewrite(text, link)
                 image = find_image(entry, html)
+                msg_id = None
                 if DRY_RUN:
                     print(f"  image: {image}\n  ---\n{post}\n  ---")
                 else:
-                    publish(post, image)
+                    msg_id = publish(post, image)
                 recent.append({"t": time.time(), "src": title, "headline": headline(post),
-                               "summary": summary(post), "posted": True})
+                               "summary": summary(post), "posted": True,
+                               "link": link, "msg_id": msg_id})
                 posted += 1
         except Exception as e:  # keep the item unseen, retry next run
             print(f"  FAILED: {e}")
@@ -452,5 +462,93 @@ def main() -> int:
     return 1 if failed else 0
 
 
+# ---------- evening digest ----------
+
+DIGEST_FILE = ROOT / "digest.json"
+DIGEST_ITEMS = int(os.environ.get("DIGEST_ITEMS") or 5)
+DIGEST_MIN_POSTS = 3
+MONTHS = ["січня", "лютого", "березня", "квітня", "травня", "червня",
+          "липня", "серпня", "вересня", "жовтня", "листопада", "грудня"]
+DIGEST_SYSTEM = (
+    "Ти редактор телеграм-каналу, який перекладає матеріали міжнародних медіа про Україну. "
+    "Склади вечірній дайджест «Головне за день». Тобі дають пронумерований список сьогоднішніх постів. "
+    "Обери {n} найважливіших для українського читача (війна, дипломатія, рішення союзників, "
+    "великі події), без повторів однієї теми. Для кожного напиши одне коротке речення українською "
+    "(до 120 символів), нейтрально, по суті, можна почати з одного доречного емодзі. "
+    "Порядок — від найважливішого. Відповідай лише JSON-масивом без пояснень: "
+    '[{{"n": <номер поста>, "text": "<речення>"}}, ...]'
+)
+
+
+def kyiv_now():
+    from datetime import datetime
+    from zoneinfo import ZoneInfo
+    return datetime.now(ZoneInfo("Europe/Kyiv"))
+
+
+def esc(s: str) -> str:
+    return s.replace("&", "&amp;").replace("<", "&lt;").replace(">", "&gt;").replace('"', "&quot;")
+
+
+def build_digest(posts: list[dict]) -> str | None:
+    listing = "\n".join(f"{i + 1}. {p.get('summary') or p['headline']}" for i, p in enumerate(posts))
+    answer = chat(DIGEST_SYSTEM.format(n=min(DIGEST_ITEMS, len(posts))), listing, [LLM_MODEL] + FALLBACK_MODELS)
+    m = re.search(r"\[.*\]", answer, re.S)
+    picks = json.loads(m.group(0)) if m else []
+    lines, used = [], set()
+    for pick in picks:
+        try:
+            n = int(pick["n"])
+        except (KeyError, TypeError, ValueError):
+            continue
+        if not 1 <= n <= len(posts) or n in used or not str(pick.get("text", "")).strip():
+            continue
+        used.add(n)
+        p = posts[n - 1]
+        url = post_url(p.get("msg_id")) or p.get("link")
+        text = esc(str(pick["text"]).strip())
+        lines.append(f'{len(lines) + 1}. <a href="{esc(url)}">{text}</a>' if url else f"{len(lines) + 1}. {text}")
+        if len(lines) >= DIGEST_ITEMS:
+            break
+    if not lines:
+        return None
+    now = kyiv_now()
+    head = f"<b>🗓 Головне за день — {now.day} {MONTHS[now.month - 1]}</b>"
+    foot = f"Підписуйтесь: {CHAT_ID}" if CHAT_ID.startswith("@") else ""
+    return "\n\n".join([head, "\n\n".join(lines)] + ([foot] if foot else []))
+
+
+def digest() -> int:
+    today = kyiv_now().strftime("%Y-%m-%d")
+    state = load_json(DIGEST_FILE) or {}
+    if state.get("last") == today and not DRY_RUN:
+        print(f"Digest for {today} already sent.")
+        return 0
+    cutoff = time.time() - 24 * 3600
+    posts = [r for r in load_recent() if r.get("posted") and r["t"] > cutoff]
+    if len(posts) < DIGEST_MIN_POSTS:
+        print(f"Only {len(posts)} posts in the last 24h, no digest today.")
+        return 0
+    text = build_digest(posts)
+    if not text:
+        print("AI returned no digest items.")
+        return 1
+    print(text)
+    if DRY_RUN:
+        return 0
+    url = f"https://api.telegram.org/bot{BOT_TOKEN}/sendMessage"
+    payload = {"chat_id": CHAT_ID, "text": text, "parse_mode": "HTML", "disable_web_page_preview": True}
+    r = requests.post(url, json=payload, timeout=60)
+    if r.status_code == 400 and "parse" in r.text.lower():  # should not happen: text is escaped
+        payload = {"chat_id": CHAT_ID, "text": re.sub(r"<[^>]+>", "", text), "disable_web_page_preview": True}
+        r = requests.post(url, json=payload, timeout=60)
+    if not r.ok:
+        print(f"Telegram: {r.status_code} {r.text}")
+        return 1
+    DIGEST_FILE.write_text(json.dumps({"last": today}), encoding="utf-8")
+    print("Digest sent.")
+    return 0
+
+
 if __name__ == "__main__":
-    sys.exit(main())
+    sys.exit(digest() if "--digest" in sys.argv else main())
