@@ -277,5 +277,41 @@
   "posted": true,
   "link": "https://kyivindependent.com/black-sea-excluded-from-proposed-christmas-new-year-ceasefire-kremlin-claims/",
   "msg_id": 206
+ },
+ {
+  "t": 1797535711.991084,
+  "src": "EU Commission president visits Serbia after deadly factory blast",
+  "headline": "🇪🇺 Урсула фон дер Ляєн відвідала Сербію після смертельних вибухів на заводі вибухівки",
+  "summary": "🇪🇺 Урсула фон дер Ляєн відвідала Сербію після смертельних вибухів на заводі вибухівки Президентка Європейської комісії Урсула фон дер Ляєн прибула з офіційним візитом до Сербії. Головна мета поїздки — висловити солідарність Європейського Союзу з балкано-балканською країною на тлі трагічних подій.",
+  "posted": true,
+  "link": "https://www.independent.co.uk/news/serbia-european-union-ursula-von-der-leyen-belgrade-eu-commission-b3104617.html",
+  "msg_id": 207
+ },
+ {
+  "t": 1797535840.3400936,
+  "src": "Ukraine raises alarm after suspected uranium found in Russian missiles",
+  "headline": "☢️ Україна заявила в ОБСЄ про ймовірне використання Росією урану в ракетах",
+  "summary": "☢️ Україна заявила в ОБСЄ про ймовірне використання Росією урану в ракетах Українська делегація в Організації з безпеки та співробітництва в Європі (ОБСЄ) підняла питання про виявлення елементів із вмістом урану в російських ракетах, які застосовуються для ударів по території України.",
+  "posted": true,
+  "link": "https://www.independent.co.uk/bulletin/news/ukraine-russian-uranium-missiles-osce-b3104633.html",
+  "msg_id": 208
+ },
+ {
+  "t": 1797535973.4600785,
+  "src": "Russian strike forces Naftogaz to suspend operations at gas production facility in Kharkiv Oblast",
+  "headline": "🚨 «Нафтогаз» зупинив роботу газовидобувного об'єкта на Харківщині через російський удар",
+  "summary": "🚨 «Нафтогаз» зупинив роботу газовидобувного об'єкта на Харківщині через російський удар Група «Нафтогаз» була змушена призупинити експлуатацію одного зі своїх газовидобувних об'єктів у Харківській області внаслідок чергової атаки з боку російських військ.",
+  "posted": true,
+  "link": "https://kyivindependent.com/russian-strike-forces-naftogaz-to-suspend-operations-at-gas-production-facility-in-kharkiv-oblast/",
+  "msg_id": 210
+ },
+ {
+  "t": 1797536068.4954557,
+  "src": "Russia Steps Up Sabotage in Europe Amid Setbacks in Ukraine",
+  "headline": "⚠️ The New York Times: Росія активізує диверсії в Європі на тлі невдач в Україні",
+  "summary": "⚠️ The New York Times: Росія активізує диверсії в Європі на тлі невдач в Україні Російські спецслужби посилюють кампанію диверсій та дестабілізації на території європейських країн. За даними західних розвідувальних служб, ці дії є прямою відповіддю Кремля на військові невдачі на фронті в Україні та мають на меті послабити підтримку Києва з боку партнерів.",
+  "posted": true,
+  "link": "https://www.nytimes.com/2026/12/17/us/politics/russia-sabotage-europe.html",
+  "msg_id": 211
  }
 ]
