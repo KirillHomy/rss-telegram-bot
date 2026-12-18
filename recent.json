@@ -319,5 +319,50 @@
   "src": "Putin wasn't in Miami. But Russia was everywhere",
   "headline": "(dup) Putin wasn't in Miami. But Russia was everywhere",
   "posted": false
+ },
+ {
+  "t": 1797558854.6633875,
+  "src": "Zelenskyy has given up on Trump — and Ukraine’s allies are worried",
+  "headline": "Зеленський відмовився від спроб задобрити Трампа: союзники України занепокоєні — Politico",
+  "summary": "Зеленський відмовився від спроб задобрити Трампа: союзники України занепокоєні — Politico Президент України Володимир Зеленський змінив тактику у відносинах із Дональдом Трампом, перейшовши від дипломатичних спроб переконати американського лідера до публічної критики його позиції. Як повідомляє видання Politico з посиланням на джерела серед дипломатів та чиновників, у Києві дійшли висновку, що спр",
+  "posted": true,
+  "link": "https://www.politico.eu/article/zelenskyy-has-given-up-on-trump-and-ukraine-allies-are-worried/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+  "msg_id": 214
+ },
+ {
+  "t": 1797558955.2508385,
+  "src": "'Russia wants to keep the war going' — Peace talks should not be put off until April, Zelensky says",
+  "headline": "️ Росія прагне продовжувати війну: мирні переговори не варто відкладати до квітня, — Зеленський",
+  "summary": "️ Росія прагне продовжувати війну: мирні переговори не варто відкладати до квітня, — Зеленський Російська Федерація не виявляє готовності до припинення бойових дій та намагається затягнути процес початку реальних дипломатичних переговорів. Про це заявив Президент України Володимир Зеленський.",
+  "posted": true,
+  "link": "https://kyivindependent.com/russia-wants-to-keep-the-war-going-peace-talks-should-not-be-put-off-until-april-zelensky-says/",
+  "msg_id": 216
+ },
+ {
+  "t": 1797559058.975821,
+  "src": "Kremlin to poll Russians on use of nuclear weapons in Ukraine, says report",
+  "headline": "☢️ Кремль планує провести опитування серед росіян щодо застосування ядерної зброї в Україні — Independent",
+  "summary": "☢️ Кремль планує провести опитування серед росіян щодо застосування ядерної зброї в Україні — Independent Адміністрація президента РФ планує провести закрите соціологічне опитування серед населення Росії, щоб оцінити ставлення громадян до можливого застосування ядерної зброї у війні проти України. Про це повідомляє видання The Independent.",
+  "posted": true,
+  "link": "https://www.independent.co.uk/news/world/europe/russia-ukraine-nuclear-weapons-kremlin-polling-putin-b3104931.html",
+  "msg_id": 217
+ },
+ {
+  "t": 1797559171.6245644,
+  "src": "Russian agents targeting Finnish government employees in phishing campaign, intelligence service says",
+  "headline": "🚨 Російські спецслужби атакують фінських урядовців та оборонний сектор",
+  "summary": "🚨 Російські спецслужби атакують фінських урядовців та оборонний сектор Фінська служба безпеки та розвідки (SUPO) зафіксувала активізацію фішингових кампаній з боку російських хакерів. Головною метою зловмисників є збір розвідувальних даних про зовнішню політику та безпеку країни.",
+  "posted": true,
+  "link": "https://kyivindependent.com/russian-agents-targeting-finnish-government-employees-in-phishing-campaign-intelligence-service-says/",
+  "msg_id": 218
+ },
+ {
+  "t": 1797559183.069548,
+  "src": "Russia overspends on military by 54% in 2026, Reuters reports",
+  "headline": "📈 Витрати Росії на оборону у 2026 році перевищать спочатку закладений у бюджеті показник на 54%. Такі розрахунки наводить агентство Reuters на основі даних, опр",
+  "summary": "📈 Витрати Росії на оборону у 2026 році перевищать спочатку закладений у бюджеті показник на 54%. Такі розрахунки наводить агентство Reuters на основі даних, оприлюднених міністром оборони РФ Андрієм Бєлоусовим 17 грудня. Збільшення фінансування свідчить про збереження високого рівня мілітаризації російської економіки та пріоритетність військових витрат на тлі триваючої війни проти України.",
+  "posted": true,
+  "link": "https://kyivindependent.com/russia-overspends-on-military-by-54-in-2026-reuters-reports/",
+  "msg_id": 219
  }
 ]
