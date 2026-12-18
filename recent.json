@@ -1,30 +1,5 @@
 [
  {
-  "t": 1797458843.231053,
-  "headline": "🚀 У Росії ракетний удар уразив пороховий завод у Пермі: є поранені",
-  "posted": true
- },
- {
-  "t": 1797458873.9774356,
-  "headline": "⚖️ Колишня речниця Зеленського Юлія Мендель опинилася у полі зору українського правосуддя",
-  "posted": true
- },
- {
-  "t": 1797458963.1871793,
-  "headline": "🔄 Масштабний обмін полоненими між Україною та РФ у Білорусі",
-  "posted": true
- },
- {
-  "t": 1797459000.2970724,
-  "headline": "🏆 Олімпійський рух підтримав повернення російських спортсменів до змагань",
-  "posted": true
- },
- {
-  "t": 1797459071.9748192,
-  "headline": "🇫🇷 Трамп помиляється, вважаючи, що Україна відмовляється від переговорів із РФ, — Макрон",
-  "posted": true
- },
- {
   "t": 1797459978.973448,
   "src": "Neuwahlen in der Ukraine? Putins Dauerthema - und Selenskyjs Konter",
   "headline": "🗳 Вибори в Україні: чергова нарративна тема Путіна та відповідь Зеленського",
@@ -490,5 +465,20 @@
   "posted": true,
   "link": "https://www.france24.com/en/tv-shows/reporters/20261218-ukraine-raving-in-the-face-of-war",
   "msg_id": 229
+ },
+ {
+  "t": 1797588981.4019265,
+  "src": "Why Japan is preparing a major expansion of its armed forces",
+  "headline": "(dup) Why Japan is preparing a major expansion of its armed forces",
+  "posted": false
+ },
+ {
+  "t": 1797589083.2200272,
+  "src": "'Weird story' — Ukraine denies Rubio has stopped taking Zelensky's calls",
+  "headline": "📲 В Україні спростували інформацію про відмову держсекретаря США Рубіо від контактів із Зеленським",
+  "summary": "📲 В Україні спростували інформацію про відмову держсекретаря США Рубіо від контактів із Зеленським В Офісі Президента України спростували повідомлення про те, що кандидат на посаду державного секретаря США Марко Рубіо нібито припинив відповідати на телефонні дзвінки Володимира Зеленського. Ствердження про припинення комунікації в українському керівництві назвали «дивною історією», яка не відповіда",
+  "posted": true,
+  "link": "https://kyivindependent.com/weird-story-ukraine-denies-rubio-has-stopped-taking-zelenskys-calls/",
+  "msg_id": 230
  }
 ]
