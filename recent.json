@@ -442,5 +442,20 @@
   "posted": true,
   "link": "https://www.independent.co.uk/news/world/europe/russia-southeast-asia-workers-war-b3105110.html",
   "msg_id": 231
+ },
+ {
+  "t": 1797590758.7160194,
+  "src": "Ukraine launches fresh strike on Kerch bridge linking annexed Crimea to Russia",
+  "headline": "(dup) Ukraine launches fresh strike on Kerch bridge linking annexed Crimea to Russia",
+  "posted": false
+ },
+ {
+  "t": 1797590801.860714,
+  "src": "Russian attacks kill 5, injure at least 46 across Ukraine over past day as Zaporizhzhia Oblast reports 20 wounded, including children",
+  "headline": "🚨 Внаслідок російських обстрілів України за добу загинули 5 людей, щонайменше 46 поранені",
+  "summary": "🚨 Внаслідок російських обстрілів України за добу загинули 5 людей, щонайменше 46 поранені Протягом минулої доби російські війська завдали чергових ударів по регіонах України. Внаслідок ворожих атак загинули п'ятеро цивільних осіб, ще щонайменше 46 людей отримали поранення.",
+  "posted": true,
+  "link": "https://kyivindependent.com/russian-attacks-kill-5-injure-at-least-46-across-ukraine-over-past-day-as-zaporizhzhia-oblast-reports-20-wounded-including-children/",
+  "msg_id": 233
  }
 ]
