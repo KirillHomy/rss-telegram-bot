@@ -1,32 +1,5 @@
 [
  {
-  "t": 1797494424.2066264,
-  "src": "Poland’s veto war: Tusk makes high-risk gambit to bypass president",
-  "headline": "⚖️ Війна вето у Польщі: Дональд Туск шукає спосіб обійти президента",
-  "summary": "⚖️ Війна вето у Польщі: Дональд Туск шукає спосіб обійти президента Урядова коаліція Польщі на чолі з Дональдом Туском намагається розблокувати проведення ключових реформ в умовах жорсткого протистояння з президентом Каролем Навроцьким. З моменту вступу на посаду в серпні 2025 року глава держави заблокував вже 57 законопроєктів. Аби реалізувати обіцяні зміни — від лібералізації законодавства про а",
-  "posted": true,
-  "link": "https://www.politico.eu/article/poland-veto-war-tusk-makes-high-risk-gambit-to-bypass-president/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
-  "msg_id": 193
- },
- {
-  "t": 1797494427.851763,
-  "src": "'These are dangerous signals' — Zelensky slams Trump for saying Kyiv doesn't want peace",
-  "headline": "(dup) 'These are dangerous signals' — Zelensky slams Trump for saying Kyiv doesn't want peace",
-  "posted": false
- },
- {
-  "t": 1797494431.963866,
-  "src": "Guerre en Ukraine : un sommet européen express pour faire bloc derrière Volodymyr Zelensky",
-  "headline": "(dup) Guerre en Ukraine : un sommet européen express pour faire bloc derrière Volodymyr Zelensky",
-  "posted": false
- },
- {
-  "t": 1797494435.7300708,
-  "src": "EU-Gipfel: Beitrittsverhandlungen mit Ukraine sollen weiter vorangehen",
-  "headline": "(dup) EU-Gipfel: Beitrittsverhandlungen mit Ukraine sollen weiter vorangehen",
-  "posted": false
- },
- {
   "t": 1797494546.3843555,
   "src": "Wladimir Klitschko im Kinder-Interview über Krieg und Stärke",
   "headline": "🥊 Володимир Кличко дав інтерв'ю німецькому виданню про війну та особисту силу",
@@ -508,5 +481,14 @@
   "posted": true,
   "link": "https://kyivindependent.com/ballerina-nataliia-korobochka-killed-in-russian-attack-on-zaporizhzhia/",
   "msg_id": 243
+ },
+ {
+  "t": 1797624143.5366166,
+  "src": "Rosatom, le géant du nucléaire russe, conforte sa position de levier d’influence du Kremlin à l’étranger",
+  "headline": "⚛️ Росатом зміцнює позиції важеля впливу Кремля за кордоном",
+  "summary": "⚛️ Росатом зміцнює позиції важеля впливу Кремля за кордоном Російський державний концерн «Росатом» продовжує відігравати ключову роль у стратегії Кремля, залишаючись ефективним інструментом геополітичного впливу на міжнародній арені. Попри глобальні санкційні обмеження проти Росії, компанія зберігає свої позиції у сфері атомної енергетики в різних країнах світу.",
+  "posted": true,
+  "link": "https://www.lemonde.fr/international/article/2026/12/18/rosatom-le-geant-du-nucleaire-russe-conforte-sa-position-de-levier-d-influence-du-kremlin-a-l-etranger_6822843_3210.html",
+  "msg_id": 244
  }
 ]
