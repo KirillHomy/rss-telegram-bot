@@ -70,6 +70,32 @@ git remote add origin https://github.com/<ваш-логин>/<репозитор
    (на любом языке) и пропускает ту же самую новость. Продолжение истории с новым важным фактом публикуется.
 Не больше 40 постов в сутки (переменная `MAX_POSTS_PER_DAY`).
 
+## Запуск каждые 15 минут через cron-job.org
+
+Бесплатный GitHub запускает расписание редко, раз в 3–7 часов. Поэтому бота будит внешний бесплатный сервис cron-job.org: каждые 15 минут он просит GitHub запустить бота. Расписание GitHub остаётся как запасное.
+
+**1. Ключ GitHub (только на запуск этого бота):**
+1. Откройте https://github.com/settings/personal-access-tokens/new
+2. Token name: `cron-job`. Expiration: максимальный срок (потом ключ нужно будет обновить).
+3. Repository access → **Only select repositories** → `rss-telegram-bot`.
+4. Permissions → Repository permissions → **Actions: Read and write**. Остальное не трогать.
+5. **Generate token**, скопировать ключ (`github_pat_...`). Никому его не отправлять.
+
+**2. Задача в cron-job.org:**
+1. Зарегистрироваться на https://cron-job.org и нажать **Create cronjob**.
+2. URL: `https://api.github.com/repos/KirillHomy/rss-telegram-bot/actions/workflows/bot.yml/dispatches`
+3. Execution schedule: **Every 15 minutes**.
+4. Вкладка **Advanced**:
+   - Request method: **POST**
+   - Headers:
+     - `Authorization` = `Bearer github_pat_...` (ваш ключ)
+     - `Accept` = `application/vnd.github+json`
+     - `Content-Type` = `application/json`
+   - Request body: `{"ref":"main"}`
+5. **Test run**: ответ должен быть `204`. Затем **Create**.
+
+Проверка: на странице Actions появляются запуски с пометкой `workflow_dispatch` каждые 15 минут.
+
 ## Вечерний дайджест «Головне за день»
 Каждый день в 20:00 по Киеву (летом в 21:00; GitHub может задержать на несколько минут) отдельный
 workflow «Evening digest» берёт посты канала за сутки и публикует одно сообщение:

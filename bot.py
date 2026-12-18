@@ -231,6 +231,12 @@ def find_image(entry, html: str) -> str | None:
 
 # ---------- AI ----------
 
+AI_TIMEOUT = 60  # seconds; Gemini sometimes hangs, better to retry than wait
+
+
+class TemporaryError(RuntimeError):
+    """The AI is down or hangs: try the item again next run, not a real bug."""
+
 def ask_ai(model: str, system: str, user: str) -> requests.Response:
     body = {
         "model": model,
@@ -246,19 +252,30 @@ def ask_ai(model: str, system: str, user: str) -> requests.Response:
         f"{LLM_BASE_URL.rstrip('/')}/chat/completions",
         headers={"Authorization": f"Bearer {LLM_API_KEY}"},
         json=body,
-        timeout=180,
+        timeout=AI_TIMEOUT,
     )
 
 
 def chat(system: str, user: str, models: list[str]) -> str:
-    errors = []
+    errors, temporary = [], True
     for model in models:
+        r = None
         for attempt in range(3):
-            r = ask_ai(model, system, user)
+            try:
+                r = ask_ai(model, system, user)
+            except (requests.Timeout, requests.ConnectionError) as e:
+                print(f"  {model}: no answer ({type(e).__name__}), retrying")
+                r = None
+                if attempt < 1:
+                    continue
+                break  # hung twice: try the next model
             if r.status_code >= 500 or (r.status_code == 429 and attempt < 2 and "day" not in r.text.lower()):
                 time.sleep(15 * (attempt + 1))  # per-minute limit or outage: wait and retry
                 continue
             break
+        if r is None:
+            errors.append(f"{model}: timed out")
+            continue
         if r.ok:
             content = (r.json()["choices"][0]["message"].get("content") or "").strip()
             if content:
@@ -266,9 +283,11 @@ def chat(system: str, user: str, models: list[str]) -> str:
             errors.append(f"{model}: empty answer")
             continue
         errors.append(f"{model}: {r.status_code} {r.text[:300]}")
-        if r.status_code not in (404, 429):
+        if r.status_code < 500 and r.status_code != 429:
+            temporary = False
+        if r.status_code not in (404, 429) and r.status_code < 500:
             break  # bad key etc.: other models won't help
-    raise RuntimeError("AI request failed: " + " | ".join(errors))
+    raise (TemporaryError if temporary else RuntimeError)("AI request failed: " + " | ".join(errors))
 
 
 def rewrite(text: str, link: str) -> str:
@@ -413,7 +432,7 @@ def main() -> int:
         print(f"Daily limit of {MAX_POSTS_PER_DAY} posts reached, waiting.")
         return 0
 
-    failed, posted = False, 0
+    failed, posted, hiccups = False, 0, 0
     last_post = max((r["t"] for r in recent if r.get("posted")), default=0)
     for entry in new:
         if posted >= budget:
@@ -456,6 +475,13 @@ def main() -> int:
                                "summary": summary(post), "posted": True,
                                "link": link, "msg_id": msg_id})
                 posted += 1
+        except TemporaryError as e:  # Gemini hangs: keep the item unseen, try again next run
+            print(f"  postponed: {e}")
+            hiccups += 1
+            if hiccups >= 2:
+                print("AI is not answering now, stopping until the next run.")
+                break
+            continue
         except Exception as e:  # keep the item unseen, retry next run
             print(f"  FAILED: {e}")
             failed = True
