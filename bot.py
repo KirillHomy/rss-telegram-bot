@@ -47,6 +47,7 @@ FALLBACK_MODELS = ["gemini-3.5-flash-lite", "gemini-flash-latest"] if IS_GEMINI 
 MAX_TOKENS = int(os.environ.get("MAX_TOKENS") or 4000)
 
 MAX_POSTS_PER_RUN = int(os.environ.get("MAX_POSTS_PER_RUN") or 5)
+POST_INTERVAL = int(os.environ.get("POST_INTERVAL") or 120)  # seconds between channel posts
 MAX_POSTS_PER_DAY = int(os.environ.get("MAX_POSTS_PER_DAY") or 40)
 MAX_AGE_HOURS = float(os.environ.get("MAX_AGE_HOURS") or 6)  # never post older news
 DEDUP_HOURS = 36  # compare with what was posted in this window
@@ -413,6 +414,7 @@ def main() -> int:
         return 0
 
     failed, posted = False, 0
+    last_post = max((r["t"] for r in recent if r.get("posted")), default=0)
     for entry in new:
         if posted >= budget:
             break
@@ -444,7 +446,12 @@ def main() -> int:
                 if DRY_RUN:
                     print(f"  image: {image}\n  ---\n{post}\n  ---")
                 else:
+                    wait = POST_INTERVAL - (time.time() - last_post)
+                    if wait > 0:  # space posts out so readers are not flooded
+                        print(f"  waiting {wait:.0f}s before posting")
+                        time.sleep(wait)
                     msg_id = publish(post, image)
+                    last_post = time.time()
                 recent.append({"t": time.time(), "src": title, "headline": headline(post),
                                "summary": summary(post), "posted": True,
                                "link": link, "msg_id": msg_id})

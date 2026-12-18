@@ -15,7 +15,7 @@ concurrency:
 jobs:
   run:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 45   # posts are spaced 2 minutes apart
     steps:
       - uses: actions/checkout@v4
 
@@ -37,6 +37,7 @@ jobs:
           LLM_MODEL: ${{ vars.LLM_MODEL }}
           MAX_POSTS_PER_RUN: ${{ vars.MAX_POSTS_PER_RUN }}
           MAX_POSTS_PER_DAY: ${{ vars.MAX_POSTS_PER_DAY }}
+          POST_INTERVAL: ${{ vars.POST_INTERVAL }}
 
       - name: Save bot state
         if: always()
