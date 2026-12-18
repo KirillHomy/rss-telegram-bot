@@ -442,5 +442,20 @@
   "src": "Ukraine-Krieg: Russland meldet erneuten ukrainischen Angriff auf Krim-Brücke",
   "headline": "(dup) Ukraine-Krieg: Russland meldet erneuten ukrainischen Angriff auf Krim-Brücke",
   "posted": false
+ },
+ {
+  "t": 1797581684.5200322,
+  "src": "Japan in biggest military buildup since World War Two as fears grow over China’s power",
+  "headline": "🇯🇵 Японія здійснює найбільше військове нарощування з часів Другої світової війни",
+  "summary": "🇯🇵 Японія здійснює найбільше військове нарощування з часів Другої світової війни Японія готує свої збройні сили, промисловість та суспільство до можливого тривалого конфлікту. На тлі зростаючого занепокоєння щодо військової могутності Китаю країна реалізує масштабну програму мілітаризації, беручи до уваги уроки війни Росії проти України.",
+  "posted": true,
+  "link": "https://www.independent.co.uk/asia/japan/japan-war-military-china-weapons-b3105048.html",
+  "msg_id": 228
+ },
+ {
+  "t": 1797581688.5745103,
+  "src": "Ukraine strikes Russian bridge to Crimea, Moscow-installed official says",
+  "headline": "(dup) Ukraine strikes Russian bridge to Crimea, Moscow-installed official says",
+  "posted": false
  }
 ]
