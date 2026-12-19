@@ -1,23 +1,5 @@
 [
  {
-  "t": 1797535711.991084,
-  "src": "EU Commission president visits Serbia after deadly factory blast",
-  "headline": "🇪🇺 Урсула фон дер Ляєн відвідала Сербію після смертельних вибухів на заводі вибухівки",
-  "summary": "🇪🇺 Урсула фон дер Ляєн відвідала Сербію після смертельних вибухів на заводі вибухівки Президентка Європейської комісії Урсула фон дер Ляєн прибула з офіційним візитом до Сербії. Головна мета поїздки — висловити солідарність Європейського Союзу з балкано-балканською країною на тлі трагічних подій.",
-  "posted": true,
-  "link": "https://www.independent.co.uk/news/serbia-european-union-ursula-von-der-leyen-belgrade-eu-commission-b3104617.html",
-  "msg_id": 207
- },
- {
-  "t": 1797535840.3400936,
-  "src": "Ukraine raises alarm after suspected uranium found in Russian missiles",
-  "headline": "☢️ Україна заявила в ОБСЄ про ймовірне використання Росією урану в ракетах",
-  "summary": "☢️ Україна заявила в ОБСЄ про ймовірне використання Росією урану в ракетах Українська делегація в Організації з безпеки та співробітництва в Європі (ОБСЄ) підняла питання про виявлення елементів із вмістом урану в російських ракетах, які застосовуються для ударів по території України.",
-  "posted": true,
-  "link": "https://www.independent.co.uk/bulletin/news/ukraine-russian-uranium-missiles-osce-b3104633.html",
-  "msg_id": 208
- },
- {
   "t": 1797535973.4600785,
   "src": "Russian strike forces Naftogaz to suspend operations at gas production facility in Kharkiv Oblast",
   "headline": "🚨 «Нафтогаз» зупинив роботу газовидобувного об'єкта на Харківщині через російський удар",
@@ -454,5 +436,29 @@
   "posted": true,
   "link": "https://kyivindependent.com/un-security-council-to-appoint-caretaker-after-failing-to-agree-on-new-secretary-general-diplomats-say/",
   "msg_id": 254
+ },
+ {
+  "t": 1797665489.5774636,
+  "src": "Europe-Russia relations are on a knife edge. Spy agencies disagree on what could happen next",
+  "headline": "(dup) Europe-Russia relations are on a knife edge. Spy agencies disagree on what could happen next",
+  "posted": false
+ },
+ {
+  "t": 1797665495.183577,
+  "src": "Smoke seen near aviation plant in Russia's Rostov Oblast amid Ukrainian attack",
+  "headline": "🔥 У Ростовській області РФ сталася пожежа біля авіазаводу на тлі атаки дронів",
+  "summary": "🔥 У Ростовській області РФ сталася пожежа біля авіазаводу на тлі атаки дронів У ніч на суботу російські Telegram-канали повідомили про звуки вибухів поблизу авіаційного підприємства «Роствертол» у Ростовській області РФ. За інформацією місцевих жителів, інцидент стався під час атаки безпілотників.",
+  "posted": true,
+  "link": "https://kyivindependent.com/smoke-seen-near-aviation-plant-in-russias-rostov-oblast-amid-ukrainian-attack/",
+  "msg_id": 255
+ },
+ {
+  "t": 1797665616.2842548,
+  "src": "Débris de drones, hérissons antichars, carcasses de dauphins, nids de flamants roses abandonnés… Au cœur du parc national des limans de Touzly, les ravages de la guerre en Ukraine",
+  "headline": "🌿 Екологічні наслідки війни: як бойові дії нищать національний парк «Тузлівські лимани»",
+  "summary": "🌿 Екологічні наслідки війни: як бойові дії нищать національний парк «Тузлівські лимани» Військові дії в Україні завдають серйозної шкоди унікальним природним екосистемам. Французьке видання Le Monde опублікувало матеріал про руйнівний вплив війни на територію Національного природного парку «Тузлівські лимани», що розташований на узбережжі Чорного моря в Одеській області.",
+  "posted": true,
+  "link": "https://www.lemonde.fr/m-le-mag/article/2026/12/19/debris-de-drones-herissons-antichars-carcasses-de-dauphins-nids-de-flamants-roses-abandonnes-au-c-ur-du-parc-national-des-limans-de-touzly-les-ravages-de-la-guerre-en-ukraine_6823389_4500055.html",
+  "msg_id": 256
  }
 ]
