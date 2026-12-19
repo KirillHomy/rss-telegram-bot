@@ -1,11 +1,5 @@
 [
  {
-  "t": 1797548185.1213148,
-  "src": "Putin wasn't in Miami. But Russia was everywhere",
-  "headline": "(dup) Putin wasn't in Miami. But Russia was everywhere",
-  "posted": false
- },
- {
   "t": 1797558854.6633875,
   "src": "Zelenskyy has given up on Trump — and Ukraine’s allies are worried",
   "headline": "Зеленський відмовився від спроб задобрити Трампа: союзники України занепокоєні — Politico",
@@ -481,5 +475,11 @@
   "posted": true,
   "link": "https://www.independent.co.uk/news/ukraine-kyiv-belarus-moscow-donetsk-b3105645.html",
   "msg_id": 258
+ },
+ {
+  "t": 1797678103.2675862,
+  "src": "SBU formally identifies suspect behind Kyiv car bomb attack that killed 3 military servicemen",
+  "headline": "(dup) SBU formally identifies suspect behind Kyiv car bomb attack that killed 3 military servicemen",
+  "posted": false
  }
 ]
