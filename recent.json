@@ -1,23 +1,5 @@
 [
  {
-  "t": 1797535973.4600785,
-  "src": "Russian strike forces Naftogaz to suspend operations at gas production facility in Kharkiv Oblast",
-  "headline": "🚨 «Нафтогаз» зупинив роботу газовидобувного об'єкта на Харківщині через російський удар",
-  "summary": "🚨 «Нафтогаз» зупинив роботу газовидобувного об'єкта на Харківщині через російський удар Група «Нафтогаз» була змушена призупинити експлуатацію одного зі своїх газовидобувних об'єктів у Харківській області внаслідок чергової атаки з боку російських військ.",
-  "posted": true,
-  "link": "https://kyivindependent.com/russian-strike-forces-naftogaz-to-suspend-operations-at-gas-production-facility-in-kharkiv-oblast/",
-  "msg_id": 210
- },
- {
-  "t": 1797536068.4954557,
-  "src": "Russia Steps Up Sabotage in Europe Amid Setbacks in Ukraine",
-  "headline": "⚠️ The New York Times: Росія активізує диверсії в Європі на тлі невдач в Україні",
-  "summary": "⚠️ The New York Times: Росія активізує диверсії в Європі на тлі невдач в Україні Російські спецслужби посилюють кампанію диверсій та дестабілізації на території європейських країн. За даними західних розвідувальних служб, ці дії є прямою відповіддю Кремля на військові невдачі на фронті в Україні та мають на меті послабити підтримку Києва з боку партнерів.",
-  "posted": true,
-  "link": "https://www.nytimes.com/2026/12/17/us/politics/russia-sabotage-europe.html",
-  "msg_id": 211
- },
- {
   "t": 1797548185.1213148,
   "src": "Putin wasn't in Miami. But Russia was everywhere",
   "headline": "(dup) Putin wasn't in Miami. But Russia was everywhere",
@@ -460,5 +442,11 @@
   "posted": true,
   "link": "https://www.lemonde.fr/m-le-mag/article/2026/12/19/debris-de-drones-herissons-antichars-carcasses-de-dauphins-nids-de-flamants-roses-abandonnes-au-c-ur-du-parc-national-des-limans-de-touzly-les-ravages-de-la-guerre-en-ukraine_6823389_4500055.html",
   "msg_id": 256
+ },
+ {
+  "t": 1797667301.5889707,
+  "src": "General Staff: Russia has lost 1,694,757 troops in Ukraine since Feb. 24, 2022",
+  "headline": "(dup) General Staff: Russia has lost 1,694,757 troops in Ukraine since Feb. 24, 2022",
+  "posted": false
  }
 ]
