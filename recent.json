@@ -1,20 +1,5 @@
 [
  {
-  "t": 1797588981.4019265,
-  "src": "Why Japan is preparing a major expansion of its armed forces",
-  "headline": "(dup) Why Japan is preparing a major expansion of its armed forces",
-  "posted": false
- },
- {
-  "t": 1797589083.2200272,
-  "src": "'Weird story' — Ukraine denies Rubio has stopped taking Zelensky's calls",
-  "headline": "📲 В Україні спростували інформацію про відмову держсекретаря США Рубіо від контактів із Зеленським",
-  "summary": "📲 В Україні спростували інформацію про відмову держсекретаря США Рубіо від контактів із Зеленським В Офісі Президента України спростували повідомлення про те, що кандидат на посаду державного секретаря США Марко Рубіо нібито припинив відповідати на телефонні дзвінки Володимира Зеленського. Ствердження про припинення комунікації в українському керівництві назвали «дивною історією», яка не відповіда",
-  "posted": true,
-  "link": "https://kyivindependent.com/weird-story-ukraine-denies-rubio-has-stopped-taking-zelenskys-calls/",
-  "msg_id": 230
- },
- {
   "t": 1797589920.022725,
   "src": "Southeast Asian workers lured to Russia with job offers say they were sent to fight in Ukraine",
   "headline": "⚠️ РФ заманює робітників із Південно-Східної Азії нібито на цивільну роботу та відправляє їх на війну проти України",
@@ -508,5 +493,20 @@
   "posted": true,
   "link": "https://kyivindependent.com/fire-breaks-out-at-major-aviation-defense-company-in-france/",
   "msg_id": 277
+ },
+ {
+  "t": 1797719485.5326889,
+  "src": "Les renseignements américains attribuent aux services secrets russes les explosions meurtrières dans une usine serbe, selon le « New York Times »",
+  "headline": "(dup) Les renseignements américains attribuent aux services secrets russes les explosions meurtrières dans une usine serbe, selon le « New York Times »",
+  "posted": false
+ },
+ {
+  "t": 1797719576.1264372,
+  "src": "Christmas in Ukraine: Bombarded by Russia and hoping for a miracle",
+  "headline": "🎄 Різдво в Україні: стійкість попри обстріли та морози",
+  "summary": "🎄 Різдво в Україні: стійкість попри обстріли та морози Попри постійні відключення електроенергії та суворі зимові морози, українці намагаються зберігати святковий настрій. Умови війни не зупиняють громадян від дотримання давніх традицій та пошуку надії у спілкуванні з рідними та близькими.",
+  "posted": true,
+  "link": "https://www.dw.com/en/christmas-in-ukraine-bombarded-by-russia-and-hoping-for-a-miracle/a-80256748?maca=en-rss-en-world-4025-rdf",
+  "msg_id": 278
  }
 ]
