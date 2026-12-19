@@ -1,20 +1,5 @@
 [
  {
-  "t": 1797589920.022725,
-  "src": "Southeast Asian workers lured to Russia with job offers say they were sent to fight in Ukraine",
-  "headline": "⚠️ РФ заманює робітників із Південно-Східної Азії нібито на цивільну роботу та відправляє їх на війну проти України",
-  "summary": "⚠️ РФ заманює робітників із Південно-Східної Азії нібито на цивільну роботу та відправляє їх на війну проти України Громадяни країн Південно-Східної Азії, які виїжджали до Росії за обіцянками про високооплачуване цивільне працевлаштування, заявили, що їх примусово залучили до участі у бойових діях проти України.",
-  "posted": true,
-  "link": "https://www.independent.co.uk/news/world/europe/russia-southeast-asia-workers-war-b3105110.html",
-  "msg_id": 231
- },
- {
-  "t": 1797590758.7160194,
-  "src": "Ukraine launches fresh strike on Kerch bridge linking annexed Crimea to Russia",
-  "headline": "(dup) Ukraine launches fresh strike on Kerch bridge linking annexed Crimea to Russia",
-  "posted": false
- },
- {
   "t": 1797590801.860714,
   "src": "Russian attacks kill 5, injure at least 46 across Ukraine over past day as Zaporizhzhia Oblast reports 20 wounded, including children",
   "headline": "🚨 Внаслідок російських обстрілів України за добу загинули 5 людей, щонайменше 46 поранені",
@@ -508,5 +493,14 @@
   "posted": true,
   "link": "https://www.dw.com/en/christmas-in-ukraine-bombarded-by-russia-and-hoping-for-a-miracle/a-80256748?maca=en-rss-en-world-4025-rdf",
   "msg_id": 278
+ },
+ {
+  "t": 1797720422.2988915,
+  "src": "Ukraine wants to return 2,000 civilians imprisoned by Russia, ombudsman says",
+  "headline": "🇺🇦 Україна домагається звільнення близько двох тисяч цивільних громадян, яких незаконно утримує Росія. Про це повідомив уповноважений Верховної Ради з прав люди",
+  "summary": "🇺🇦 Україна домагається звільнення близько двох тисяч цивільних громадян, яких незаконно утримує Росія. Про це повідомив уповноважений Верховної Ради з прав людини Дмитро Лубінець. За словами омбудсмена, процес повернення цієї категорії громадян є надзвичайно складним через відсутність чітких міжнародних правових механізмів.",
+  "posted": true,
+  "link": "https://kyivindependent.com/ukraine-wants-to-return-2-000-civilians-imprisoned-by-russia-ombudsman-says/",
+  "msg_id": 279
  }
 ]
