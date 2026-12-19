@@ -1,38 +1,5 @@
 [
  {
-  "t": 1797583567.2787337,
-  "src": "Ukraine unlocks all 6 EU membership clusters, as focus shifts to rule of law reforms",
-  "headline": "(dup) Ukraine unlocks all 6 EU membership clusters, as focus shifts to rule of law reforms",
-  "posted": false
- },
- {
-  "t": 1797584504.1392348,
-  "src": "Ukraine strikes Crimean Bridge again, Russian authorities say",
-  "headline": "(dup) Ukraine strikes Crimean Bridge again, Russian authorities say",
-  "posted": false
- },
- {
-  "t": 1797585373.1731136,
-  "src": "Krim-Brücke: Ukraine greift offenbar erneut an",
-  "headline": "(dup) Krim-Brücke: Ukraine greift offenbar erneut an",
-  "posted": false
- },
- {
-  "t": 1797586283.1529171,
-  "src": "Ukraine strikes the Kerch Bridge in Crimea again, a Russia-appointed official says",
-  "headline": "(dup) Ukraine strikes the Kerch Bridge in Crimea again, a Russia-appointed official says",
-  "posted": false
- },
- {
-  "t": 1797586380.7859118,
-  "src": "Ukraine: Raving in the face of war",
-  "headline": "🎵 Культурний спротив: як техно-музика допомагає українській молоді долати наслідки війни — репортаж France 24",
-  "summary": "🎵 Культурний спротив: як техно-музика допомагає українській молоді долати наслідки війни — репортаж France 24 В умовах повномасштабного вторгнення техно-музика стала для цілого покоління українців способом психологічної самопідтримки та збереження ментального ресурсу. Про це йдеться у спеціальному репортажі французького телеканалу France 24.",
-  "posted": true,
-  "link": "https://www.france24.com/en/tv-shows/reporters/20261218-ukraine-raving-in-the-face-of-war",
-  "msg_id": 229
- },
- {
   "t": 1797588981.4019265,
   "src": "Why Japan is preparing a major expansion of its armed forces",
   "headline": "(dup) Why Japan is preparing a major expansion of its armed forces",
@@ -514,5 +481,32 @@
   "posted": true,
   "link": "https://www.nytimes.com/2026/12/19/world/europe/poland-russia-ukraine-sabotage.html",
   "msg_id": 275
+ },
+ {
+  "t": 1797716763.783839,
+  "src": "Ukraine charges man over Kyiv car bomb that killed military commander",
+  "headline": "(dup) Ukraine charges man over Kyiv car bomb that killed military commander",
+  "posted": false
+ },
+ {
+  "t": 1797716767.485054,
+  "src": "Serbia to seek international help for probe into blasts at an explosives factory",
+  "headline": "(dup) Serbia to seek international help for probe into blasts at an explosives factory",
+  "posted": false
+ },
+ {
+  "t": 1797716771.0730796,
+  "src": "Serbien: US-Geheimdienste vermuten russische Spione hinter Explosion in serbischer Sprengstoffabrik",
+  "headline": "(dup) Serbien: US-Geheimdienste vermuten russische Spione hinter Explosion in serbischer Sprengstoffabrik",
+  "posted": false
+ },
+ {
+  "t": 1797716794.7937913,
+  "src": "Fire breaks out at major aviation, defense company in France",
+  "headline": "🔥 Пожежа на підприємстві оборонного концерну Safran у Франції",
+  "summary": "🔥 Пожежа на підприємстві оборонного концерну Safran у Франції Вранці 19 грудня сталася пожежа на важливому промисловому об'єкті французької аерокосмічної та оборонної компанії Safran у місті Молсайм.",
+  "posted": true,
+  "link": "https://kyivindependent.com/fire-breaks-out-at-major-aviation-defense-company-in-france/",
+  "msg_id": 277
  }
 ]
