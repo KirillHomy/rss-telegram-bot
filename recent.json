@@ -1,14 +1,5 @@
 [
  {
-  "t": 1797519750.7488382,
-  "src": "Black Sea excluded from proposed Christmas, New Year ceasefire, Kremlin claims",
-  "headline": "🌊 Чорне море не входить до потенційного перемир'я на свята, — Кремль",
-  "summary": "🌊 Чорне море не входить до потенційного перемир'я на свята, — Кремль Кремль заявив, що питання забезпечення безпеки судноплавства в акваторії Чорного моря не є частиною обговорень щодо можливого припинення вогню на період Різдва та Нового року.",
-  "posted": true,
-  "link": "https://kyivindependent.com/black-sea-excluded-from-proposed-christmas-new-year-ceasefire-kremlin-claims/",
-  "msg_id": 206
- },
- {
   "t": 1797535711.991084,
   "src": "EU Commission president visits Serbia after deadly factory blast",
   "headline": "🇪🇺 Урсула фон дер Ляєн відвідала Сербію після смертельних вибухів на заводі вибухівки",
@@ -454,5 +445,14 @@
   "posted": true,
   "link": "https://kyivindependent.com/russian-attack-on-zaporizhzhia-kills-1-injures-3-including-5-year-old-child/",
   "msg_id": 253
+ },
+ {
+  "t": 1797650168.7452354,
+  "src": "UN Security Council to appoint caretaker after failing to agree on new secretary-general, diplomats say",
+  "headline": "Радбез ООН планує призначити тимчасового виконувача обов'язків 🇺🇳",
+  "summary": "Радбез ООН планує призначити тимчасового виконувача обов'язків 🇺🇳 Рада Безпеки ООН має намір призначити тимчасового керівника через нездатність членів органу дійти згоди щодо кандидатури нового генерального секретаря.",
+  "posted": true,
+  "link": "https://kyivindependent.com/un-security-council-to-appoint-caretaker-after-failing-to-agree-on-new-secretary-general-diplomats-say/",
+  "msg_id": 254
  }
 ]
