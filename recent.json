@@ -1,68 +1,5 @@
 [
  {
-  "t": 1797578848.4522357,
-  "src": "Railway traffic suspended on Crimean Bridge as Ukraine targets key crossing again",
-  "headline": "💥 Залізничний рух Кримським мостом зупинено через нову атаку",
-  "summary": "💥 Залізничний рух Кримським мостом зупинено через нову атаку У ніч на 18 грудня Кримський міст знову опинився під ударом. Про вибухи в районі об'єкта повідомили моніторингові Telegram- канали.",
-  "posted": true,
-  "link": "https://kyivindependent.com/explosions-heard-near-crimean-bridge-as-ukraine-reportedly-targets-key-crossing-again/",
-  "msg_id": 220
- },
- {
-  "t": 1797578851.8557534,
-  "src": "Zelensky - The Movie: Avengers actor who played Trump to star in Ukrainian leader biopic",
-  "headline": "(dup) Zelensky - The Movie: Avengers actor who played Trump to star in Ukrainian leader biopic",
-  "posted": false
- },
- {
-  "t": 1797578855.319153,
-  "src": "Ukrainian soldiers increasingly write posthumous letters to their loved ones: 'I've almost died so many times this year, it's finally time to write my farewell letter'",
-  "headline": "(dup) Ukrainian soldiers increasingly write posthumous letters to their loved ones: 'I've almost died so many times this year, it's finally time to write my",
-  "posted": false
- },
- {
-  "t": 1797578875.5952337,
-  "src": "Kushner and Witkoff’s fanciful claim of neutrality reveals all that is wrong in approach to Russia",
-  "headline": "🇺🇸 Спроби спецпосланців Трампа демонструвати «нейтралітет» щодо Росії викликають критику — The Guardian",
-  "summary": "🇺🇸 Спроби спецпосланців Трампа демонструвати «нейтралітет» щодо Росії викликають критику — The Guardian Спеціальний посланець Дональда Трампа Стів Віткофф та Джаред Кушнер привернули увагу міжнародних оглядачів на тлі участі у переговорах про масштабний обмін близько 3400 полоненими між Україною та РФ. Однак спроби американських представників застосувати бізнес-підхід із нерухомості до міжнародної",
-  "posted": true,
-  "link": "https://www.theguardian.com/us-news/2026/dec/18/kushner-and-witkoff-russia-ukraine",
-  "msg_id": 221
- },
- {
-  "t": 1797578953.4799101,
-  "src": "Best films of 2026 in the UK: No 1 – Minotaur",
-  "headline": "🎬 «Мінотавр» Андрія Звягінцева очолив список найкращих фільмів року за версією The Guardian",
-  "summary": "🎬 «Мінотавр» Андрія Звягінцева очолив список найкращих фільмів року за версією The Guardian Британське видання The Guardian назвало нову драму режисера Андрія Звягінцева «Мінотавр» найкращим фільмом року у Великій Британії. Стрічка представляє спробу художнього аналізу та діагнозу стану російського суспільства на п'ятому році повномасштабної війни проти України.",
-  "posted": true,
-  "link": "https://www.theguardian.com/film/2026/dec/18/best-films-of-2026-in-the-uk-no-1-minotaur",
-  "msg_id": 223
- },
- {
-  "t": 1797578958.6351786,
-  "src": "Zelensky says he discussed peace efforts and Black Sea shipping with India’s Modi",
-  "headline": "🇮🇳🇺🇦 Зеленський обговорив мирні зусилля та судноплавство в Чорному морі з Моді",
-  "summary": "🇮🇳🇺🇦 Зеленський обговорив мирні зусилля та судноплавство в Чорному морі з Моді Президент України Володимир Зеленський повідомив про проведення переговорів з прем'єр-міністром Індії Нарендою Моді. Головними темами зустрічі стали шляхи досягнення миру та забезпечення безпеки судноплавства в Чорному морі, яке зазнає значних перебоїв через бойові дії.",
-  "posted": true,
-  "link": "https://www.independent.co.uk/news/world/europe/ukraine-zelensky-peace-india-modi-russia-black-sea-b3105020.html",
-  "msg_id": 225
- },
- {
-  "t": 1797578962.2383733,
-  "src": "Three killed in Ukrainian strike on occupied territory as explosions heard near Crimean Bridge",
-  "headline": "(dup) Three killed in Ukrainian strike on occupied territory as explosions heard near Crimean Bridge",
-  "posted": false
- },
- {
-  "t": 1797578995.7189734,
-  "src": "General Staff: Russia has lost 1,693,039 troops in Ukraine since Feb. 24, 2022",
-  "headline": "📊 Генштаб ЗСУ: Загальні втрати армії РФ у війні проти України перевищили 1,69 мільйона військових",
-  "summary": "📊 Генштаб ЗСУ: Загальні втрати армії РФ у війні проти України перевищили 1,69 мільйона військових З початку повномасштабного вторгнення 24 лютого 2022 року російські війська втратили в Україні орієнтовно 1 693 039 осіб особистого складу. Про це свідчать офіційні дані Генерального штабу Збройних сил України.",
-  "posted": true,
-  "link": "https://kyivindependent.com/general-staff-russia-has-lost-1-693-039-troops-in-ukraine-since-feb-24-2022/",
-  "msg_id": 226
- },
- {
   "t": 1797580983.303286,
   "src": "Handmade, high-end — and barely hanging on. How Ukraine's independent brands try to survive wartime economy",
   "headline": "👜 Виживання в умовах війни: як українські незалежні бренди розвивають виробництво попри кризу",
@@ -502,5 +439,68 @@
   "posted": true,
   "link": "https://kyivindependent.com/world-aquatics-freezes-russias-place-in-womens-water-polo-after-portugal-enforces-eu-sports-ban/",
   "msg_id": 264
+ },
+ {
+  "t": 1797708762.148084,
+  "src": "Ukraine's drone chief Magyar on record Russian losses, isolating Crimea, and the future of war",
+  "headline": "✈️ Командир підрозділу БпЛА «Мадяρ» розповів про втрати РФ, ізоляцію Криму та майбутнє війни",
+  "summary": "✈️ Командир підрозділу БпЛА «Мадяρ» розповів про втрати РФ, ізоляцію Криму та майбутнє війни Командування 414-ї окремої бригади ударних безпілотних систем ЗСУ продовжує ефективно нищити ворога на східному напрямку. Підрозділ під керівництвом Роберта Бровді (позивний «Мадяр») є одним із найтехнологічніших та най результативніших у складі української армії, використовуючи сучасні методи розвідки й у",
+  "posted": true,
+  "link": "https://kyivindependent.com/ukraines-drone-chief-magyar-on-record-russian-losses-isolating-crimea-and-the-future-of-war/",
+  "msg_id": 266
+ },
+ {
+  "t": 1797708765.151439,
+  "src": "Romanian president blames Russia for drone attacks in Black Sea",
+  "headline": "(dup) Romanian president blames Russia for drone attacks in Black Sea",
+  "posted": false
+ },
+ {
+  "t": 1797708882.6562366,
+  "src": "Ukraine’s ‘Iron General’ resigns as UK ambassador after topping opinion poll",
+  "headline": "🫡 Валерій Залужний пішов у відставку з посади посла України у Великій Британії",
+  "summary": "🫡 Валерій Залужний пішов у відставку з посади посла України у Великій Британії Колишній головнокомандувач Збройних сил України Валерій Залужний залишив посаду надзвичайного і повноважного посла України у Великій Британії. Про це повідомляє видання The Guardian.",
+  "posted": true,
+  "link": "https://www.theguardian.com/world/2026/dec/19/ukraine-valerii-zaluzhnyi-resigns-uk-ambassador",
+  "msg_id": 268
+ },
+ {
+  "t": 1797708886.1183507,
+  "src": "Ukraine says it has identified suspect in Kyiv car bomb that killed senior general",
+  "headline": "(dup) Ukraine says it has identified suspect in Kyiv car bomb that killed senior general",
+  "posted": false
+ },
+ {
+  "t": 1797709039.9882455,
+  "src": "Belarus smuggler balloon hits Ryanair plane in Lithuania airport",
+  "headline": "✈️ У Литві метеозонд контрабандистів із Білорусі зіткнувся з літаком Ryanair",
+  "summary": "✈️ У Литві метеозонд контрабандистів із Білорусі зіткнувся з літаком Ryanair В аеропорту литовського міста Каунас метеорологічний повітряна куля, яку використовують контрабандисти, зіткнулася з пасажирським літаком авіакомпанії Ryanair. Інцидент стався вночі, проте уникнути серйозних наслідків вдалося завдяки відсутності інших авіарейсів у цей час.",
+  "posted": true,
+  "link": "https://kyivindependent.com/belarus-smuggler-balloon-hits-ryanair-plane-in-lithuania-airport/",
+  "msg_id": 269
+ },
+ {
+  "t": 1797709160.4633799,
+  "src": "Ukraine: Wird Putin von den eigenen Generälen getäuscht?",
+  "headline": "🗺 Чи обманюють генерали Путіна?",
+  "summary": "🗺 Чи обманюють генерали Путіна? На початку грудня російський диктатор Володимир Путін заявив про масштабні успіхи та просування своїх військ в Україні, які не відповідають реальній ситуації на фронті.",
+  "posted": true,
+  "link": "https://www.spiegel.de/ausland/ukraine-wird-putin-von-den-eigenen-generaelen-getaeuscht-a-7360c47c-0d79-4c33-80ca-c700106ce9b2#ref=rss",
+  "msg_id": 270
+ },
+ {
+  "t": 1797709163.9162095,
+  "src": "La Roumanie accuse la Russie d’attaques de drones en mer Noire, l’UE condamne « ces actions irresponsables »",
+  "headline": "(dup) La Roumanie accuse la Russie d’attaques de drones en mer Noire, l’UE condamne « ces actions irresponsables »",
+  "posted": false
+ },
+ {
+  "t": 1797709281.4380295,
+  "src": "Ukrainian journalists risk conscription as tensions with government mount",
+  "headline": "📰 Напруга між владою та медіа: журналісти «Української правди» зіткнулися з ризиком мобілізації",
+  "summary": "📰 Напруга між владою та медіа: журналісти «Української правди» зіткнулися з ризиком мобілізації Відносини між українським урядом та вітчизняними медіа залишаються напруженими через розслідування внутрішніх корупційних ризиків. Зокрема, одне з найпопулярніших онлайн-видань країни «Українська правда» заявляє про тиск з боку влади.",
+  "posted": true,
+  "link": "https://www.france24.com/en/tv-shows/spotlight/20261219-ukrainian-journalists-risk-conscription-as-tensions-with-government-mount",
+  "msg_id": 271
  }
 ]
