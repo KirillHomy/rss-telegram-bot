@@ -1,35 +1,5 @@
 [
  {
-  "t": 1797580983.303286,
-  "src": "Handmade, high-end — and barely hanging on. How Ukraine's independent brands try to survive wartime economy",
-  "headline": "👜 Виживання в умовах війни: як українські незалежні бренди розвивають виробництво попри кризу",
-  "summary": "👜 Виживання в умовах війни: як українські незалежні бренди розвивають виробництво попри кризу Українські виробники авторських товарів продовжують працювати та адаптуватися до економічних викликів воєнного часу. Серед них — бренд шкіряних виробів Poelle, заснований дизайнерами Павлом Попком та Петром Лишаком.",
-  "posted": true,
-  "link": "https://kyivindependent.com/handmade-high-end-and-barely-hanging-on-how-ukraines-independent-brands-try-to-survive-wartime-economy/",
-  "msg_id": 227
- },
- {
-  "t": 1797580986.857674,
-  "src": "Ukraine-Krieg: Russland meldet erneuten ukrainischen Angriff auf Krim-Brücke",
-  "headline": "(dup) Ukraine-Krieg: Russland meldet erneuten ukrainischen Angriff auf Krim-Brücke",
-  "posted": false
- },
- {
-  "t": 1797581684.5200322,
-  "src": "Japan in biggest military buildup since World War Two as fears grow over China’s power",
-  "headline": "🇯🇵 Японія здійснює найбільше військове нарощування з часів Другої світової війни",
-  "summary": "🇯🇵 Японія здійснює найбільше військове нарощування з часів Другої світової війни Японія готує свої збройні сили, промисловість та суспільство до можливого тривалого конфлікту. На тлі зростаючого занепокоєння щодо військової могутності Китаю країна реалізує масштабну програму мілітаризації, беручи до уваги уроки війни Росії проти України.",
-  "posted": true,
-  "link": "https://www.independent.co.uk/asia/japan/japan-war-military-china-weapons-b3105048.html",
-  "msg_id": 228
- },
- {
-  "t": 1797581688.5745103,
-  "src": "Ukraine strikes Russian bridge to Crimea, Moscow-installed official says",
-  "headline": "(dup) Ukraine strikes Russian bridge to Crimea, Moscow-installed official says",
-  "posted": false
- },
- {
   "t": 1797583567.2787337,
   "src": "Ukraine unlocks all 6 EU membership clusters, as focus shifts to rule of law reforms",
   "headline": "(dup) Ukraine unlocks all 6 EU membership clusters, as focus shifts to rule of law reforms",
@@ -502,5 +472,11 @@
   "posted": true,
   "link": "https://www.france24.com/en/tv-shows/spotlight/20261219-ukrainian-journalists-risk-conscription-as-tensions-with-government-mount",
   "msg_id": 271
+ },
+ {
+  "t": 1797711370.914049,
+  "src": "Exclusive: Drone chief Magyar unveils Operation Griffin's Claws, Kyiv's master plan to cut off Crimea",
+  "headline": "(dup) Exclusive: Drone chief Magyar unveils Operation Griffin's Claws, Kyiv's master plan to cut off Crimea",
+  "posted": false
  }
 ]
