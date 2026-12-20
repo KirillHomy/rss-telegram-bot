@@ -1,14 +1,5 @@
 [
  {
-  "t": 1797624143.5366166,
-  "src": "Rosatom, le géant du nucléaire russe, conforte sa position de levier d’influence du Kremlin à l’étranger",
-  "headline": "⚛️ Росатом зміцнює позиції важеля впливу Кремля за кордоном",
-  "summary": "⚛️ Росатом зміцнює позиції важеля впливу Кремля за кордоном Російський державний концерн «Росатом» продовжує відігравати ключову роль у стратегії Кремля, залишаючись ефективним інструментом геополітичного впливу на міжнародній арені. Попри глобальні санкційні обмеження проти Росії, компанія зберігає свої позиції у сфері атомної енергетики в різних країнах світу.",
-  "posted": true,
-  "link": "https://www.lemonde.fr/international/article/2026/12/18/rosatom-le-geant-du-nucleaire-russe-conforte-sa-position-de-levier-d-influence-du-kremlin-a-l-etranger_6822843_3210.html",
-  "msg_id": 244
- },
- {
   "t": 1797625091.605967,
   "src": "Ukraine proposes extending holiday ceasefires with Russia to prevent war from resuming",
   "headline": "🕊️ Україна пропонує продовжити святкові припинення вогню",
@@ -454,5 +445,14 @@
   "src": "General Staff: Russia has lost 1,696,624 troops in Ukraine since Feb. 24, 2022",
   "headline": "(dup) General Staff: Russia has lost 1,696,624 troops in Ukraine since Feb. 24, 2022",
   "posted": false
+ },
+ {
+  "t": 1797754598.6355166,
+  "src": "Russian drones turn Ukrainian city into kill zone",
+  "headline": "🔴 Краматорськ перетворюється на «зону ураження» через російські дрони — France 24",
+  "summary": "🔴 Краматорськ перетворюється на «зону ураження» через російські дрони — France 24 Російські безпілотники перетворюють Краматорськ на чергове місто в зоні суцільного ураження. Смертоносна повітряна зона розширилася на відстань до 30 кілометрів по обидва боки лінії фронту, де дрони атакують будь-який рухомий об'єкт.",
+  "posted": true,
+  "link": "https://www.france24.com/en/russian-drones-turn-ukrainian-city-into-kill-zone",
+  "msg_id": 286
  }
 ]
