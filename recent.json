@@ -1,17 +1,5 @@
 [
  {
-  "t": 1797667301.5889707,
-  "src": "General Staff: Russia has lost 1,694,757 troops in Ukraine since Feb. 24, 2022",
-  "headline": "(dup) General Staff: Russia has lost 1,694,757 troops in Ukraine since Feb. 24, 2022",
-  "posted": false
- },
- {
-  "t": 1797669962.0910673,
-  "src": "In Ukraine, raving to survive the war",
-  "headline": "(dup) In Ukraine, raving to survive the war",
-  "posted": false
- },
- {
   "t": 1797671764.2339392,
   "src": "How Zelensky finally ran out of patience with Trump and his friendship with Putin",
   "headline": "(dup) How Zelensky finally ran out of patience with Trump and his friendship with Putin",
@@ -532,5 +520,14 @@
   "posted": true,
   "link": "https://www.dw.com/en/ukrainian-holodomor-survivor-102-remembers-losing-family-to-famine/a-80266975?maca=en-rss-en-world-4025-rdf",
   "msg_id": 300
+ },
+ {
+  "t": 1797800078.2585669,
+  "src": "U.S. Senate fails to pass national defense bill, stalling Ukraine funding",
+  "headline": "🇺🇸 Сенат США не ухвалив проєкт оборонного бюджету, що гальмує фінансування допомоги Україні",
+  "summary": "🇺🇸 Сенат США не ухвалив проєкт оборонного бюджету, що гальмує фінансування допомоги Україні Сенат США не зміг затвердити проєкт Закону про проходження оборонної політики (NDAA). Це призвело до затримки у фінансуванні військової підтримки України.",
+  "posted": true,
+  "link": "https://kyivindependent.com/u-s-senate-fails-to-pass-national-defense-bill-stalling-ukraine-funding/",
+  "msg_id": 301
  }
 ]
