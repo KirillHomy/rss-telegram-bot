@@ -1,62 +1,5 @@
 [
  {
-  "t": 1797649424.2404525,
-  "src": "Ukraine reportedly strikes Russia's Ilsky oil refinery",
-  "headline": "🔥 Удар по Ілському НПЗ у Росії",
-  "summary": "🔥 Удар по Ілському НПЗ у Росії У ніч на 19 грудня українські сили завдали удару по Ілському нафтопереробному заводу, розташованому на півдні Росії. Про це повідомили низка моніторингових каналів.",
-  "posted": true,
-  "link": "https://kyivindependent.com/ukraine-reportedly-strikes-russias-ilsky-oil-refinery/",
-  "msg_id": 250
- },
- {
-  "t": 1797649427.8960655,
-  "src": "Putin humiliated again after Ukraine strikes key bridge to Crimea",
-  "headline": "(dup) Putin humiliated again after Ukraine strikes key bridge to Crimea",
-  "posted": false
- },
- {
-  "t": 1797649431.537293,
-  "src": "Ukraine launches fresh attack on Crimean Bridge in huge blow to Putin",
-  "headline": "(dup) Ukraine launches fresh attack on Crimean Bridge in huge blow to Putin",
-  "posted": false
- },
- {
-  "t": 1797649544.8010092,
-  "src": "In Italy, a new generation of peace activists pushes back as European countries rearm",
-  "headline": "🇮🇹 <b>В Італії новий поколіннєвий рух виступає проти переозброєння Європи</b>",
-  "summary": "🇮🇹 <b>В Італії новий поколіннєвий рух виступає проти переозброєння Європи</b> На тлі масштабного переозброєння європейських країн у відповідь на російську агресію проти України, в Італії активізувався новий рух мирних активістів. Молоде покоління висловлює відмову від участі у бойових діях та закликає юнаків обирати статус відмовників за переконаннями.",
-  "posted": true,
-  "link": "https://www.npr.org/2026/12/18/nx-s1-6079681/in-italy-a-new-generation-of-peace-activists-pushes-back-as-european-countries-rearm",
-  "msg_id": 251
- },
- {
-  "t": 1797649665.3414345,
-  "src": "Drones strike 3 ships off Romania's Black Sea coast",
-  "headline": "🚨 Атака дронів біля узбережжя Румунії",
-  "summary": "🚨 Атака дронів біля узбережжя Румунії У Чорному морі неподалік румунського узбережжя внаслідок ударів безпілотників зазнали пошкоджень три судна. Це перший вилад прякре собиття такого масштабу поблизу території країни-члена НАТО від початку активної ескалації в регіоні.",
-  "posted": true,
-  "link": "https://kyivindependent.com/drones-strike-3-ships-off-romanias-black-sea-coast/",
-  "msg_id": 252
- },
- {
-  "t": 1797649785.8701088,
-  "src": "Russian attack on Zaporizhzhia kills 1, injures 3, including 5-year-old child",
-  "headline": "📉 Атака на Запоріжжя: одна людина загинула, четверо поранені",
-  "summary": "📉 Атака на Запоріжжя: одна людина загинула, четверо поранені Унаслідок чергового російського удару по Запорізькій області загинув 44-річний чоловік. Про це повідомив голова Запорізької обласної військової адміністрації Михайло Семикін.",
-  "posted": true,
-  "link": "https://kyivindependent.com/russian-attack-on-zaporizhzhia-kills-1-injures-3-including-5-year-old-child/",
-  "msg_id": 253
- },
- {
-  "t": 1797650168.7452354,
-  "src": "UN Security Council to appoint caretaker after failing to agree on new secretary-general, diplomats say",
-  "headline": "Радбез ООН планує призначити тимчасового виконувача обов'язків 🇺🇳",
-  "summary": "Радбез ООН планує призначити тимчасового виконувача обов'язків 🇺🇳 Рада Безпеки ООН має намір призначити тимчасового керівника через нездатність членів органу дійти згоди щодо кандидатури нового генерального секретаря.",
-  "posted": true,
-  "link": "https://kyivindependent.com/un-security-council-to-appoint-caretaker-after-failing-to-agree-on-new-secretary-general-diplomats-say/",
-  "msg_id": 254
- },
- {
   "t": 1797665489.5774636,
   "src": "Europe-Russia relations are on a knife edge. Spy agencies disagree on what could happen next",
   "headline": "(dup) Europe-Russia relations are on a knife edge. Spy agencies disagree on what could happen next",
@@ -534,6 +477,21 @@
   "t": 1797778906.3431678,
   "src": "A Kramatorsk, dans l’est de l’Ukraine, le récit en photos d’une journée avec les « chasseurs de drones »",
   "headline": "(dup) A Kramatorsk, dans l’est de l’Ukraine, le récit en photos d’une journée avec les « chasseurs de drones »",
+  "posted": false
+ },
+ {
+  "t": 1797780718.7534385,
+  "src": "Zelensky announces almost 10 billion euros in EU aid to come by end of 2026",
+  "headline": "🇪🇺 Україна отримає майже €10 млрд допомоги від ЄС до кінця 2026 року",
+  "summary": "🇪🇺 Україна отримає майже €10 млрд допомоги від ЄС до кінця 2026 року Президент України Володимир Зеленський оголосив про надходження від Європейського Союзу майже 10 мільярдів євро макрофінансової допомоги. Залучення цих коштів заплановано реалізувати до кінця 2026 року.",
+  "posted": true,
+  "link": "https://kyivindependent.com/zelensky-announces-almost-10-billion-euros-in-eu-aid-to-come-by-end-of-2026/",
+  "msg_id": 295
+ },
+ {
+  "t": 1797780737.878847,
+  "src": "Russia kills 4 in Ukraine as Kyiv attacks Crimea's Kerch Bridge with 200 drones and missiles",
+  "headline": "(dup) Russia kills 4 in Ukraine as Kyiv attacks Crimea's Kerch Bridge with 200 drones and missiles",
   "posted": false
  }
 ]
