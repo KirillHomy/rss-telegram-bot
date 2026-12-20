@@ -1,11 +1,5 @@
 [
  {
-  "t": 1797671764.2339392,
-  "src": "How Zelensky finally ran out of patience with Trump and his friendship with Putin",
-  "headline": "(dup) How Zelensky finally ran out of patience with Trump and his friendship with Putin",
-  "posted": false
- },
- {
   "t": 1797675377.0799613,
   "src": "Three ships hit by drones off Romania’s Black Sea coast",
   "headline": "(dup) Three ships hit by drones off Romania’s Black Sea coast",
@@ -529,5 +523,14 @@
   "posted": true,
   "link": "https://kyivindependent.com/u-s-senate-fails-to-pass-national-defense-bill-stalling-ukraine-funding/",
   "msg_id": 301
+ },
+ {
+  "t": 1797804182.5738418,
+  "src": "Canada to provide $3.15 billion to help support Ukraine's 2027 budget, Zelensky says",
+  "headline": "🇨🇦 Канада надасть понад 3 мільярди доларів на підтримку бюджету України",
+  "summary": "🇨🇦 Канада надасть понад 3 мільярди доларів на підтримку бюджету України Канада виділить 3,15 мільярда доларів США для підтримки державного бюджету України на 2027 рік. Про це заявив Президент України Володимир Зеленський.",
+  "posted": true,
+  "link": "https://kyivindependent.com/canada-to-provide-3-15-billion-to-help-support-ukraines-2027-budget-zelensky-says/",
+  "msg_id": 303
  }
 ]
