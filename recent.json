@@ -1,38 +1,5 @@
 [
  {
-  "t": 1797590801.860714,
-  "src": "Russian attacks kill 5, injure at least 46 across Ukraine over past day as Zaporizhzhia Oblast reports 20 wounded, including children",
-  "headline": "🚨 Внаслідок російських обстрілів України за добу загинули 5 людей, щонайменше 46 поранені",
-  "summary": "🚨 Внаслідок російських обстрілів України за добу загинули 5 людей, щонайменше 46 поранені Протягом минулої доби російські війська завдали чергових ударів по регіонах України. Внаслідок ворожих атак загинули п'ятеро цивільних осіб, ще щонайменше 46 людей отримали поранення.",
-  "posted": true,
-  "link": "https://kyivindependent.com/russian-attacks-kill-5-injure-at-least-46-across-ukraine-over-past-day-as-zaporizhzhia-oblast-reports-20-wounded-including-children/",
-  "msg_id": 233
- },
- {
-  "t": 1797592574.9147985,
-  "src": "Ukraine broadens its EU negotiations in a major symbolic step toward membership",
-  "headline": "(dup) Ukraine broadens its EU negotiations in a major symbolic step toward membership",
-  "posted": false
- },
- {
-  "t": 1797592696.5839915,
-  "src": "Ukraine's National Guard expands foreign recruitment with launch of new enlistment center",
-  "headline": "🪖 Нацгвардія України розширює залучення іноземних добровольців",
-  "summary": "🪖 Нацгвардія України розширює залучення іноземних добровольців В Україні відкрили новий рекрутинговий центр Нацгвардії, спрямований на посилення залучення іноземних громадян до лав Збройних сил. Іноземці служать у підрозділах на загальних підставах з українськими військовими, підписуючи офіційний контракт.",
-  "posted": true,
-  "link": "https://kyivindependent.com/ukraines-national-guard-expands-foreign-recruitment-with-launch-of-new-enlistment-center/",
-  "msg_id": 234
- },
- {
-  "t": 1797594401.0473614,
-  "src": "Goldschatz: Rumänien verlangt 91,5 Tonnen Gold von Russland zurück",
-  "headline": "🏛️ Румунія вимагає від Росії повернути 91,5 тонни золота",
-  "summary": "🏛️ Румунія вимагає від Росії повернути 91,5 тонни золота Румунія поновила вимоги до Російської Федерації щодо повернення свого національного золотого запасу, який був переданий на зберігання Москві під час Першої світової війни.",
-  "posted": true,
-  "link": "https://www.spiegel.de/wirtschaft/goldschatz-rumaenien-verlangt-91-5-tonnen-gold-von-russland-zurueck-a-d80721e5-cc69-453c-8fcd-f394050258b8#ref=rss",
-  "msg_id": 235
- },
- {
   "t": 1797598016.499328,
   "src": "Church on historic Khortytsia Island catches fire just days after Russia destroys Cossack-era ships",
   "headline": "📍 На острові Хортиця сталася пожежа в церкві історико-культурного комплексу",
@@ -502,5 +469,14 @@
   "posted": true,
   "link": "https://kyivindependent.com/ukraine-wants-to-return-2-000-civilians-imprisoned-by-russia-ombudsman-says/",
   "msg_id": 279
+ },
+ {
+  "t": 1797725027.0412924,
+  "src": "How a Russian company recruits and spies on Africans to fight in Ukraine",
+  "headline": "🌍 Вербування та стеження: як РФ залучає громадян африканських країн до війни проти України",
+  "summary": "🌍 Вербування та стеження: як РФ залучає громадян африканських країн до війни проти України Французьке видання Le Monde опублікувало розслідування про діяльність російських компаній, які вербують громадян африканських країн для участі у бойових діях на території України. Окрім рекрутингу, мережі використовуються для збору розвідувальних даних та стеження за іноземцями.",
+  "posted": true,
+  "link": "https://www.lemonde.fr/en/le-monde-africa/article/2026/12/20/how-a-russian-company-recruits-and-spies-on-africans-to-fight-in-ukraine_6808540_124.html",
+  "msg_id": 280
  }
 ]
