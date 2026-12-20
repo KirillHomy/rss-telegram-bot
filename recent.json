@@ -1,47 +1,5 @@
 [
  {
-  "t": 1797625091.605967,
-  "src": "Ukraine proposes extending holiday ceasefires with Russia to prevent war from resuming",
-  "headline": "🕊️ Україна пропонує продовжити святкові припинення вогню",
-  "summary": "🕊️ Україна пропонує продовжити святкові припинення вогню Президент Володимир Зеленський заявив про доцільність продовження режимів припинення вогню під час святкових днів, аби не допустити відновлення повномасштабних бойових дій. За його словами, такий крок міг би стати запобіжником для повернення до активної фази війни.",
-  "posted": true,
-  "link": "https://kyivindependent.com/ukraine-proposes-extending-holiday-ceasefires-with-russia-to-prevent-war-from-resuming-zelensky-says/",
-  "msg_id": 245
- },
- {
-  "t": 1797625211.940656,
-  "src": "Inside the Chornobyl Exclusion Zone, Ukrainian crews hunt Russian drones bound for Kyiv",
-  "headline": "☢️ Полювання на дроти у Чорнобильській зоні: як українські військові захищають підступи до Києва",
-  "summary": "☢️ Полювання на дроти у Чорнобильській зоні: як українські військові захищають підступи до Києва У Чорнобильській зоні відчуження українські мобільні вогневі групи цілодобово несуть службу, перехоплюючи російські ударні дрони, які окупанти спрямовують у бік Києва. Через складний радіаційний ландшафт та віддаленість території військовим доводиться діяти в екстремальних умовах, поєднуючи завдання пр",
-  "posted": true,
-  "link": "https://kyivindependent.com/inside-the-chornobyl-exclusion-zone-ukrainian-crews-hunt-russian-drones-bound-for-kyiv/",
-  "msg_id": 246
- },
- {
-  "t": 1797625215.6806417,
-  "src": "Death toll from Serbia's explosives factory blasts rises to 16",
-  "headline": "(dup) Death toll from Serbia's explosives factory blasts rises to 16",
-  "posted": false
- },
- {
-  "t": 1797625332.2693841,
-  "src": "Economists expect Ukraine's economy to shrink for second straight year in 2027",
-  "headline": "📉 Економіка України: прогнози на 2027 рік",
-  "summary": "📉 Економіка України: прогнози на 2027 рік У 2027 році економіка України може скоротитися другий рік поспіль. До такого висновку прийшли економісти, чиї прогнози публікує видання The Kyiv Independent.",
-  "posted": true,
-  "link": "https://kyivindependent.com/economists-expect-ukraines-economy-to-shrink-for-second-straight-year-in-2027/",
-  "msg_id": 247
- },
- {
-  "t": 1797625452.5872586,
-  "src": "Ukraine strikes Russian military airfield in Bryansk Oblast, troop concentrations in occupied territories, General Staff says",
-  "headline": "✈️ Удар по аеродрому «Сеща» та позиціях військ РФ: Генштаб ЗСУ повідомив про нові результати операцій",
-  "summary": "✈️ Удар по аеродрому «Сеща» та позиціях військ РФ: Генштаб ЗСУ повідомив про нові результати операцій Сили оборони України завдали удару по російському військовому аеродрому «Сеща» у Брянській області РФ, а також уразили скупчення живої сили окупантів на тимчасово окупованих територіях. Про це йдеться в офіційному зведенні Генерального штабу ЗСУ.",
-  "posted": true,
-  "link": "https://kyivindependent.com/ukraine-strikes-russian-military-airfield-in-bryansk-oblast-troop-concentrations-in-occupied-territories-general-staff-says/",
-  "msg_id": 248
- },
- {
   "t": 1797649424.2404525,
   "src": "Ukraine reportedly strikes Russia's Ilsky oil refinery",
   "headline": "🔥 Удар по Ілському НПЗ у Росії",
@@ -454,5 +412,14 @@
   "posted": true,
   "link": "https://www.france24.com/en/russian-drones-turn-ukrainian-city-into-kill-zone",
   "msg_id": 286
+ },
+ {
+  "t": 1797759206.9695058,
+  "src": "Ukraine-Krieg: Russland berichtet neuen Angriff auf Krimbrücke",
+  "headline": "💥 Росія заявила про нову атаку на Кримський міст",
+  "summary": "💥 Росія заявила про нову атаку на Кримський міст Влада РФ повідомила про чергову спробу удару по мосту через Керченську протоку. За даними російської сторони, об'єктом атаки стала транспортна артерія, яка залишалася функціонуючою після попередніх пошкоджень.",
+  "posted": true,
+  "link": "https://www.spiegel.de/ausland/ukraine-krieg-russland-berichtet-neuen-angriff-auf-krimbruecke-a-6b038cf2-5b35-4835-a7ae-4ce15f85211a#ref=rss",
+  "msg_id": 287
  }
 ]
