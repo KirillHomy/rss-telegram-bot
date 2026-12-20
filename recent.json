@@ -1,29 +1,5 @@
 [
  {
-  "t": 1797665489.5774636,
-  "src": "Europe-Russia relations are on a knife edge. Spy agencies disagree on what could happen next",
-  "headline": "(dup) Europe-Russia relations are on a knife edge. Spy agencies disagree on what could happen next",
-  "posted": false
- },
- {
-  "t": 1797665495.183577,
-  "src": "Smoke seen near aviation plant in Russia's Rostov Oblast amid Ukrainian attack",
-  "headline": "🔥 У Ростовській області РФ сталася пожежа біля авіазаводу на тлі атаки дронів",
-  "summary": "🔥 У Ростовській області РФ сталася пожежа біля авіазаводу на тлі атаки дронів У ніч на суботу російські Telegram-канали повідомили про звуки вибухів поблизу авіаційного підприємства «Роствертол» у Ростовській області РФ. За інформацією місцевих жителів, інцидент стався під час атаки безпілотників.",
-  "posted": true,
-  "link": "https://kyivindependent.com/smoke-seen-near-aviation-plant-in-russias-rostov-oblast-amid-ukrainian-attack/",
-  "msg_id": 255
- },
- {
-  "t": 1797665616.2842548,
-  "src": "Débris de drones, hérissons antichars, carcasses de dauphins, nids de flamants roses abandonnés… Au cœur du parc national des limans de Touzly, les ravages de la guerre en Ukraine",
-  "headline": "🌿 Екологічні наслідки війни: як бойові дії нищать національний парк «Тузлівські лимани»",
-  "summary": "🌿 Екологічні наслідки війни: як бойові дії нищать національний парк «Тузлівські лимани» Військові дії в Україні завдають серйозної шкоди унікальним природним екосистемам. Французьке видання Le Monde опублікувало матеріал про руйнівний вплив війни на територію Національного природного парку «Тузлівські лимани», що розташований на узбережжі Чорного моря в Одеській області.",
-  "posted": true,
-  "link": "https://www.lemonde.fr/m-le-mag/article/2026/12/19/debris-de-drones-herissons-antichars-carcasses-de-dauphins-nids-de-flamants-roses-abandonnes-au-c-ur-du-parc-national-des-limans-de-touzly-les-ravages-de-la-guerre-en-ukraine_6823389_4500055.html",
-  "msg_id": 256
- },
- {
   "t": 1797667301.5889707,
   "src": "General Staff: Russia has lost 1,694,757 troops in Ukraine since Feb. 24, 2022",
   "headline": "(dup) General Staff: Russia has lost 1,694,757 troops in Ukraine since Feb. 24, 2022",
@@ -547,5 +523,14 @@
   "src": "Ukraine says fresh strikes on Crimean Bridge have fully cut transport",
   "headline": "(dup) Ukraine says fresh strikes on Crimean Bridge have fully cut transport",
   "posted": false
+ },
+ {
+  "t": 1797796031.2616658,
+  "src": "Ukrainian Holodomor survivor, 102, remembers losing family to famine",
+  "headline": "🕯 «Пам’ятаю голод і смерть»: 102-річний свідок Голодомору поділився спогадами про трагедію",
+  "summary": "🕯 «Пам’ятаю голод і смерть»: 102-річний свідок Голодомору поділився спогадами про трагедію Понад 90 років минуло з часу Голодомору в Україні — штучного голоду, створеного радянським режимом, який забрав життя майже 4 мільйонів людей. 102-річний Михайло Руденко досі чітко пам’ятає той період, коли його родина опинилася на межі виживання.",
+  "posted": true,
+  "link": "https://www.dw.com/en/ukrainian-holodomor-survivor-102-remembers-losing-family-to-famine/a-80266975?maca=en-rss-en-world-4025-rdf",
+  "msg_id": 300
  }
 ]
