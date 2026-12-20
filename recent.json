@@ -1,32 +1,5 @@
 [
  {
-  "t": 1797602533.3723214,
-  "src": "'Shared success': Ukraine, Moldova reach milestone in EU accession bids",
-  "headline": "🇪🇺 Україна та Молдова досягли нового етапу в переговорах про вступ до ЄС",
-  "summary": "🇪🇺 Україна та Молдова досягли нового етапу в переговорах про вступ до ЄС Європейський Союз відкрив усі решту напрямків переговорів щодо членства з Україною та Молдовою. Цей крок демонструє суттєвий прогрес обох країн на шляху до інтеграції у блок, незважаючи на затримки, пов'язані з позицією Угорщини, та виклики воєнного часу.",
-  "posted": true,
-  "link": "https://www.france24.com/en/europe/20261218-shared-success-ukraine-moldova-reach-milestone-in-eu-accession-bids",
-  "msg_id": 241
- },
- {
-  "t": 1797604312.0203817,
-  "src": "Sweden pledges additional $68 million in military aid to Ukraine",
-  "headline": "🇸🇪 Швеція виділяє новий пакет військової допомоги Україні на $68 мільйонів",
-  "summary": "🇸🇪 Швеція виділяє новий пакет військової допомоги Україні на $68 мільйонів Уряд Швеції оголосив про надання додаткового пакету підтримки України вартістю 68 мільйонів доларів (700 мільйонів шведських крон). Основна частина цих коштів буде спрямована на закупівлю необхідного озброєння через міжнародні ініціативи.",
-  "posted": true,
-  "link": "https://kyivindependent.com/sweden-pledges-additional-68-million-in-military-aid-to-ukraine/",
-  "msg_id": 242
- },
- {
-  "t": 1797606173.8672326,
-  "src": "Ballerina Nataliia Korobochka killed in Russian attack on Zaporizhzhia",
-  "headline": "У Запоріжжі внаслідок російського обстрілу загинула балерина Наталія Коробочка",
-  "summary": "У Запоріжжі внаслідок російського обстрілу загинула балерина Наталія Коробочка Внаслідок російської атаки на Запоріжжя загинула артистка балету Наталія Коробочка. Вона присвятила сценічній діяльності понад 20 років. Про втрату повідомили у культурному закладі «Дім актора».",
-  "posted": true,
-  "link": "https://kyivindependent.com/ballerina-nataliia-korobochka-killed-in-russian-attack-on-zaporizhzhia/",
-  "msg_id": 243
- },
- {
   "t": 1797624143.5366166,
   "src": "Rosatom, le géant du nucléaire russe, conforte sa position de levier d’influence du Kremlin à l’étranger",
   "headline": "⚛️ Росатом зміцнює позиції важеля впливу Кремля за кордоном",
@@ -448,5 +421,14 @@
   "src": "Russian airstrikes kill 3, injure 20 in Zaporizhzhia",
   "headline": "(dup) Russian airstrikes kill 3, injure 20 in Zaporizhzhia",
   "posted": false
+ },
+ {
+  "t": 1797743767.0034795,
+  "src": "‘Dictators are working better and better together’: Belarusian activist Ales Bialiatski on fight for democracy in Europe",
+  "headline": "1613 днів ув’язнення: Алесь Біляцки про боротьбу за демократію в Європі ⚖️",
+  "summary": "1613 днів ув’язнення: Алесь Біляцки про боротьбу за демократію в Європі ⚖️ Лауреат Нобелівської премії миру та білоруський правозахисник Алесь Біляцки поділився роздумами про загрози свободі, які становлять сучасні авторитарні режими. За його словами, диктатури у світі налагоджують все тіснішу співпрацю, проте він розглядає теперішню ситуацію як «останній спалах пострадянського минулого».",
+  "posted": true,
+  "link": "https://www.theguardian.com/world/2026/dec/20/belarusian-activist-ales-bialiatski-fight-democracy-europe",
+  "msg_id": 282
  }
 ]
