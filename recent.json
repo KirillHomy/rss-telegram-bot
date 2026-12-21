@@ -1,50 +1,5 @@
 [
  {
-  "t": 1797760005.8619075,
-  "src": "Neuer ukrainischer Angriff auf Krim-Brücke",
-  "headline": "(dup) Neuer ukrainischer Angriff auf Krim-Brücke",
-  "posted": false
- },
- {
-  "t": 1797760902.4138205,
-  "src": "US intelligence ‘claims Russia was behind deadly Serbia explosion’ as Belgrade seeks help",
-  "headline": "(dup) US intelligence ‘claims Russia was behind deadly Serbia explosion’ as Belgrade seeks help",
-  "posted": false
- },
- {
-  "t": 1797761767.336208,
-  "src": "Trump just can’t stop talking about the water and his hatred for sharks",
-  "headline": "(dup) Trump just can’t stop talking about the water and his hatred for sharks",
-  "posted": false
- },
- {
-  "t": 1797762684.613452,
-  "src": "Romanian president blames Russia for drone attacks on 3 ships in Black Sea",
-  "headline": "(dup) Romanian president blames Russia for drone attacks on 3 ships in Black Sea",
-  "posted": false
- },
- {
-  "t": 1797762764.928787,
-  "src": "Russian attacks kill seven, injure at least 88 across Ukraine, with 65 wounded in Zaporizhzhia Oblast alone",
-  "headline": "🚨 Унаслідок російських атак по Україні загинули семеро людей, ще щонайменше 88 дістали поранення",
-  "summary": "🚨 Унаслідок російських атак по Україні загинули семеро людей, ще щонайменше 88 дістали поранення Протягом останньої доби російські війська завдали серії ударів по території України. Унаслідок обстрілів загинули щонайменше семеро цивільних осіб, ще не менш ніж 88 людей отримали поранення різного ступеня тяжкості.",
-  "posted": true,
-  "link": "https://kyivindependent.com/russian-attacks-kill-seven-injure-at-least-88-across-ukraine-with-65-wounded-in-zaporizhzhia-oblast-alone/",
-  "msg_id": 288
- },
- {
-  "t": 1797762769.7301874,
-  "src": "War in Ukraine: Russian drones have turned Kramatorsk into a kill zone",
-  "headline": "(dup) War in Ukraine: Russian drones have turned Kramatorsk into a kill zone",
-  "posted": false
- },
- {
-  "t": 1797762774.0568554,
-  "src": "4 dead and dozens injured following Russian strikes on Ukrainian city",
-  "headline": "(dup) 4 dead and dozens injured following Russian strikes on Ukrainian city",
-  "posted": false
- },
- {
   "t": 1797763643.8263009,
   "src": "Putin’s history of breaking ceasefires as Ukrainians doubt Trump’s Christmas truce will hold",
   "headline": "⚠️ Історія порушень: в Україні скептично оцінюють можливості припинення вогню за ініціативи Трампа",
@@ -562,5 +517,14 @@
   "posted": true,
   "link": "https://kyivindependent.com/russian-daytime-strike-kills-16-year-old-boy-in-vinnytsia-oblast/",
   "msg_id": 331
+ },
+ {
+  "t": 1797893174.2744226,
+  "src": "US ambassador links Belgium's F-35 purchase to its ability to arm Ukraine",
+  "headline": "✈️ Посол США закликав Бельгію прискорити закупівлю F-35 заради безпеки Європи та України",
+  "summary": "✈️ Посол США закликав Бельгію прискорити закупівлю F-35 заради безпеки Європи та України США закликають уряд Бельгії не затягувати з придбанням винищувачів F-35. За словами американського посла, ця закупівля є критично важливою для зміцнення обороноздатності Європи на тлі зростаючих безпекових загроз, спричинених війною Росії проти України.",
+  "posted": true,
+  "link": "https://kyivindependent.com/us-ambassador-links-belgiums-f-35-purchase-to-its-ability-to-arm-ukraine/",
+  "msg_id": 332
  }
 ]
