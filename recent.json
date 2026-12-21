@@ -1,14 +1,5 @@
 [
  {
-  "t": 1797692527.1607258,
-  "src": "World Aquatics freezes Russia's place in women's water polo after Portugal enforces EU sports ban",
-  "headline": "🏊‍♂️ World Aquatics заморозила місце збірної РФ у жіночому водному поло через спортивний бан у Португалії",
-  "summary": "🏊‍♂️ World Aquatics заморозила місце збірної РФ у жіночому водному поло через спортивний бан у Португалії Міжнародна федерація плавання (World Aquatics) була змушена заморозити місце жіночої збірної Росії з водного поло на кваліфікаційному турнірі до Кубка світу. Це сталося після того, як влада Португалії застосувала спортивні санкції ЄС і відмовила російським спортсменкам у в'їзді до країни.",
-  "posted": true,
-  "link": "https://kyivindependent.com/world-aquatics-freezes-russias-place-in-womens-water-polo-after-portugal-enforces-eu-sports-ban/",
-  "msg_id": 264
- },
- {
   "t": 1797708762.148084,
   "src": "Ukraine's drone chief Magyar on record Russian losses, isolating Crimea, and the future of war",
   "headline": "✈️ Командир підрозділу БпЛА «Мадяρ» розповів про втрати РФ, ізоляцію Криму та майбутнє війни",
@@ -469,5 +460,14 @@
   "src": "Pope Leo XIV urges Russia, Ukraine to honor holiday ceasefires",
   "headline": "(dup) Pope Leo XIV urges Russia, Ukraine to honor holiday ceasefires",
   "posted": false
+ },
+ {
+  "t": 1797830186.1876893,
+  "src": "Mykhaïlo Fedorov, ex-ministre de la défense ukrainien : « Nous vivons la dernière guerre faite par des humains »",
+  "headline": "🤖 «Це остання війна, яку ведуть люди»: Михайло Федоров про майбутнє конфліктів",
+  "summary": "🤖 «Це остання війна, яку ведуть люди»: Михайло Федоров про майбутнє конфліктів Колишній міністр оборони України Михайло Федоров в інтерв'ю французькому видатному медіа Le Monde заявив, що нинішня війна в Україні знаменує собою історичний переломний момент у веденні бойових дій. За його словами, розгортання технологій та штучного інтелекту на полі бою свідчить про те, що майбутні конфлікти залежати",
+  "posted": true,
+  "link": "https://www.lemonde.fr/international/article/2026/12/21/mykhailo-fedorov-ex-ministre-de-la-defense-ukrainien-nous-vivons-la-derniere-guerre-faite-par-des-humains_6823980_3210.html",
+  "msg_id": 305
  }
 ]
