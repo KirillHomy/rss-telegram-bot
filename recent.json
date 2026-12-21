@@ -1,14 +1,5 @@
 [
  {
-  "t": 1797745597.973925,
-  "src": "In Kharkiv, Some People collective keeps culture alive despite war",
-  "headline": "🎭 У Харкові колектив Some People розвиває культуру попри близькість до фронту",
-  "summary": "🎭 У Харкові колектив Some People розвиває культуру попри близькість до фронту У Харкові, який розташований менш ніж за 30 кілометрів від лінії фронту, ініціативна група Some People продовжує підтримувати культурне життя міста. У 2023 році художній колектив відкрив «Центр нової культури» у приміщенні колишньої радянської фабрики.",
-  "posted": true,
-  "link": "https://www.france24.com/en/europe/20261220-kharkiv-some-people-collective-raving-culture-war-ukraine",
-  "msg_id": 284
- },
- {
   "t": 1797747369.834734,
   "src": "Neither at war nor at peace, NATO weighs security needs on its eastern flank as new challenges loom",
   "headline": "🛡️ НАТО посилює безпеку на східному фланзі на тлі нових викликів",
@@ -514,5 +505,50 @@
   "posted": true,
   "link": "https://kyivindependent.com/ukraine-wants-to-build-business-ties-in-africa-its-proving-harder-than-expected/",
   "msg_id": 327
+ },
+ {
+  "t": 1797876109.8521144,
+  "src": "Nach Angriff der Ukraine auf Krim-Brücke: Erste Züge fahren wieder",
+  "headline": "(dup) Nach Angriff der Ukraine auf Krim-Brücke: Erste Züge fahren wieder",
+  "posted": false
+ },
+ {
+  "t": 1797876117.0060453,
+  "src": "EU sends experts to Serbia to help investigate explosives factory blasts",
+  "headline": "(dup) EU sends experts to Serbia to help investigate explosives factory blasts",
+  "posted": false
+ },
+ {
+  "t": 1797876120.6214664,
+  "src": "Polish authorities arrest four for alleged sabotage on behalf of Russia",
+  "headline": "(dup) Polish authorities arrest four for alleged sabotage on behalf of Russia",
+  "posted": false
+ },
+ {
+  "t": 1797876124.4055638,
+  "src": "Ukraine target Putin’s £3 billion Kerch bridge 20 times in just one day",
+  "headline": "(dup) Ukraine target Putin’s £3 billion Kerch bridge 20 times in just one day",
+  "posted": false
+ },
+ {
+  "t": 1797876133.0278158,
+  "src": "Poland foils Russian plot to set fire to tires destined for Ukrainian military vehicles",
+  "headline": "(dup) Poland foils Russian plot to set fire to tires destined for Ukrainian military vehicles",
+  "posted": false
+ },
+ {
+  "t": 1797876146.016363,
+  "src": "Russia suspends rail traffic on Kerch bridge after Ukraine’s latest strike",
+  "headline": "(dup) Russia suspends rail traffic on Kerch bridge after Ukraine’s latest strike",
+  "posted": false
+ },
+ {
+  "t": 1797876157.1489782,
+  "src": "‘There’s a visible threat’: How Poland is racing to secure its border with Russian exclave",
+  "headline": "🛡 Польща посилює безпеку на кордоні з російським анклавом",
+  "summary": "🛡 Польща посилює безпеку на кордоні з російським анклавом Польські Збройні сили створюють мережу нових складів поблизу кордону з Калінінградською областю РФ та активно накопичують там оборонні конструкції. Такі заходи вживаються на тлі зростання напруженості та потенційних загроз із боку Росії.",
+  "posted": true,
+  "link": "https://www.independent.co.uk/news/world/europe/poland-border-security-russia-kaliningrad-b3106401.html",
+  "msg_id": 328
  }
 ]
