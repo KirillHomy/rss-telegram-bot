@@ -1,20 +1,5 @@
 [
  {
-  "t": 1797753702.9070315,
-  "src": "General Staff: Russia has lost 1,696,624 troops in Ukraine since Feb. 24, 2022",
-  "headline": "(dup) General Staff: Russia has lost 1,696,624 troops in Ukraine since Feb. 24, 2022",
-  "posted": false
- },
- {
-  "t": 1797754598.6355166,
-  "src": "Russian drones turn Ukrainian city into kill zone",
-  "headline": "🔴 Краматорськ перетворюється на «зону ураження» через російські дрони — France 24",
-  "summary": "🔴 Краматорськ перетворюється на «зону ураження» через російські дрони — France 24 Російські безпілотники перетворюють Краматорськ на чергове місто в зоні суцільного ураження. Смертоносна повітряна зона розширилася на відстань до 30 кілометрів по обидва боки лінії фронту, де дрони атакують будь-який рухомий об'єкт.",
-  "posted": true,
-  "link": "https://www.france24.com/en/russian-drones-turn-ukrainian-city-into-kill-zone",
-  "msg_id": 286
- },
- {
   "t": 1797759206.9695058,
   "src": "Ukraine-Krieg: Russland berichtet neuen Angriff auf Krimbrücke",
   "headline": "💥 Росія заявила про нову атаку на Кримський міст",
@@ -550,5 +535,32 @@
   "posted": true,
   "link": "https://kyivindependent.com/investigation-how-czech-machine-tools-used-by-russian-arms-makers-kept-flowing-after-eu-ban/",
   "msg_id": 329
+ },
+ {
+  "t": 1797885099.0156028,
+  "src": "EU says it’s perturbed by reports linking Russia to Serbian explosion",
+  "headline": "(dup) EU says it’s perturbed by reports linking Russia to Serbian explosion",
+  "posted": false
+ },
+ {
+  "t": 1797885104.0738797,
+  "src": "Serbien: Steckt der Kreml hinter dem Inferno? Viele Serben halten Russland für einen Freund, noch immer",
+  "headline": "(dup) Serbien: Steckt der Kreml hinter dem Inferno? Viele Serben halten Russland für einen Freund, noch immer",
+  "posted": false
+ },
+ {
+  "t": 1797885107.9673815,
+  "src": "Zelensky pledges to bolster air defenses in Zaporizhzhia as new wave of Russian attacks hits city",
+  "headline": "(dup) Zelensky pledges to bolster air defenses in Zaporizhzhia as new wave of Russian attacks hits city",
+  "posted": false
+ },
+ {
+  "t": 1797885116.784634,
+  "src": "Trump is ‘encouraging’ Putin by using Russian talking points, former MI6 chief warns",
+  "headline": "⚠️ Ексглава МІ-6: Риторика Трампа підігрує Путіну",
+  "summary": "⚠️ Ексглава МІ-6: Риторика Трампа підігрує Путіну Колишній керівник британської розвідки МІ-6 сер Джон Соверс заявив, що заяви Дональда Трампа щодо війни в Україні фактично заохочують президента Росії Володимира Путіна. За його словами, використання американським політиком кремлівських тез під час передвиборчої кампанії підриває зусилля західних партнерів із підтримки Києва.",
+  "posted": true,
+  "link": "https://www.independent.co.uk/news/world/europe/serbia-donald-trump-putin-russia-ukraine-b3106349.html",
+  "msg_id": 330
  }
 ]
