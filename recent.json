@@ -1,47 +1,5 @@
 [
  {
-  "t": 1797689018.587427,
-  "src": "Japan pledges $3.5 billion World Bank 2027 budget support to Ukraine, Zelensky says",
-  "headline": "🇯🇵 Японія виділить Україні $3,5 мільярда через Світовий банк",
-  "summary": "🇯🇵 Японія виділить Україні $3,5 мільярда через Світовий банк Японія надасть Україні 3,5 мільярда доларів бюджетної підтримки через механізми Світового банку. Про це повідомив Президент України Володимир Зеленський за результатами переговорів із японською стороною.",
-  "posted": true,
-  "link": "https://kyivindependent.com/japan-pledges-3-5-billion-world-bank-2027-budget-support-to-ukraine-zelensky-says/",
-  "msg_id": 260
- },
- {
-  "t": 1797689144.3866122,
-  "src": "Stalin is back in fashion in Russia",
-  "headline": "🇺🇸 У Росії знову зростає популярність Сталіна на тлі реабілітації радянського минулого",
-  "summary": "🇺🇸 У Росії знову зростає популярність Сталіна на тлі реабілітації радянського минулого У Росії вийшов новий мінісеріал режисера Володимира Бортка «Сталін», який відбиває сучасні тенденції реабілітації та романтизації постаті радянського диктатора. Проєкт демонструє відсутність тонкощів у зображенні історичних подій та пропагує ностальгію за тоталітарним минулим.",
-  "posted": true,
-  "link": "https://kyivindependent.com/stalin-is-back-in-fashion-in-russia/",
-  "msg_id": 261
- },
- {
-  "t": 1797689265.0115929,
-  "src": "Scallops are in. Sharks are out. Why Trump can’t stop talking about the water",
-  "headline": "🦈 Дональд Трамп знову зосередив публічну увагу на морській тематиці",
-  "summary": "🦈 Дональд Трамп знову зосередив публічну увагу на морській тематиці Під час різдвяних свят у своєму маєтку в Палм-Біч, штат Флорида, колишній президент США Дональд Трамп традиційно присвятив значну частину своїх виступів та розмов темам, пов'язаним із водою, кораблями та океанською фауною. Зокрема, у своїх зверненнях він неодноразово згадував акул, різноманітні водні обмеження та історичні аналогі",
-  "posted": true,
-  "link": "https://www.independent.co.uk/news/world/americas/donald-trump-water-sharks-calvin-coolidge-florida-b3105683.html",
-  "msg_id": 262
- },
- {
-  "t": 1797689766.001242,
-  "src": "Romanian president blames Russia for drone attacks against 3 ships in Black Sea",
-  "headline": "(dup) Romanian president blames Russia for drone attacks against 3 ships in Black Sea",
-  "posted": false
- },
- {
-  "t": 1797689921.681157,
-  "src": "Russia is preparing for war with Nato, Estonian defence minister claims",
-  "headline": "🇪🇪 Росія готується до війни з НАТО",
-  "summary": "🇪🇪 Росія готується до війни з НАТО Міністерство оборони Естонії заявляє про активну підготовку країни до можливого військового конфлікту з Росією. За словами посадовців, Кремль відновлює свій військовий потенціал швидше, ніж прогнозувалося раніше, що створює безпосередню загрозу для безпеки країн Балтії та всього Альянсу.",
-  "posted": true,
-  "link": "https://www.independent.co.uk/news/world/europe/estonia-defence-minister-russia-war-nato-b3105675.html",
-  "msg_id": 263
- },
- {
   "t": 1797692527.1607258,
   "src": "World Aquatics freezes Russia's place in women's water polo after Portugal enforces EU sports ban",
   "headline": "🏊‍♂️ World Aquatics заморозила місце збірної РФ у жіночому водному поло через спортивний бан у Португалії",
@@ -504,6 +462,12 @@
   "t": 1797814899.6927905,
   "src": "Fresh strikes on Crimea bridge have 'cut off all connections' to Russia, Ukraine says",
   "headline": "(dup) Fresh strikes on Crimea bridge have 'cut off all connections' to Russia, Ukraine says",
+  "posted": false
+ },
+ {
+  "t": 1797820278.8369715,
+  "src": "Pope Leo XIV urges Russia, Ukraine to honor holiday ceasefires",
+  "headline": "(dup) Pope Leo XIV urges Russia, Ukraine to honor holiday ceasefires",
   "posted": false
  }
 ]
