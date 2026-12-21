@@ -1,23 +1,5 @@
 [
  {
-  "t": 1797719576.1264372,
-  "src": "Christmas in Ukraine: Bombarded by Russia and hoping for a miracle",
-  "headline": "🎄 Різдво в Україні: стійкість попри обстріли та морози",
-  "summary": "🎄 Різдво в Україні: стійкість попри обстріли та морози Попри постійні відключення електроенергії та суворі зимові морози, українці намагаються зберігати святковий настрій. Умови війни не зупиняють громадян від дотримання давніх традицій та пошуку надії у спілкуванні з рідними та близькими.",
-  "posted": true,
-  "link": "https://www.dw.com/en/christmas-in-ukraine-bombarded-by-russia-and-hoping-for-a-miracle/a-80256748?maca=en-rss-en-world-4025-rdf",
-  "msg_id": 278
- },
- {
-  "t": 1797720422.2988915,
-  "src": "Ukraine wants to return 2,000 civilians imprisoned by Russia, ombudsman says",
-  "headline": "🇺🇦 Україна домагається звільнення близько двох тисяч цивільних громадян, яких незаконно утримує Росія. Про це повідомив уповноважений Верховної Ради з прав люди",
-  "summary": "🇺🇦 Україна домагається звільнення близько двох тисяч цивільних громадян, яких незаконно утримує Росія. Про це повідомив уповноважений Верховної Ради з прав людини Дмитро Лубінець. За словами омбудсмена, процес повернення цієї категорії громадян є надзвичайно складним через відсутність чітких міжнародних правових механізмів.",
-  "posted": true,
-  "link": "https://kyivindependent.com/ukraine-wants-to-return-2-000-civilians-imprisoned-by-russia-ombudsman-says/",
-  "msg_id": 279
- },
- {
   "t": 1797725027.0412924,
   "src": "How a Russian company recruits and spies on Africans to fight in Ukraine",
   "headline": "🌍 Вербування та стеження: як РФ залучає громадян африканських країн до війни проти України",
@@ -487,5 +469,14 @@
   "posted": true,
   "link": "https://kyivindependent.com/ukraine-retakes-another-100-square-kilometers-in-donbas-eliminates-over-5-000-russian-troops-in-operation-vivaldi-military-says/",
   "msg_id": 320
+ },
+ {
+  "t": 1797851834.687372,
+  "src": "Gravely injured soldier who stepped on a mine saved by ambulance drone",
+  "headline": "🚁 Евакуація безпілотником: на Харківщині дрон урятував важкопораненого військового",
+  "summary": "🚁 Евакуація безпілотником: на Харківщині дрон урятував важкопораненого військового На Харківському напрямку українського захисника, який зазнав важкого поранення внаслідок підриву на міни, евакуювали з поля бою за допомогою наземного безпілотного транспортера.",
+  "posted": true,
+  "link": "https://www.independent.co.uk/bulletin/news/kharkiv-ukraine-soldier-ambulance-drone-b3106289.html",
+  "msg_id": 321
  }
 ]
