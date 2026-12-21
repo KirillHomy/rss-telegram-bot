@@ -1,14 +1,5 @@
 [
  {
-  "t": 1797725027.0412924,
-  "src": "How a Russian company recruits and spies on Africans to fight in Ukraine",
-  "headline": "🌍 Вербування та стеження: як РФ залучає громадян африканських країн до війни проти України",
-  "summary": "🌍 Вербування та стеження: як РФ залучає громадян африканських країн до війни проти України Французьке видання Le Monde опублікувало розслідування про діяльність російських компаній, які вербують громадян африканських країн для участі у бойових діях на території України. Окрім рекрутингу, мережі використовуються для збору розвідувальних даних та стеження за іноземцями.",
-  "posted": true,
-  "link": "https://www.lemonde.fr/en/le-monde-africa/article/2026/12/20/how-a-russian-company-recruits-and-spies-on-africans-to-fight-in-ukraine_6808540_124.html",
-  "msg_id": 280
- },
- {
   "t": 1797726691.5922177,
   "src": "Explosions reported near Crimean Bridge amid suspected renewed attack",
   "headline": "🌉 Вибухи біля Кримського мосту: Росія може переобладнати залізничну частину для автотранспорту",
@@ -496,5 +487,14 @@
   "posted": true,
   "link": "https://kyivindependent.com/ukrainian-ground-robot-shoots-down-russian-fiber-optic-drone-with-net-gun-military-says/",
   "msg_id": 324
+ },
+ {
+  "t": 1797854930.4321969,
+  "src": "Russia to transport passengers to occupied Crimea by ferry following Ukrainian attack on Crimean Bridge",
+  "headline": "🚢 Росія запускає поромну переправу до окупованого Криму після удару по мосту",
+  "summary": "🚢 Росія запускає поромну переправу до окупованого Криму після удару по мосту Російська окупаційна влада планує перевозити пасажирів до тимчасово окупованого Криму за допомогою поромів. Це рішення ухвалили після успішного удару українських сил по залізничній частині Кримського мосту.",
+  "posted": true,
+  "link": "https://kyivindependent.com/russia-to-transport-passengers-to-occupied-crimea-by-ferry-following-ukrainian-attack-on-crimean-bridge/",
+  "msg_id": 325
  }
 ]
