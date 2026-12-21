@@ -1,11 +1,5 @@
 [
  {
-  "t": 1797719485.5326889,
-  "src": "Les renseignements américains attribuent aux services secrets russes les explosions meurtrières dans une usine serbe, selon le « New York Times »",
-  "headline": "(dup) Les renseignements américains attribuent aux services secrets russes les explosions meurtrières dans une usine serbe, selon le « New York Times »",
-  "posted": false
- },
- {
   "t": 1797719576.1264372,
   "src": "Christmas in Ukraine: Bombarded by Russia and hoping for a miracle",
   "headline": "🎄 Різдво в Україні: стійкість попри обстріли та морози",
@@ -484,5 +478,14 @@
   "posted": true,
   "link": "https://www.independent.co.uk/news/world/europe/ukrainian-soldier-ambulance-drone-rescue-b3106216.html",
   "msg_id": 319
+ },
+ {
+  "t": 1797849107.372089,
+  "src": "Ukraine retakes another 100 square kilometers in Donbas, eliminates over 5,000 Russian troops in Operation Vivaldi, military says",
+  "headline": "🇺🇦 Звільнення територій у ході «Операції Vivaldi»",
+  "summary": "🇺🇦 Звільнення територій у ході «Операції Vivaldi» Сили оборони України повернули під свій контроль ще 100 квадратних кілометрів території на Донбасі. Крім того, за час проведення наступальної операції було ліквідовано понад 5 000 російських військовослужбовців.",
+  "posted": true,
+  "link": "https://kyivindependent.com/ukraine-retakes-another-100-square-kilometers-in-donbas-eliminates-over-5-000-russian-troops-in-operation-vivaldi-military-says/",
+  "msg_id": 320
  }
 ]
