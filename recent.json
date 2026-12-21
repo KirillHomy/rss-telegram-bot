@@ -1,14 +1,5 @@
 [
  {
-  "t": 1797759206.9695058,
-  "src": "Ukraine-Krieg: Russland berichtet neuen Angriff auf Krimbrücke",
-  "headline": "💥 Росія заявила про нову атаку на Кримський міст",
-  "summary": "💥 Росія заявила про нову атаку на Кримський міст Влада РФ повідомила про чергову спробу удару по мосту через Керченську протоку. За даними російської сторони, об'єктом атаки стала транспортна артерія, яка залишалася функціонуючою після попередніх пошкоджень.",
-  "posted": true,
-  "link": "https://www.spiegel.de/ausland/ukraine-krieg-russland-berichtet-neuen-angriff-auf-krimbruecke-a-6b038cf2-5b35-4835-a7ae-4ce15f85211a#ref=rss",
-  "msg_id": 287
- },
- {
   "t": 1797760005.8619075,
   "src": "Neuer ukrainischer Angriff auf Krim-Brücke",
   "headline": "(dup) Neuer ukrainischer Angriff auf Krim-Brücke",
@@ -562,5 +553,14 @@
   "posted": true,
   "link": "https://www.independent.co.uk/news/world/europe/serbia-donald-trump-putin-russia-ukraine-b3106349.html",
   "msg_id": 330
+ },
+ {
+  "t": 1797889585.1482198,
+  "src": "Russian daytime strike in Vinnytsia Oblast kills 16-year-old boy, injures 18",
+  "headline": "🚨 Унаслідок російського удару на Вінниччині загинув підліток, є поранені",
+  "summary": "🚨 Унаслідок російського удару на Вінниччині загинув підліток, є поранені Удень російські війська завдали удару по центру міста Жмеринка у Вінницькій області. Внаслідок атаки загинув 16-річний хлопець.",
+  "posted": true,
+  "link": "https://kyivindependent.com/russian-daytime-strike-kills-16-year-old-boy-in-vinnytsia-oblast/",
+  "msg_id": 331
  }
 ]
