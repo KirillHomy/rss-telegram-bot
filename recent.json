@@ -1,32 +1,5 @@
 [
  {
-  "t": 1797716763.783839,
-  "src": "Ukraine charges man over Kyiv car bomb that killed military commander",
-  "headline": "(dup) Ukraine charges man over Kyiv car bomb that killed military commander",
-  "posted": false
- },
- {
-  "t": 1797716767.485054,
-  "src": "Serbia to seek international help for probe into blasts at an explosives factory",
-  "headline": "(dup) Serbia to seek international help for probe into blasts at an explosives factory",
-  "posted": false
- },
- {
-  "t": 1797716771.0730796,
-  "src": "Serbien: US-Geheimdienste vermuten russische Spione hinter Explosion in serbischer Sprengstoffabrik",
-  "headline": "(dup) Serbien: US-Geheimdienste vermuten russische Spione hinter Explosion in serbischer Sprengstoffabrik",
-  "posted": false
- },
- {
-  "t": 1797716794.7937913,
-  "src": "Fire breaks out at major aviation, defense company in France",
-  "headline": "🔥 Пожежа на підприємстві оборонного концерну Safran у Франції",
-  "summary": "🔥 Пожежа на підприємстві оборонного концерну Safran у Франції Вранці 19 грудня сталася пожежа на важливому промисловому об'єкті французької аерокосмічної та оборонної компанії Safran у місті Молсайм.",
-  "posted": true,
-  "link": "https://kyivindependent.com/fire-breaks-out-at-major-aviation-defense-company-in-france/",
-  "msg_id": 277
- },
- {
   "t": 1797719485.5326889,
   "src": "Les renseignements américains attribuent aux services secrets russes les explosions meurtrières dans une usine serbe, selon le « New York Times »",
   "headline": "(dup) Les renseignements américains attribuent aux services secrets russes les explosions meurtrières dans une usine serbe, selon le « New York Times »",
@@ -448,5 +421,41 @@
   "src": "Ukraine strikes Crimea bridge again",
   "headline": "(dup) Ukraine strikes Crimea bridge again",
   "posted": false
+ },
+ {
+  "t": 1797847413.2393334,
+  "src": "Zaluzhnyi to return to Ukraine amid mounting pressure, adviser says",
+  "headline": "🇬🇧 Валерій Залужний планує повернутися в Україну",
+  "summary": "🇬🇧 Валерій Залужний планує повернутися в Україну Колишній головнокомандувач ЗСУ та нинішній посол України у Великій Британії Валерій Залужний найближчим часом планує повернутися в Україну на тлі зростаючого тиску. Про це повідомила його медіарадниця Оксана Тороп.",
+  "posted": true,
+  "link": "https://kyivindependent.com/zaluzhnyi-plans-to-return-to-ukraine-amid-growing-pressure-adviser-says/",
+  "msg_id": 313
+ },
+ {
+  "t": 1797847533.8817413,
+  "src": "Ukraine's veterans affairs minister announces decision to join military amid calls for his resignation",
+  "headline": "🛡️ Міністр у справах ветеранів України оголосив про рішення мобілізуватися до лав ЗСУ",
+  "summary": "🛡️ Міністр у справах ветеранів України оголосив про рішення мобілізуватися до лав ЗСУ Міністр у справах ветеранів України заявив про своє рішення приєднатися до Збройних сил України на тлі закликів щодо його відставки. За його словами, він має намір пройти шлях від базової військової підготовки до безпосередньої участі в бойових діях.",
+  "posted": true,
+  "link": "https://kyivindependent.com/ukraines-veterans-affairs-minister-announces-decision-to-join-military-amid-calls-for-his-resignation/",
+  "msg_id": 314
+ },
+ {
+  "t": 1797847654.5595112,
+  "src": "Ukraine's public broadcaster drops Vienna New Year's Concert over Russian conductor",
+  "headline": "🎵 Суспільне відмовилося від трансляції Новорічного концерту з Відня через російського диригента",
+  "summary": "🎵 Суспільне відмовилося від трансляції Новорічного концерту з Відня через російського диригента Суспільне мовлення України ухвалило рішення скасувати трансляцію традиційного Віденського новорічного концерту. Причиною стала участь у заході російського диригента, ім'я якого пов'язане з країною-агресором.",
+  "posted": true,
+  "link": "https://kyivindependent.com/ukraines-public-broadcaster-drops-vienna-new-years-concert-over-russian-conductor/",
+  "msg_id": 315
+ },
+ {
+  "t": 1797847775.11881,
+  "src": "Polen will mutmaßlich russischen Brandanschlag verhindert haben",
+  "headline": "🇵🇱 У Польщі запобігли російській диверсії",
+  "summary": "🇵🇱 У Польщі запобігли російській диверсії У Польщі затримали кількох осіб за підозрою у підготовці підпалу складу з шинами для української армії. За даними польської влади, зловмисники діяли на замовлення російських спецслужб.",
+  "posted": true,
+  "link": "https://www.spiegel.de/ausland/polen-will-mutmasslich-russischen-brandanschlag-verhindert-haben-a-c129f384-bf16-4d7f-8aaa-73760c5434e3#ref=rss",
+  "msg_id": 316
  }
 ]
