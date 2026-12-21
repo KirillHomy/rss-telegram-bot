@@ -1,47 +1,5 @@
 [
  {
-  "t": 1797675377.0799613,
-  "src": "Three ships hit by drones off Romania’s Black Sea coast",
-  "headline": "(dup) Three ships hit by drones off Romania’s Black Sea coast",
-  "posted": false
- },
- {
-  "t": 1797675380.828109,
-  "src": "Russian attacks kill 8, injure at least 39 across Ukraine over past day as Russia deploys attack helicopter against civilians",
-  "headline": "(dup) Russian attacks kill 8, injure at least 39 across Ukraine over past day as Russia deploys attack helicopter against civilians",
-  "posted": false
- },
- {
-  "t": 1797677261.5442486,
-  "src": "Ukraine charges suspect in Kyiv car bomb that killed a military commander",
-  "headline": "🚨 СБУ повідомила про підозру організатору підриву автомобіля в Києві, внаслідок якого загинув військовий командир",
-  "summary": "🚨 СБУ повідомила про підозру організатору підриву автомобіля в Києві, внаслідок якого загинув військовий командир Служба безпеки України висунула підозру чоловікові, якого звинувачують в організації підриву автомобіля в центрі Києва. Унаслідок теракту загинув нагороджений український військовослужбовець та ще троє людей.",
-  "posted": true,
-  "link": "https://www.independent.co.uk/news/ukraine-kyiv-belarus-moscow-donetsk-b3105645.html",
-  "msg_id": 258
- },
- {
-  "t": 1797678103.2675862,
-  "src": "SBU formally identifies suspect behind Kyiv car bomb attack that killed 3 military servicemen",
-  "headline": "(dup) SBU formally identifies suspect behind Kyiv car bomb attack that killed 3 military servicemen",
-  "posted": false
- },
- {
-  "t": 1797678979.0290062,
-  "src": "War in Ukraine: Misleading jobs lure Southeast Asians to Russia's front lines",
-  "headline": "(dup) War in Ukraine: Misleading jobs lure Southeast Asians to Russia's front lines",
-  "posted": false
- },
- {
-  "t": 1797678994.325367,
-  "src": "Foreign fighters in the Russia-Ukraine war: Colombian soldiers train in Ukraine",
-  "headline": "🇨🇴 Колумбійські добровольці проходять підготовку та беруть участь у війні в Україні",
-  "summary": "🇨🇴 Колумбійські добровольці проходять підготовку та беруть участь у війні в Україні До лав Сил оборони України продовжують приєднуватися іноземні добровольці, серед яких значну частину складають досвідчені колишні військовослужбовці з Колумбії.",
-  "posted": true,
-  "link": "https://www.france24.com/en/foreign-fighters-in-the-russia-ukraine-war-colombian-soldiers-train-in-ukraine",
-  "msg_id": 259
- },
- {
   "t": 1797689018.587427,
   "src": "Japan pledges $3.5 billion World Bank 2027 budget support to Ukraine, Zelensky says",
   "headline": "🇯🇵 Японія виділить Україні $3,5 мільярда через Світовий банк",
@@ -532,5 +490,14 @@
   "posted": true,
   "link": "https://kyivindependent.com/canada-to-provide-3-15-billion-to-help-support-ukraines-2027-budget-zelensky-says/",
   "msg_id": 303
+ },
+ {
+  "t": 1797811240.8503618,
+  "src": "Historical documents taken by Nazis during WWII returned to Ukrainian archives",
+  "headline": "📜 До України повернули архівні документи, вивезені нацистами під час Другої світової війни",
+  "summary": "📜 До України повернули архівні документи, вивезені нацистами під час Другої світової війни Україна повернула до державних архівів унікальні історичні документи, викрадені нацистськими окупантами під час Другої світової війни.",
+  "posted": true,
+  "link": "https://kyivindependent.com/historical-documents-taken-by-nazis-during-wwii-returned-to-ukrainian-archives/",
+  "msg_id": 304
  }
 ]
