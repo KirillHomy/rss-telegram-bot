@@ -1,14 +1,5 @@
 [
  {
-  "t": 1797832904.618801,
-  "src": "Drone attacks reported across southern Russia, Krasnodar advises children to stay home from school",
-  "headline": "🚨 Атака дронів на півдні Росії: у Краснодарському краї школярам дозволили залишитися вдома",
-  "summary": "🚨 Атака дронів на півдні Росії: у Краснодарському краї школярам дозволили залишитися вдома У низці регіонів півдня Росії в ніч на суботу повідомили про масовану атаки безпілотників. Через загрозу безпеці влада Краснодарського краю рекомендувала батькам залишити дітей удома під час дії повітряної тривоги.",
-  "posted": true,
-  "link": "https://kyivindependent.com/drone-attacks-reported-across-southern-russia-krasnodar-advises-children-to-stay-home-from-school/",
-  "msg_id": 307
- },
- {
   "t": 1797833025.5035655,
   "src": "In Kyiv, the show goes on: Ukrainian ballet offers hope on Christmas Eve",
   "headline": "🩰 У Києві попри обстріли триває підготовка нової балетної прем'єри",
@@ -514,5 +505,14 @@
   "posted": true,
   "link": "https://kyivindependent.com/zelensky-plans-to-call-trump-on-dec-23-about-air-defenses/",
   "msg_id": 349
+ },
+ {
+  "t": 1797962542.8727272,
+  "src": "12 weird and wonderful Christmas traditions from around the world",
+  "headline": "🎄 Дивовижні та незвичні різдвяні традиції у світі",
+  "summary": "🎄 Дивовижні та незвичні різдвяні традиції у світі У різних куточках планети святкування Різдва супроводжується унікальними звичаями, які суттєво відрізняються від звичних традицій. Видання The Independent зібрало список найменш типових святкових обрядів — від спалення солом'яних фігур до святкових обідів у мережах фастфуду.",
+  "posted": true,
+  "link": "https://www.independent.co.uk/travel/news-and-advice/christmas-traditions-around-the-world-spanish-german-b3107029.html",
+  "msg_id": 350
  }
 ]
