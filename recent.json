@@ -1,14 +1,5 @@
 [
  {
-  "t": 1797767214.9546652,
-  "src": "'We need to hope for the best' — As Russian troops approach, Sloviansk residents cling to Christmas celebrations",
-  "headline": "🎄 Життя поблизу фронту: мешканці Слов'янська готуються до Різдва попри наближення військ РФ",
-  "summary": "🎄 Життя поблизу фронту: мешканці Слов'янська готуються до Різдва попри наближення військ РФ У напівзруйнованому Слов'янську Донецької області місцеві жителі намагаються зберегти традиції та готуються до різдвяних свят. Попри постійну загрозу обстрілів і суттєве наближення лінії фронту, у місті триває побутове життя та працюють святкові ярмарки.",
-  "posted": true,
-  "link": "https://kyivindependent.com/we-need-to-hope-for-the-best-as-russian-troops-approach-sloviansk-residents-cling-to-christmas-celebrations/",
-  "msg_id": 290
- },
- {
   "t": 1797769049.3265681,
   "src": "Pope welcomes Christmas initiatives of Cuba prisoner release and Russia ceasefire in Ukraine",
   "headline": "🕊 Папа Римський привітав різдвяні ініціативи щодо звільнення ув'язнених на Кубі та заклики до припинення вогню в Україні",
@@ -526,5 +517,14 @@
   "posted": true,
   "link": "https://kyivindependent.com/us-miner-strikes-deal-to-buy-ukrainian-titanium-producer-velta/",
   "msg_id": 333
+ },
+ {
+  "t": 1797897714.8857014,
+  "src": "Left to freeze last winter, residents of one Kyiv building take survival into their own hands",
+  "headline": "🏢 Виживання на «курячих ніжках»: як мешканці київської багатоповерхівки готуються до зими",
+  "summary": "🏢 Виживання на «курячих ніжках»: як мешканці київської багатоповерхівки готуються до зими У мікрорайоні Русанівта в Києві мешканці 17-поверхового будинку, відомого серед місцевих як «дім на курячих ніжках», самостійно беруться за забезпечення свого виживання в умовах можливих блекаутів. Минулої зими через російські атаки на енергосистему люди опинилися перед загрозою повного замерзання без опаленн",
+  "posted": true,
+  "link": "https://kyivindependent.com/left-to-freeze-last-winter-residents-of-one-kyiv-building-take-survival-into-their-own-hands/",
+  "msg_id": 335
  }
 ]
