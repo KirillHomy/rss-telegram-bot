@@ -1,14 +1,5 @@
 [
  {
-  "t": 1797811240.8503618,
-  "src": "Historical documents taken by Nazis during WWII returned to Ukrainian archives",
-  "headline": "📜 До України повернули архівні документи, вивезені нацистами під час Другої світової війни",
-  "summary": "📜 До України повернули архівні документи, вивезені нацистами під час Другої світової війни Україна повернула до державних архівів унікальні історичні документи, викрадені нацистськими окупантами під час Другої світової війни.",
-  "posted": true,
-  "link": "https://kyivindependent.com/historical-documents-taken-by-nazis-during-wwii-returned-to-ukrainian-archives/",
-  "msg_id": 304
- },
- {
   "t": 1797814899.6927905,
   "src": "Fresh strikes on Crimea bridge have 'cut off all connections' to Russia, Ukraine says",
   "headline": "(dup) Fresh strikes on Crimea bridge have 'cut off all connections' to Russia, Ukraine says",
@@ -520,5 +511,11 @@
   "posted": true,
   "link": "https://kyivindependent.com/ukraine-reportedly-strikes-bridge-linking-crimea-to-russian-occupied-part-of-kherson-oblast/",
   "msg_id": 347
+ },
+ {
+  "t": 1797940930.5167336,
+  "src": "Russia forced to use ferry after Ukrainian strikes paralyse Crimean Bridge",
+  "headline": "(dup) Russia forced to use ferry after Ukrainian strikes paralyse Crimean Bridge",
+  "posted": false
  }
 ]
