@@ -1,23 +1,5 @@
 [
  {
-  "t": 1797852701.0731795,
-  "src": "Over 400 former Russian POWs dead shortly after returning to front, Ukraine's military intelligence says",
-  "headline": "📉 Понад 400 колишніх російських військовополонених загинули невдовзі після повернення на фронт",
-  "summary": "📉 Понад 400 колишніх російських військовополонених загинули невдовзі після повернення на фронт Головне управління розвідки Міністерства оборони України повідомило, що понад 400 окупантів, які раніше перебували в українському полоні та були повернуті до Росії в межах обмінів, загинули після повторного відправлення на передову.",
-  "posted": true,
-  "link": "https://kyivindependent.com/over-400-former-russian-pows-die-shortly-after-returning-to-front-ukraines-military-intelligence-says/",
-  "msg_id": 323
- },
- {
-  "t": 1797852821.7859762,
-  "src": "Ukrainian ground robot shoots down Russian fiber-optic drone with net gun, military says",
-  "headline": "🤖 Український наземний робот збив російський дрон за допомогою сіткомета",
-  "summary": "🤖 Український наземний робот збив російський дрон за допомогою сіткомета Бійці батальйону «Signum» зафіксували успішне застосування наземного роботизованого комплексу проти російського ударного БПЛА. Робот знищив ворожий дрон, випустивши по ньому спеціальну сітку після того, як апарат зміг пролетіти крізь захисне маскування над дорогою.",
-  "posted": true,
-  "link": "https://kyivindependent.com/ukrainian-ground-robot-shoots-down-russian-fiber-optic-drone-with-net-gun-military-says/",
-  "msg_id": 324
- },
- {
   "t": 1797854930.4321969,
   "src": "Russia to transport passengers to occupied Crimea by ferry following Ukrainian attack on Crimean Bridge",
   "headline": "🚢 Росія запускає поромну переправу до окупованого Криму після удару по мосту",
@@ -502,5 +484,32 @@
   "posted": true,
   "link": "https://kyivindependent.com/us-investment-fund-launches-100-million-real-estate-initiative-in-ukraine/",
   "msg_id": 371
+ },
+ {
+  "t": 1797983174.1010742,
+  "src": "Could Russia-Ukraine Christmas truce lead to a longer ceasefire?",
+  "headline": "(dup) Could Russia-Ukraine Christmas truce lead to a longer ceasefire?",
+  "posted": false
+ },
+ {
+  "t": 1797983181.2473524,
+  "src": "Russian attack on Kyiv kills 1, injures 14, triggers blackouts ahead of Christmas truce",
+  "headline": "(dup) Russian attack on Kyiv kills 1, injures 14, triggers blackouts ahead of Christmas truce",
+  "posted": false
+ },
+ {
+  "t": 1797983184.9198308,
+  "src": "At least six killed in Zaporizhzhia by Russian attacks as Kyiv also hit",
+  "headline": "(dup) At least six killed in Zaporizhzhia by Russian attacks as Kyiv also hit",
+  "posted": false
+ },
+ {
+  "t": 1797983194.4756546,
+  "src": "For Ukraine to survive the winter, the West must step forward",
+  "headline": "🇺🇦 Зима для України: Захід має посилити підтримку",
+  "summary": "🇺🇦 Зима для України: Захід має посилити підтримку На тлі наближення можливих політичних змін у США російський президент Володимир Путін намагається досягти своїх цілей у війні проти України до того, як ситуація зміниться. Провідні міжнародні медіа наголошують, що міжнародна спільнота не має допустити перемоги Кремля, особливо у критичний зимовий період.",
+  "posted": true,
+  "link": "https://www.independent.co.uk/voices/editorials/ukraine-winter-russia-putin-assault-trump-administration-b3107109.html",
+  "msg_id": 373
  }
 ]
