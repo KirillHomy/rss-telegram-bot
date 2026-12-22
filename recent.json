@@ -1,14 +1,5 @@
 [
  {
-  "t": 1797784322.4038022,
-  "src": "Russia 'tormenting' Zaporizhzhia as energy strikes mount, Zelensky says",
-  "headline": "⚡️ Росія катує Запоріжжя на тлі посилення ударів по енергетиці, — Зеленський",
-  "summary": "⚡️ Росія катує Запоріжжя на тлі посилення ударів по енергетиці, — Зеленський Російські війська продовжують здійснювати системні атаки на цивільну та енергетичну інфраструктуру України. На тлі зростання кількості ударів найскладніша ситуація спостерігається у прифронтових регіонах, де місцеві жителі опинилися під постійним тиском ворожих обстрілів.",
-  "posted": true,
-  "link": "https://kyivindependent.com/russia-tormenting-zaporizhzhia-as-energy-strikes-mount-zelensky-says-2/",
-  "msg_id": 298
- },
- {
   "t": 1797786099.6723413,
   "src": "Ukraine Launches Fresh Strikes on Key Crimean Bridge",
   "headline": "(dup) Ukraine Launches Fresh Strikes on Key Crimean Bridge",
@@ -496,5 +487,11 @@
   "posted": true,
   "link": "https://www.politico.eu/article/ukraine-war-survival-guide-kyiv-journalist/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
   "msg_id": 342
+ },
+ {
+  "t": 1797914769.2724469,
+  "src": "Russia expects invitation to Serbia blast probe if other countries involved",
+  "headline": "(dup) Russia expects invitation to Serbia blast probe if other countries involved",
+  "posted": false
  }
 ]
