@@ -1,11 +1,5 @@
 [
  {
-  "t": 1797786099.6723413,
-  "src": "Ukraine Launches Fresh Strikes on Key Crimean Bridge",
-  "headline": "(dup) Ukraine Launches Fresh Strikes on Key Crimean Bridge",
-  "posted": false
- },
- {
   "t": 1797788788.8136876,
   "src": "New German IRIS-T air defense system arrives in Ukraine, Zelensky says",
   "headline": "🛡 В Україну прибула додаткова система ППО IRIS-T від Німеччини",
@@ -493,5 +487,14 @@
   "src": "Russia expects invitation to Serbia blast probe if other countries involved",
   "headline": "(dup) Russia expects invitation to Serbia blast probe if other countries involved",
   "posted": false
+ },
+ {
+  "t": 1797915735.4603815,
+  "src": "Garry Kasparov : « Marine Le Pen et Jean-Luc Mélenchon sont les deux finalistes favoris de Poutine pour la présidentielle, j’en suis convaincu »",
+  "headline": "🇫🇷 Каспаров назвав бажаних для Путіна фіналістів президентських виборів у Франції",
+  "summary": "🇫🇷 Каспаров назвав бажаних для Путіна фіналістів президентських виборів у Франції Російський опозиціонер і громадський діяч Гаррі Каспаров переконаний, що Кремль уже зробив свій вибір щодо майбутніх президентських перегонів у Франції. На його думку, влада РФ зацікавлена у виході до другого туру Марін Ле Пен та Жана-Люка Меланшона.",
+  "posted": true,
+  "link": "https://www.lemonde.fr/idees/article/2026/12/22/garry-kasparov-marine-le-pen-et-jean-luc-melenchon-sont-les-deux-finalistes-favoris-de-poutine-pour-la-presidentielle-j-en-suis-convaincu_6824406_3232.html",
+  "msg_id": 343
  }
 ]
