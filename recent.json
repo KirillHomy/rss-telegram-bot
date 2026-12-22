@@ -1,44 +1,5 @@
 [
  {
-  "t": 1797773492.7752304,
-  "src": "Ukraine launches fresh attack on Kerch bridge as Russia-Europe tensions rise",
-  "headline": "(dup) Ukraine launches fresh attack on Kerch bridge as Russia-Europe tensions rise",
-  "posted": false
- },
- {
-  "t": 1797777082.139998,
-  "src": "Pope welcomes Christmas initiatives of Cuba prisoner release and ceasefire in Ukraine",
-  "headline": "(dup) Pope welcomes Christmas initiatives of Cuba prisoner release and ceasefire in Ukraine",
-  "posted": false
- },
- {
-  "t": 1797777971.915986,
-  "src": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
-  "headline": "(dup) Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
-  "posted": false
- },
- {
-  "t": 1797778906.3431678,
-  "src": "A Kramatorsk, dans l’est de l’Ukraine, le récit en photos d’une journée avec les « chasseurs de drones »",
-  "headline": "(dup) A Kramatorsk, dans l’est de l’Ukraine, le récit en photos d’une journée avec les « chasseurs de drones »",
-  "posted": false
- },
- {
-  "t": 1797780718.7534385,
-  "src": "Zelensky announces almost 10 billion euros in EU aid to come by end of 2026",
-  "headline": "🇪🇺 Україна отримає майже €10 млрд допомоги від ЄС до кінця 2026 року",
-  "summary": "🇪🇺 Україна отримає майже €10 млрд допомоги від ЄС до кінця 2026 року Президент України Володимир Зеленський оголосив про надходження від Європейського Союзу майже 10 мільярдів євро макрофінансової допомоги. Залучення цих коштів заплановано реалізувати до кінця 2026 року.",
-  "posted": true,
-  "link": "https://kyivindependent.com/zelensky-announces-almost-10-billion-euros-in-eu-aid-to-come-by-end-of-2026/",
-  "msg_id": 295
- },
- {
-  "t": 1797780737.878847,
-  "src": "Russia kills 4 in Ukraine as Kyiv attacks Crimea's Kerch Bridge with 200 drones and missiles",
-  "headline": "(dup) Russia kills 4 in Ukraine as Kyiv attacks Crimea's Kerch Bridge with 200 drones and missiles",
-  "posted": false
- },
- {
   "t": 1797782497.0740108,
   "src": "Ukraine stages new attack on Crimea bridge ahead of end-of-year ceasefires",
   "headline": "(dup) Ukraine stages new attack on Crimea bridge ahead of end-of-year ceasefires",
@@ -532,5 +493,14 @@
   "posted": true,
   "link": "https://kyivindependent.com/kyiv-implements-free-public-transportation-program-to-offset-disruptions-of-russian-attacks/",
   "msg_id": 339
+ },
+ {
+  "t": 1797911240.9533138,
+  "src": "MPs call for extra £250 payment to cover soaring energy bills",
+  "headline": "🇬🇧 Заклики до додаткової допомоги через зростання цін на енергоносії",
+  "summary": "🇬🇧 Заклики до додаткової допомоги через зростання цін на енергоносії Депутати британського парламенту закликають уряд запровадити додаткову виплату у розмірі 250 фунтів стерлінгів для домогосподарств, щоб допомогти їм справитися зі стрімким зростанням рахунків за комунальні послуги.",
+  "posted": true,
+  "link": "https://www.independent.co.uk/news/uk/home-news/energy-price-cap-bill-warm-home-discount-b3106537.html",
+  "msg_id": 340
  }
 ]
