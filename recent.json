@@ -1,14 +1,5 @@
 [
  {
-  "t": 1797849107.372089,
-  "src": "Ukraine retakes another 100 square kilometers in Donbas, eliminates over 5,000 Russian troops in Operation Vivaldi, military says",
-  "headline": "🇺🇦 Звільнення територій у ході «Операції Vivaldi»",
-  "summary": "🇺🇦 Звільнення територій у ході «Операції Vivaldi» Сили оборони України повернули під свій контроль ще 100 квадратних кілометрів території на Донбасі. Крім того, за час проведення наступальної операції було ліквідовано понад 5 000 російських військовослужбовців.",
-  "posted": true,
-  "link": "https://kyivindependent.com/ukraine-retakes-another-100-square-kilometers-in-donbas-eliminates-over-5-000-russian-troops-in-operation-vivaldi-military-says/",
-  "msg_id": 320
- },
- {
   "t": 1797851834.687372,
   "src": "Gravely injured soldier who stepped on a mine saved by ambulance drone",
   "headline": "🚁 Евакуація безпілотником: на Харківщині дрон урятував важкопораненого військового",
@@ -496,5 +487,20 @@
   "posted": true,
   "link": "https://kyivindependent.com/russian-evening-drone-attack-on-kyiv-injures-3-residents-rescued-from-building/",
   "msg_id": 368
+ },
+ {
+  "t": 1797979583.7597084,
+  "src": "Trump's peace push is giving Putin more reasons to keep fighting",
+  "headline": "(dup) Trump's peace push is giving Putin more reasons to keep fighting",
+  "posted": false
+ },
+ {
+  "t": 1797979593.6790442,
+  "src": "Ukraine: Weihnachtsbaum unter Drohnennetz gegen Angriffe aus Russland",
+  "headline": "🎄 У Запоріжжі новорічну ялинку захистили від ударів дронів",
+  "summary": "🎄 У Запоріжжі новорічну ялинку захистили від ударів дронів На початку грудня неподалік від святкового дерева у Запоріжжі внаслідок ворожої атаки дронів постраждали п'ятеро людей. Аби убезпечити відвідувачів під час новорічних свят, місцева влада та активісти встановили над локацією спеціальне захисне сітчасте укриття.",
+  "posted": true,
+  "link": "https://www.spiegel.de/ausland/ukraine-weihnachtsbaum-unter-drohnennetz-gegen-angriffe-aus-russland-a-26cb6689-2758-4d95-acfa-9affe1c962cf#ref=rss",
+  "msg_id": 370
  }
 ]
