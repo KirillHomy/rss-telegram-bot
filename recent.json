@@ -1,20 +1,5 @@
 [
  {
-  "t": 1797782497.0740108,
-  "src": "Ukraine stages new attack on Crimea bridge ahead of end-of-year ceasefires",
-  "headline": "(dup) Ukraine stages new attack on Crimea bridge ahead of end-of-year ceasefires",
-  "posted": false
- },
- {
-  "t": 1797782585.560437,
-  "src": "Le Pen says she wouldn't cut all Ukraine aid if elected, but rules out new financial commitments",
-  "headline": "🇫🇷 Марін Ле Пен не планує повністю припиняти допомогу Україні, але виключає нові фінансові зобов'язання",
-  "summary": "🇫🇷 Марін Ле Пен не планує повністю припиняти допомогу Україні, але виключає нові фінансові зобов'язання Лідерка французької ультраправої партії «Національне об'єднання» Марін Ле Пен заявила, що у разі обрання президентом не скасовуватиме вже надану підтримку Україні. Водночас політикиня виключила можливість взяття нових фінансових зобов'язань перед Києвом.",
-  "posted": true,
-  "link": "https://kyivindependent.com/le-pen-says-she-wouldnt-cut-all-ukraine-aid-if-elected-but-rules-out-new-financial-commitments/",
-  "msg_id": 296
- },
- {
   "t": 1797783389.7380655,
   "src": "Japan's $410bn defence overhaul wins US and European support as China and Russia object",
   "headline": "🇯🇵 Оборонна реформа Японії на $410 млрд отримати підтримку Заходу на тлі протестів Китаю та РФ",
@@ -502,5 +487,14 @@
   "posted": true,
   "link": "https://www.independent.co.uk/news/uk/home-news/energy-price-cap-bill-warm-home-discount-b3106537.html",
   "msg_id": 340
+ },
+ {
+  "t": 1797913003.5166268,
+  "src": "North Korean leader Kim calls for further expansion of nuclear forces in 2027",
+  "headline": "🇰🇵 Кім Чен Ин закликав до розширення ядерного арсеналу Північної Кореї",
+  "summary": "🇰🇵 Кім Чен Ин закликав до розширення ядерного арсеналу Північної Кореї Лідер Північної Кореї Кім Чен Ин заявив про необхідність подальшого нарощування ядерного потенціалу країни. Під час свого виступу він наголосив на важливості зміцнення позицій держави як ядерної сили.",
+  "posted": true,
+  "link": "https://www.independent.co.uk/news/kim-jong-un-south-korea-pyongyang-korean-central-news-agency-seoul-b3106769.html",
+  "msg_id": 341
  }
 ]
