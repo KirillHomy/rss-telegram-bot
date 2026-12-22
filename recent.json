@@ -1,14 +1,5 @@
 [
  {
-  "t": 1797771799.7339897,
-  "src": "Guerre en Ukraine : « L’objectif de Vladimir Poutine est de faire entériner le principe qu’un Etat peut obtenir, par la seule force, une modification officielle des frontières »",
-  "headline": "⚠️ Головна мета Путіна — легітимізація сили як інструменту зміни кордонів",
-  "summary": "⚠️ Головна мета Путіна — легітимізація сили як інструменту зміни кордонів Російський економіст Владислав Іноземцев у своїй колонці для видання Le Monde застерігає, що можливі територіальні поступки України на користь Росії в межах мирних переговорів можуть створити небезпечний прецедент. Це здатне остаточно зруйнувати фундаментальні основи міжнародного порядку.",
-  "posted": true,
-  "link": "https://www.lemonde.fr/idees/article/2026/12/20/guerre-en-ukraine-l-objectif-de-vladimir-poutine-est-de-faire-enteriner-le-principe-qu-un-etat-peut-obtenir-par-la-seule-force-une-modification-officielle-des-frontieres_6823742_3232.html",
-  "msg_id": 293
- },
- {
   "t": 1797773492.7752304,
   "src": "Ukraine launches fresh attack on Kerch bridge as Russia-Europe tensions rise",
   "headline": "(dup) Ukraine launches fresh attack on Kerch bridge as Russia-Europe tensions rise",
@@ -532,5 +523,14 @@
   "posted": true,
   "link": "https://www.politico.eu/article/europe-eu-donald-trump-russia-vladimir-putin-rewrite-security-order/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
   "msg_id": 337
+ },
+ {
+  "t": 1797902176.9905891,
+  "src": "Kyiv implements free public transportation program to offset disruptions of Russian attacks",
+  "headline": "🚌 У Києві запроваджують програму безкоштовного громадського транспорту",
+  "summary": "🚌 У Києві запроваджують програму безкоштовного громадського транспорту У столиці України реалізується ініціатива щодо безкоштовного користування громадським транспортом. Захід спрямований на те, щоб компенсувати перебої у перевезеннях, викликані постійними російськими атаками на критичну інфраструктуру міста.",
+  "posted": true,
+  "link": "https://kyivindependent.com/kyiv-implements-free-public-transportation-program-to-offset-disruptions-of-russian-attacks/",
+  "msg_id": 339
  }
 ]
