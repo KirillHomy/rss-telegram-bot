@@ -1,20 +1,5 @@
 [
  {
-  "t": 1797795091.122079,
-  "src": "Ukraine says fresh strikes on Crimean Bridge have fully cut transport",
-  "headline": "(dup) Ukraine says fresh strikes on Crimean Bridge have fully cut transport",
-  "posted": false
- },
- {
-  "t": 1797796031.2616658,
-  "src": "Ukrainian Holodomor survivor, 102, remembers losing family to famine",
-  "headline": "🕯 «Пам’ятаю голод і смерть»: 102-річний свідок Голодомору поділився спогадами про трагедію",
-  "summary": "🕯 «Пам’ятаю голод і смерть»: 102-річний свідок Голодомору поділився спогадами про трагедію Понад 90 років минуло з часу Голодомору в Україні — штучного голоду, створеного радянським режимом, який забрав життя майже 4 мільйонів людей. 102-річний Михайло Руденко досі чітко пам’ятає той період, коли його родина опинилася на межі виживання.",
-  "posted": true,
-  "link": "https://www.dw.com/en/ukrainian-holodomor-survivor-102-remembers-losing-family-to-famine/a-80266975?maca=en-rss-en-world-4025-rdf",
-  "msg_id": 300
- },
- {
   "t": 1797800078.2585669,
   "src": "U.S. Senate fails to pass national defense bill, stalling Ukraine funding",
   "headline": "🇺🇸 Сенат США не ухвалив проєкт оборонного бюджету, що гальмує фінансування допомоги Україні",
@@ -526,5 +511,14 @@
   "posted": true,
   "link": "https://www.theguardian.com/business/2026/dec/22/semley-wiltshire-village-drone-factory-rotron",
   "msg_id": 344
+ },
+ {
+  "t": 1797928380.0772505,
+  "src": "Ukraine: Kyjiws Truppen gaukeln Russlands Drohnen vor, plötzlich über Lima zu sein",
+  "headline": "🛰️ Українські засоби РЕБ збивають з пантелику російські дрони, «переносячи» їх до Перу",
+  "summary": "🛰️ Українські засоби РЕБ збивають з пантелику російські дрони, «переносячи» їх до Перу Українські військові активно застосовують технології спуфінгу (підробки GPS-сигналів) для захисту від російських повітряних атак. Завдяки роботі систем радіоелектронної боротьби дрони противника втрачають орієнтацію в просторі та починають фіксувати своє місцеперебування за тисячі кілометрів від реального маршру",
+  "posted": true,
+  "link": "https://www.spiegel.de/ausland/ukraine-kyjiws-truppen-gaukeln-russlands-drohnen-vor-ploetzlich-ueber-lima-zu-sein-a-22ee2a72-a2d3-46d9-a013-25da23701a27#ref=rss",
+  "msg_id": 345
  }
 ]
