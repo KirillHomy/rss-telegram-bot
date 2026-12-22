@@ -1,14 +1,5 @@
 [
  {
-  "t": 1797788788.8136876,
-  "src": "New German IRIS-T air defense system arrives in Ukraine, Zelensky says",
-  "headline": "🛡 В Україну прибула додаткова система ППО IRIS-T від Німеччини",
-  "summary": "🛡 В Україну прибула додаткова система ППО IRIS-T від Німеччини В Україну прибув новий комплекс протиповітряної оборони IRIS-T, наданий урядом Німеччини. Про надходження системи повідомив Президент України Володимир Зеленський.",
-  "posted": true,
-  "link": "https://kyivindependent.com/additional-german-iris-t-air-defense-system-arrive-in-ukraine-zelensky-says/",
-  "msg_id": 299
- },
- {
   "t": 1797795091.122079,
   "src": "Ukraine says fresh strikes on Crimean Bridge have fully cut transport",
   "headline": "(dup) Ukraine says fresh strikes on Crimean Bridge have fully cut transport",
@@ -496,5 +487,23 @@
   "posted": true,
   "link": "https://www.lemonde.fr/idees/article/2026/12/22/garry-kasparov-marine-le-pen-et-jean-luc-melenchon-sont-les-deux-finalistes-favoris-de-poutine-pour-la-presidentielle-j-en-suis-convaincu_6824406_3232.html",
   "msg_id": 343
+ },
+ {
+  "t": 1797921086.0614235,
+  "src": "General Staff: Russia has lost 1,700,473 troops in Ukraine since Feb. 24, 2022",
+  "headline": "(dup) General Staff: Russia has lost 1,700,473 troops in Ukraine since Feb. 24, 2022",
+  "posted": false
+ },
+ {
+  "t": 1797921095.036284,
+  "src": "‘We joke about dying while dancing’: How Kyiv’s techno scene helps Daryna live with war",
+  "headline": "(dup) ‘We joke about dying while dancing’: How Kyiv’s techno scene helps Daryna live with war",
+  "posted": false
+ },
+ {
+  "t": 1797921098.7378755,
+  "src": "North Korea leader Kim calls for further expansion of nuclear forces next year",
+  "headline": "(dup) North Korea leader Kim calls for further expansion of nuclear forces next year",
+  "posted": false
  }
 ]
