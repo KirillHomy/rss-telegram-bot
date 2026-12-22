@@ -1,32 +1,5 @@
 [
  {
-  "t": 1797833025.5035655,
-  "src": "In Kyiv, the show goes on: Ukrainian ballet offers hope on Christmas Eve",
-  "headline": "🩰 У Києві попри обстріли триває підготовка нової балетної прем'єри",
-  "summary": "🩰 У Києві попри обстріли триває підготовка нової балетної прем'єри Попри нещодавній російський повітряний удар, який пошкодив Національну оперу України, у столиці тривають репетиції нового балету «Щедрик: одна пісня, мільйони життів». Подія стане символом стійкості та надії напередодні різдвяних свят.",
-  "posted": true,
-  "link": "https://www.theguardian.com/world/2026/dec/21/shchedryk-ballet-kyiv-ukraine-hope-strength",
-  "msg_id": 308
- },
- {
-  "t": 1797833767.805108,
-  "src": "Could David Lisnard derail Le Pen's path to power — and preserve French support for Ukraine?",
-  "headline": "🇫🇷 Чи зможе Давід Ліснар зупинити Марін Ле Пен і зберегти підтримку України?",
-  "summary": "🇫🇷 Чи зможе Давід Ліснар зупинити Марін Ле Пен і зберегти підтримку України? Французька політична арена, яка ще нещодавно прогнозувала протистояння крайніх політичних сил на майбутніх президентських виборах, отримала нового потенційного гравця. Низькопрофільний мер Канн Давід Ліснар демонструє стрімке зростання підтримки з минулої осені.",
-  "posted": true,
-  "link": "https://kyivindependent.com/could-david-lisnard-derail-le-pens-path-to-power-and-preserve-french-support-for-ukraine/",
-  "msg_id": 309
- },
- {
-  "t": 1797833888.4246957,
-  "src": "'Here, you live in the moment': Oleh, wounded soldier, on raving in Kyiv",
-  "headline": "🪖 «Тут ти живеш теперішнім моментом»: як українські військові знаходять віддушину на рейвах у Києві",
-  "summary": "🪖 «Тут ти живеш теперішнім моментом»: як українські військові знаходять віддушину на рейвах у Києві 28-річний офіцер бойової бригади Олег із Павлограда, розташованого менш ніж за 90 кілометрів від лінії фронту, нещодавно повернувся до повноцінного життя після важкого поранення. Військовий зазнав травми ноги внаслідок атаки дрона та мінометного обстрілу, проте зміг відновити рухливість після двох м",
-  "posted": true,
-  "link": "https://www.france24.com/en/europe/20261221-here-you-live-in-the-moment-oleh-wounded-soldier-on-raving-in-kyiv",
-  "msg_id": 310
- },
- {
   "t": 1797836513.8262746,
   "src": "Putin’s history of breaking ceasefires means Ukrainians doubt Trump’s Christmas truce will hold",
   "headline": "(dup) Putin’s history of breaking ceasefires means Ukrainians doubt Trump’s Christmas truce will hold",
@@ -514,5 +487,32 @@
   "posted": true,
   "link": "https://www.independent.co.uk/travel/news-and-advice/christmas-traditions-around-the-world-spanish-german-b3107029.html",
   "msg_id": 350
+ },
+ {
+  "t": 1797964417.3375888,
+  "src": "Ukraine gets 99.5% of 2026 EU loans, but remaining 0.5% points to reform challenges ahead",
+  "headline": "🇪🇺 Україна погодила 99,5% кредитів від ЄС: решта коштів залежить від прогресу в реформах",
+  "summary": "🇪🇺 Україна погодила 99,5% кредитів від ЄС: решта коштів залежить від прогресу в реформах Європейський Союз затвердив виділення Україні 9,82 мільярда євро ($10,5 мільярда). Переважна частина цих коштів спрямована на закупівлю оборонного обладнання та задоволення пріоритетних потреб військової сфери.",
+  "posted": true,
+  "link": "https://kyivindependent.com/ukraine-gets-99-5-of-2026-eu-loans-but-remaining-0-5-points-to-reform-challenges-ahead/",
+  "msg_id": 352
+ },
+ {
+  "t": 1797964538.67673,
+  "src": "Zelensky warns Putin is prepping new missile strikes on Ukraine as Christmas ceasefire looms",
+  "headline": "⚠️ Зеленський попередив про підготовку Росії до нових ракетних ударів на тлі обговорень «різдвяного перемир'я»",
+  "summary": "⚠️ Зеленський попередив про підготовку Росії до нових ракетних ударів на тлі обговорень «різдвяного перемир'я» Президент України Володимир Зеленський заявив, що Російська Федерація готує нові масовані ракетні обстріли української території. За даними розвідки, російські війська здійснюють підготовчі заходи для завдання ударів по інфраструктурі найближчим часом.",
+  "posted": true,
+  "link": "https://www.independent.co.uk/news/world/europe/russia-ukraine-ceasefire-trump-putin-christmas-b3106925.html",
+  "msg_id": 353
+ },
+ {
+  "t": 1797964659.7716537,
+  "src": "Ukraine hit first Russian target with homegrown ballistic missile, Zelenskyy says",
+  "headline": "🚀 Україна вперше уразила російську ціль власною балістичною ракетою",
+  "summary": "🚀 Україна вперше уразила російську ціль власною балістичною ракетою Україна вперше успішно застосувала проти військового об'єкта РФ балістичну ракету вітчизняного виробництва FP-7. Про це повідомив президент Володимир Зеленський.",
+  "posted": true,
+  "link": "https://www.politico.eu/article/ukraine-hit-first-russian-target-with-homegrown-ballistic-missile-zelenskyy-says/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+  "msg_id": 355
  }
 ]
