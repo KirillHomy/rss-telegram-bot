@@ -1,32 +1,5 @@
 [
  {
-  "t": 1797848349.6713827,
-  "src": "A bolder Ukraine targets Russians far from the front lines",
-  "headline": "🌍 Сміливіші операції України проти росіян далеко від лінії фронту",
-  "summary": "🌍 Сміливіші операції України проти росіян далеко від лінії фронту Україна розширює геометрію своїх операцій проти російських сил, проводячи акції далеко за межами лінії фронту. Від дерзких атак біля узбережжя Лівії до таємних місій в Африці, такі дії Києва викликають занепокоєння серед західних партнерів у Європі.",
-  "posted": true,
-  "link": "https://www.washingtonpost.com/world/2026/12/21/bolder-ukraine-targets-russians-far-front-lines/",
-  "msg_id": 317
- },
- {
-  "t": 1797848470.6566556,
-  "src": "European investigators visit Serbia after explosives factory blasts kill 16 people",
-  "headline": "🇪🇺 Європейські слідчі прибули до Сербії",
-  "summary": "🇪🇺 Європейські слідчі прибули до Сербії Європейські експерти розпочали роботу в Сербії після серії руйнівних вибухів на заводі з виробництва вибухових речовин. Унаслідок трагедії загинули 16 людей, ще понад 1 700 осіб зазнали поранень.",
-  "posted": true,
-  "link": "https://www.independent.co.uk/news/serbia-belgrade-russia-aleksandar-vucic-great-britain-b3106268.html",
-  "msg_id": 318
- },
- {
-  "t": 1797848591.2966385,
-  "src": "Ukrainian soldier trapped for eight days after leg blown off says promise to daughter kept him going",
-  "headline": "🪖 Обіцянка доньці допомогла українському військовому вижити після поранення",
-  "summary": "🪖 Обіцянка доньці допомогла українському військовому вижити після поранення Український військовослужбовець Артем Литвин провів вісім днів у «сірій зоні» після того, як підірвався на міні та втратив ногу. Попри тяжкі травми та неможливість пересуватися, він зміг вижити завдяки психологічній стійкості та обіцянці повернутися до своєї доньки.",
-  "posted": true,
-  "link": "https://www.independent.co.uk/news/world/europe/ukrainian-soldier-ambulance-drone-rescue-b3106216.html",
-  "msg_id": 319
- },
- {
   "t": 1797849107.372089,
   "src": "Ukraine retakes another 100 square kilometers in Donbas, eliminates over 5,000 Russian troops in Operation Vivaldi, military says",
   "headline": "🇺🇦 Звільнення територій у ході «Операції Vivaldi»",
@@ -496,5 +469,32 @@
   "posted": true,
   "link": "https://www.washingtonpost.com/world/2026/12/22/ukraines-war-hero-ambassador-uk-resigns-reopening-political-wounds/",
   "msg_id": 363
+ },
+ {
+  "t": 1797978702.0710413,
+  "src": "Fake website impersonating Kyiv Independent publishes fabricated interview accusing Zelensky of corruption",
+  "headline": "⚠️ Фейковий клон Kyiv Independent опублікував сфабриковане інтерв'ю зі звинуваченнями на адресу Зеленського",
+  "summary": "⚠️ Фейковий клон Kyiv Independent опублікував сфабриковане інтерв'ю зі звинуваченнями на адресу Зеленського Зловмисники створили клонований вебсайт, який імітує оригінальний ресурс видання Kyiv Independent. На підробленому порталі було оприлюднено сфабриковане інтерв'ю з Михайлом Федоровим, у якому йому неправдиво приписали звинувачення Президента України Володимира Зеленського у масштабній корупц",
+  "posted": true,
+  "link": "https://kyivindependent.com/fake-website-impersonating-kyiv-independent-publishes-fabricated-interview-accusing-zelensky-of-corruption/",
+  "msg_id": 364
+ },
+ {
+  "t": 1797978822.9353058,
+  "src": "En Italie, l’opposition de gauche surmonte ses divisions sur l’Ukraine en vue des élections législatives",
+  "headline": "🇮🇹 Італійська ліва опозиція долає розбіжності щодо України напередодні виборів",
+  "summary": "🇮🇹 Італійська ліва опозиція долає розбіжності щодо України напередодні виборів Італійські опозиційні сили намагаються узгодити спільну позицію щодо України на тлі підготовки до майбутніх парламентських виборів. Лідерка лівоцентристської Демократичної партії Еллі Шляйн та очільник популістського «Руху 5 зірок» Джузеппе Конте демонструють готовність до співпраці, попри попередні суперечності.",
+  "posted": true,
+  "link": "https://www.lemonde.fr/international/article/2026/12/22/en-italie-l-opposition-de-gauche-surmonte-ses-divisions-sur-l-ukraine-en-vue-des-elections-legislatives_6824552_3210.html",
+  "msg_id": 366
+ },
+ {
+  "t": 1797978943.4066405,
+  "src": "Russian evening drone attack on Kyiv injures 3, residents rescued from building",
+  "headline": "🚨 Вечірня атака дронів на Київ: троє постраждалих, мешканців рятували з будинку",
+  "summary": "🚨 Вечірня атака дронів на Київ: троє постраждалих, мешканців рятували з будинку Увечері в Києві пролунала серія вибухів у період між 18:28 та 18:48. Повітряні сили Збройних сил України завчасно попередили про рух російських реактивних безпілотників у напрямку столиці.",
+  "posted": true,
+  "link": "https://kyivindependent.com/russian-evening-drone-attack-on-kyiv-injures-3-residents-rescued-from-building/",
+  "msg_id": 368
  }
 ]
