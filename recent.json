@@ -1,14 +1,5 @@
 [
  {
-  "t": 1797851834.687372,
-  "src": "Gravely injured soldier who stepped on a mine saved by ambulance drone",
-  "headline": "🚁 Евакуація безпілотником: на Харківщині дрон урятував важкопораненого військового",
-  "summary": "🚁 Евакуація безпілотником: на Харківщині дрон урятував важкопораненого військового На Харківському напрямку українського захисника, який зазнав важкого поранення внаслідок підриву на міни, евакуювали з поля бою за допомогою наземного безпілотного транспортера.",
-  "posted": true,
-  "link": "https://www.independent.co.uk/bulletin/news/kharkiv-ukraine-soldier-ambulance-drone-b3106289.html",
-  "msg_id": 321
- },
- {
   "t": 1797852701.0731795,
   "src": "Over 400 former Russian POWs dead shortly after returning to front, Ukraine's military intelligence says",
   "headline": "📉 Понад 400 колишніх російських військовополонених загинули невдовзі після повернення на фронт",
@@ -502,5 +493,14 @@
   "posted": true,
   "link": "https://www.spiegel.de/ausland/ukraine-weihnachtsbaum-unter-drohnennetz-gegen-angriffe-aus-russland-a-26cb6689-2758-4d95-acfa-9affe1c962cf#ref=rss",
   "msg_id": 370
+ },
+ {
+  "t": 1797982334.5962157,
+  "src": "US investment fund launches $100 million real estate initiative in Ukraine",
+  "headline": "🇺🇸🇺🇦 Американський інвестиційний фонд запускає ініціативу на $100 млн у сфері нерухомості в Україні",
+  "summary": "🇺🇸🇺🇦 Американський інвестиційний фонд запускає ініціативу на $100 млн у сфері нерухомості в Україні Американський інвестиційний фонд оголосив про початок масштабної ініціативи обсягом 100 мільйонів доларів, спрямованої на ринок нерухомості України. Проєкт покликаний надати суттєву підтримку українській економіці у складний період.",
+  "posted": true,
+  "link": "https://kyivindependent.com/us-investment-fund-launches-100-million-real-estate-initiative-in-ukraine/",
+  "msg_id": 371
  }
 ]
