@@ -1,47 +1,5 @@
 [
  {
-  "t": 1797845491.189517,
-  "src": "Ukraine strikes Crimea bridge again",
-  "headline": "(dup) Ukraine strikes Crimea bridge again",
-  "posted": false
- },
- {
-  "t": 1797847413.2393334,
-  "src": "Zaluzhnyi to return to Ukraine amid mounting pressure, adviser says",
-  "headline": "🇬🇧 Валерій Залужний планує повернутися в Україну",
-  "summary": "🇬🇧 Валерій Залужний планує повернутися в Україну Колишній головнокомандувач ЗСУ та нинішній посол України у Великій Британії Валерій Залужний найближчим часом планує повернутися в Україну на тлі зростаючого тиску. Про це повідомила його медіарадниця Оксана Тороп.",
-  "posted": true,
-  "link": "https://kyivindependent.com/zaluzhnyi-plans-to-return-to-ukraine-amid-growing-pressure-adviser-says/",
-  "msg_id": 313
- },
- {
-  "t": 1797847533.8817413,
-  "src": "Ukraine's veterans affairs minister announces decision to join military amid calls for his resignation",
-  "headline": "🛡️ Міністр у справах ветеранів України оголосив про рішення мобілізуватися до лав ЗСУ",
-  "summary": "🛡️ Міністр у справах ветеранів України оголосив про рішення мобілізуватися до лав ЗСУ Міністр у справах ветеранів України заявив про своє рішення приєднатися до Збройних сил України на тлі закликів щодо його відставки. За його словами, він має намір пройти шлях від базової військової підготовки до безпосередньої участі в бойових діях.",
-  "posted": true,
-  "link": "https://kyivindependent.com/ukraines-veterans-affairs-minister-announces-decision-to-join-military-amid-calls-for-his-resignation/",
-  "msg_id": 314
- },
- {
-  "t": 1797847654.5595112,
-  "src": "Ukraine's public broadcaster drops Vienna New Year's Concert over Russian conductor",
-  "headline": "🎵 Суспільне відмовилося від трансляції Новорічного концерту з Відня через російського диригента",
-  "summary": "🎵 Суспільне відмовилося від трансляції Новорічного концерту з Відня через російського диригента Суспільне мовлення України ухвалило рішення скасувати трансляцію традиційного Віденського новорічного концерту. Причиною стала участь у заході російського диригента, ім'я якого пов'язане з країною-агресором.",
-  "posted": true,
-  "link": "https://kyivindependent.com/ukraines-public-broadcaster-drops-vienna-new-years-concert-over-russian-conductor/",
-  "msg_id": 315
- },
- {
-  "t": 1797847775.11881,
-  "src": "Polen will mutmaßlich russischen Brandanschlag verhindert haben",
-  "headline": "🇵🇱 У Польщі запобігли російській диверсії",
-  "summary": "🇵🇱 У Польщі запобігли російській диверсії У Польщі затримали кількох осіб за підозрою у підготовці підпалу складу з шинами для української армії. За даними польської влади, зловмисники діяли на замовлення російських спецслужб.",
-  "posted": true,
-  "link": "https://www.spiegel.de/ausland/polen-will-mutmasslich-russischen-brandanschlag-verhindert-haben-a-c129f384-bf16-4d7f-8aaa-73760c5434e3#ref=rss",
-  "msg_id": 316
- },
- {
   "t": 1797848349.6713827,
   "src": "A bolder Ukraine targets Russians far from the front lines",
   "headline": "🌍 Сміливіші операції України проти росіян далеко від лінії фронту",
@@ -496,5 +454,47 @@
   "posted": true,
   "link": "https://kyivindependent.com/nuts-not-to-invest-estonian-banker-on-why-his-fintech-entered-ukraine-during-war/",
   "msg_id": 358
+ },
+ {
+  "t": 1797977818.332065,
+  "src": "Video Editor (Freelance)",
+  "headline": "📹 The Kyiv Independent шукає відеомонтажера",
+  "summary": "📹 The Kyiv Independent шукає відеомонтажера Найбільше англомовне видання України The Kyiv Independent оголошує набір на вакансію відеомонтажера-фрилансера (Video Editor) до складу своєї команди з розслідування воєнних злочинів (War Crimes Investigations Unit).",
+  "posted": true,
+  "link": "https://kyivindependent.com/video-editor-freelance-4/",
+  "msg_id": 359
+ },
+ {
+  "t": 1797977939.9189584,
+  "src": "Zelenskyy picks new ambassadors to US and UK",
+  "headline": "🇺🇸🇬🇧 Зеленський призначив нових послів України у США та Великій Британії",
+  "summary": "🇺🇸🇬🇧 Зеленський призначив нових послів України у США та Великій Британії Президент України Володимир Зеленський обрав Олексія Гавриша новим послом у США, а Андрія Яневського — послом у Великій Британії. Окрім того, колишнього міністра закордонних справ Павла Клімкіна номіновано на посаду посла у Франції.",
+  "posted": true,
+  "link": "https://www.politico.eu/article/ukraine-volodymyr-zelenskyy-new-candidates-top-ambassador-us-uk/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+  "msg_id": 360
+ },
+ {
+  "t": 1797977945.0013986,
+  "src": "Europe brushes off Kushner’s Ukraine ultimatum as ‘hot air’",
+  "headline": "(dup) Europe brushes off Kushner’s Ukraine ultimatum as ‘hot air’",
+  "posted": false
+ },
+ {
+  "t": 1797978060.4719107,
+  "src": "Germany arrests 2 Latvian nationals on suspicion of planning arson attack on defense company",
+  "headline": "🇩🇪 У Німеччині затримали двох громадян Латвії за підозрою у підготовці підпалу оборонного підприємства",
+  "summary": "🇩🇪 У Німеччині затримали двох громадян Латвії за підозрою у підготовці підпалу оборонного підприємства Правоохоронні органи Німеччини затримали двох громадян Латвії, яких підозрюють у плануванні диверсії на об'єкті оборонної промисловості.",
+  "posted": true,
+  "link": "https://kyivindependent.com/germany-arrests-2-latvian-nationals-on-suspicion-of-planning-arson-attack-on-defense-company/",
+  "msg_id": 362
+ },
+ {
+  "t": 1797978181.0175798,
+  "src": "Ukraine’s war-hero ambassador to U.K. resigns, reopening political wounds",
+  "headline": "🇬🇧 Посол України у Великій Британії та колишній головнокомандувач ЗСУ Валерій Залужний подав у відставку. Цей крок може знову загострити політичні протистояння ",
+  "summary": "🇬🇧 Посол України у Великій Британії та колишній головнокомандувач ЗСУ Валерій Залужний подав у відставку. Цей крок може знову загострити політичні протистояння всередині українського керівництва. Нагадаємо, президент Володимир Зеленський звільнив Залужного з посади очільника армії у 2024 році та призначив його дипломатичним представником у Лондоні. Тоді чимало спостерігачів розцінили це кадрове рі",
+  "posted": true,
+  "link": "https://www.washingtonpost.com/world/2026/12/22/ukraines-war-hero-ambassador-uk-resigns-reopening-political-wounds/",
+  "msg_id": 363
  }
 ]
