@@ -1,14 +1,5 @@
 [
  {
-  "t": 1797769911.857154,
-  "src": "Kyrgyzstan bows to EU's crypto sanctions pressure, Ukraine says",
-  "headline": "🇰🇬🇪🇺 Киргизстан погодився дотримуватися криптовалютних санкцій ЄС проти Росії",
-  "summary": "🇰🇬🇪🇺 Киргизстан погодився дотримуватися криптовалютних санкцій ЄС проти Росії Киргизстан ужив заходів для обмеження використання криптовалютних операцій, які Росія застосовувала для обходу міжнародних обмежень. Про це повідомила українська сторона.",
-  "posted": true,
-  "link": "https://kyivindependent.com/kyrgyzstan-bows-to-eus-crypto-sanctions-pressure-ukraine-says/",
-  "msg_id": 292
- },
- {
   "t": 1797771799.7339897,
   "src": "Guerre en Ukraine : « L’objectif de Vladimir Poutine est de faire entériner le principe qu’un Etat peut obtenir, par la seule force, une modification officielle des frontières »",
   "headline": "⚠️ Головна мета Путіна — легітимізація сили як інструменту зміни кордонів",
@@ -532,5 +523,14 @@
   "posted": true,
   "link": "https://kyivindependent.com/zelensky-approves-new-long-range-strikes-against-russia/",
   "msg_id": 336
+ },
+ {
+  "t": 1797900383.833078,
+  "src": "US tells Europe: Make a security deal with Putin or we won’t protect Ukraine",
+  "headline": "🇺🇸 🇪🇺 США висунули Європі ультиматум щодо безпекових гарантій для України",
+  "summary": "🇺🇸 🇪🇺 США висунули Європі ультиматум щодо безпекових гарантій для України Адміністрація США закликає європейських партнерів укласти нову угоду про безпеку на континенті з Росією. Без цього Вашингтон не розглядатиме можливість надання післявоєнних гарантій безпеки для України.",
+  "posted": true,
+  "link": "https://www.politico.eu/article/europe-eu-donald-trump-russia-vladimir-putin-rewrite-security-order/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+  "msg_id": 337
  }
 ]
