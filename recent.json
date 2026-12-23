@@ -1,14 +1,5 @@
 [
  {
-  "t": 1797889585.1482198,
-  "src": "Russian daytime strike in Vinnytsia Oblast kills 16-year-old boy, injures 18",
-  "headline": "🚨 Унаслідок російського удару на Вінниччині загинув підліток, є поранені",
-  "summary": "🚨 Унаслідок російського удару на Вінниччині загинув підліток, є поранені Удень російські війська завдали удару по центру міста Жмеринка у Вінницькій області. Внаслідок атаки загинув 16-річний хлопець.",
-  "posted": true,
-  "link": "https://kyivindependent.com/russian-daytime-strike-kills-16-year-old-boy-in-vinnytsia-oblast/",
-  "msg_id": 331
- },
- {
   "t": 1797893174.2744226,
   "src": "US ambassador links Belgium's F-35 purchase to its ability to arm Ukraine",
   "headline": "✈️ Посол США закликав Бельгію прискорити закупівлю F-35 заради безпеки Європи та України",
@@ -459,6 +450,21 @@
   "t": 1798019191.9916189,
   "src": "Ukraine: Waves of Russian missiles launches hours before holiday ceasefire",
   "headline": "(dup) Ukraine: Waves of Russian missiles launches hours before holiday ceasefire",
+  "posted": false
+ },
+ {
+  "t": 1798022009.1766245,
+  "src": "Russia jails journalist for 13 years for ‘treason in favour of Ukraine’",
+  "headline": "🇷🇺 Російського журналіста засудили до 13 років колонії за «державну зраду»",
+  "summary": "🇷🇺 Російського журналіста засудили до 13 років колонії за «державну зраду» У Росії суд виніс вирок журналісту Олександру Андрєєву, призначивши йому покарання у вигляді 13 років позбавлення волі у колонії суворого режиму. Його визнали винним у державній зраді на користь України.",
+  "posted": true,
+  "link": "https://www.independent.co.uk/news/world/europe/russia-journalist-alexander-andreyev-treason-b3107510.html",
+  "msg_id": 379
+ },
+ {
+  "t": 1798022013.069162,
+  "src": "Russia jails another journalist following Ukraine treason trial",
+  "headline": "(dup) Russia jails another journalist following Ukraine treason trial",
   "posted": false
  }
 ]
