@@ -1,32 +1,5 @@
 [
  {
-  "t": 1797857170.9048243,
-  "src": "Mykhailo Fedorov, former Ukrainian defense minister: 'We are living through the last war fought by humans'",
-  "headline": "(dup) Mykhailo Fedorov, former Ukrainian defense minister: 'We are living through the last war fought by humans'",
-  "posted": false
- },
- {
-  "t": 1797857177.6687055,
-  "src": "Ukrainian strikes knock out rail service on Crimean Bridge",
-  "headline": "(dup) Ukrainian strikes knock out rail service on Crimean Bridge",
-  "posted": false
- },
- {
-  "t": 1797857183.6242456,
-  "src": "Ukraine: Walerij Saluschnyj reicht Rücktritt als Botschafter in London ein",
-  "headline": "(dup) Ukraine: Walerij Saluschnyj reicht Rücktritt als Botschafter in London ein",
-  "posted": false
- },
- {
-  "t": 1797857194.5390196,
-  "src": "Where in the world is Jolly Saint Nick? A joint military operation in Colorado can tell you",
-  "headline": "🎄 Понад 70 років традиції: як американські військові відстежують маршрут Санта-Клауса",
-  "summary": "🎄 Понад 70 років традиції: як американські військові відстежують маршрут Санта-Клауса Щороку напередодні Різдва Об'єднане командування ППО Північної Америки (NORAD) у штаті Колорадо запускає спеціальну гарячу лінію для відстеження пересування Санта-Клауса. Ця традиція започаткована ще у 1955 році через друкарську помилку в рекламному оголошенні, коли діти замість торгового центру почали телефонува",
-  "posted": true,
-  "link": "https://www.independent.co.uk/news/santa-norad-colorado-colorado-springs-north-carolina-b3106375.html",
-  "msg_id": 326
- },
- {
   "t": 1797873371.8128953,
   "src": "How Putin’s prized £3 billion Crimea Bridge became Ukraine’s prime target",
   "headline": "(dup) How Putin’s prized £3 billion Crimea Bridge became Ukraine’s prime target",
@@ -517,5 +490,14 @@
   "src": "Zahlreiche Raketeneinschläge in Kiew gemeldet - Tote in Saporischschja",
   "headline": "(dup) Zahlreiche Raketeneinschläge in Kiew gemeldet - Tote in Saporischschja",
   "posted": false
+ },
+ {
+  "t": 1797992249.6633208,
+  "src": "6 killed, 9 injured in Zaporizhzhia as city faces mounting Russian attacks",
+  "headline": "🚨 Унаслідок російського удару по Запоріжжю загинули 6 людей, ще 9 поранені",
+  "summary": "🚨 Унаслідок російського удару по Запоріжжю загинули 6 людей, ще 9 поранені Шестеро людей загинули та щонайменше дев’ятеро отримали поранення внаслідок російських атак на Запоріжжя пізно ввечері 22 грудня. Про це повідомила Державна служба України з надзвичайних ситуацій.",
+  "posted": true,
+  "link": "https://kyivindependent.com/6-killed-9-injured-in-zaporizhzhia-as-city-faces-mounting-russian-attacks/",
+  "msg_id": 375
  }
 ]
