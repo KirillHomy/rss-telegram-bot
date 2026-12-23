@@ -1,14 +1,5 @@
 [
  {
-  "t": 1797900383.833078,
-  "src": "US tells Europe: Make a security deal with Putin or we won’t protect Ukraine",
-  "headline": "🇺🇸 🇪🇺 США висунули Європі ультиматум щодо безпекових гарантій для України",
-  "summary": "🇺🇸 🇪🇺 США висунули Європі ультиматум щодо безпекових гарантій для України Адміністрація США закликає європейських партнерів укласти нову угоду про безпеку на континенті з Росією. Без цього Вашингтон не розглядатиме можливість надання післявоєнних гарантій безпеки для України.",
-  "posted": true,
-  "link": "https://www.politico.eu/article/europe-eu-donald-trump-russia-vladimir-putin-rewrite-security-order/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
-  "msg_id": 337
- },
- {
   "t": 1797902176.9905891,
   "src": "Kyiv implements free public transportation program to offset disruptions of Russian attacks",
   "headline": "🚌 У Києві запроваджують програму безкоштовного громадського транспорту",
@@ -481,5 +472,23 @@
   "src": "Russian drones caused massive blast at Serbian explosives factory that killed 20, says report",
   "headline": "(dup) Russian drones caused massive blast at Serbian explosives factory that killed 20, says report",
   "posted": false
+ },
+ {
+  "t": 1798031007.1582549,
+  "src": "Thailand seeks Russia’s help tracing 39 Thais reportedly lured into Ukraine war",
+  "headline": "🇹🇭 Таїланд звернувся до РФ через зникнення громадян",
+  "summary": "🇹🇭 Таїланд звернувся до РФ через зникнення громадян МЗС Таїланду провело зустріч із послом Росії в країні з вимогою допомогти встановити місцеперебування понад тридцяти громадян Таїланду. За даними відомства, цих людей обманом або під примусом завербували для участі у бойових діях проти України на боці російської армії.",
+  "posted": true,
+  "link": "https://www.independent.co.uk/news/ukraine-thailand-russia-bangkok-philippines-b3107625.html",
+  "msg_id": 386
+ },
+ {
+  "t": 1798031127.72265,
+  "src": "Avengers star bumps into Zelensky at the gym and gets humbled by Ukraine’s leader on the treadmill",
+  "headline": "🏋️ Зірка «Месників» зустріла Зеленського у спортзалі",
+  "summary": "🏋️ Зірка «Месників» зустріла Зеленського у спортзалі Канадський актор китайського походження Сіму Лю, відомий за ролями у фільмах «Манг-Чі та легенда десяти кілець» і прийдешній стрічці «Месники: Судний день», розповів про несподівану зустріч із Президентом України Володимиром Зеленським у тренажерному залі.",
+  "posted": true,
+  "link": "https://www.independent.co.uk/news/world/europe/avengers-zelensky-ukraine-gym-doomsday-b3107587.html",
+  "msg_id": 387
  }
 ]
