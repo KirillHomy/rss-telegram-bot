@@ -1,20 +1,5 @@
 [
  {
-  "t": 1797913910.1465743,
-  "src": "My not-so-fun, not entirely practical guide for surviving wartime Ukraine",
-  "headline": "🪖 Посібник з виживання у воєнній Україні: реалії життя під час щоденних загроз",
-  "summary": "🪖 Посібник з виживання у воєнній Україні: реалії життя під час щоденних загроз Авторитетне видання Politico опублікувало матеріал київського журналіста про те, як насправді виглядає повсякденне життя в Україні в умовах повномасштабної війни. Автор описує психологічний стан суспільства, яке адаптувалося до постійних повітряних тривог, ракетних обстрілів та енергетичної кризи.",
-  "posted": true,
-  "link": "https://www.politico.eu/article/ukraine-war-survival-guide-kyiv-journalist/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
-  "msg_id": 342
- },
- {
-  "t": 1797914769.2724469,
-  "src": "Russia expects invitation to Serbia blast probe if other countries involved",
-  "headline": "(dup) Russia expects invitation to Serbia blast probe if other countries involved",
-  "posted": false
- },
- {
   "t": 1797915735.4603815,
   "src": "Garry Kasparov : « Marine Le Pen et Jean-Luc Mélenchon sont les deux finalistes favoris de Poutine pour la présidentielle, j’en suis convaincu »",
   "headline": "🇫🇷 Каспаров назвав бажаних для Путіна фіналістів президентських виборів у Франції",
@@ -490,5 +475,26 @@
   "posted": true,
   "link": "https://www.independent.co.uk/bulletin/news/finland-drone-air-force-shooting-b3107637.html",
   "msg_id": 390
+ },
+ {
+  "t": 1798044375.7930963,
+  "src": "Finnish fighter jets shoot down suspected drone flying over Finland's airspace",
+  "headline": "(dup) Finnish fighter jets shoot down suspected drone flying over Finland's airspace",
+  "posted": false
+ },
+ {
+  "t": 1798044379.9895976,
+  "src": "Deadly factory blast in Serbia puts spotlight on complex relations with Russia",
+  "headline": "(dup) Deadly factory blast in Serbia puts spotlight on complex relations with Russia",
+  "posted": false
+ },
+ {
+  "t": 1798044394.973536,
+  "src": "\"Carol of the bells\" returns to Kyiv",
+  "headline": "🎶 Повернення «Щедрика»: як мелодія Миколи Леонтовича стала символом українського опору",
+  "summary": "🎶 Повернення «Щедрика»: як мелодія Миколи Леонтовича стала символом українського опору У медіапросторі набирає особливого значення історія всесвітньо відомої різдвяної мелодії «Carol of the Bells». Композицію створено на основі українського народного щедрика українським композитором Миколою Леонтовичем. Мелодія потрапила до США у 1920-х роках, де згодом отримала англомовний текст і стала класикою ",
+  "posted": true,
+  "link": "https://www.france24.com/en/carol-of-the-bells-returns-to-kyiv",
+  "msg_id": 391
  }
 ]
