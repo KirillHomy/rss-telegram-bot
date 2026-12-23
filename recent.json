@@ -1,14 +1,5 @@
 [
  {
-  "t": 1797854930.4321969,
-  "src": "Russia to transport passengers to occupied Crimea by ferry following Ukrainian attack on Crimean Bridge",
-  "headline": "🚢 Росія запускає поромну переправу до окупованого Криму після удару по мосту",
-  "summary": "🚢 Росія запускає поромну переправу до окупованого Криму після удару по мосту Російська окупаційна влада планує перевозити пасажирів до тимчасово окупованого Криму за допомогою поромів. Це рішення ухвалили після успішного удару українських сил по залізничній частині Кримського мосту.",
-  "posted": true,
-  "link": "https://kyivindependent.com/russia-to-transport-passengers-to-occupied-crimea-by-ferry-following-ukrainian-attack-on-crimean-bridge/",
-  "msg_id": 325
- },
- {
   "t": 1797857170.9048243,
   "src": "Mykhailo Fedorov, former Ukrainian defense minister: 'We are living through the last war fought by humans'",
   "headline": "(dup) Mykhailo Fedorov, former Ukrainian defense minister: 'We are living through the last war fought by humans'",
@@ -511,5 +502,14 @@
   "posted": true,
   "link": "https://www.independent.co.uk/voices/editorials/ukraine-winter-russia-putin-assault-trump-administration-b3107109.html",
   "msg_id": 373
+ },
+ {
+  "t": 1797984989.3747249,
+  "src": "International Fencing Federation moves tournaments out of EU over Russia sanctions",
+  "headline": "⚔️ Міжнародна федерація фехтування переносить турніри з ЄС через санкції проти РФ",
+  "summary": "⚔️ Міжнародна федерація фехтування переносить турніри з ЄС через санкції проти РФ Міжнародна федерація фехтування (FIE) ухвалила рішення забрати у країн Європейського Союзу право на проведення низки міжнародних змагань, запланованих на період з січня по березень 2027 року.",
+  "posted": true,
+  "link": "https://kyivindependent.com/international-fencing-federation-moves-tournaments-out-of-eu-over-russia-sanctions/",
+  "msg_id": 374
  }
 ]
