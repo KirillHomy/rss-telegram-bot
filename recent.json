@@ -1,14 +1,5 @@
 [
  {
-  "t": 1797902176.9905891,
-  "src": "Kyiv implements free public transportation program to offset disruptions of Russian attacks",
-  "headline": "🚌 У Києві запроваджують програму безкоштовного громадського транспорту",
-  "summary": "🚌 У Києві запроваджують програму безкоштовного громадського транспорту У столиці України реалізується ініціатива щодо безкоштовного користування громадським транспортом. Захід спрямований на те, щоб компенсувати перебої у перевезеннях, викликані постійними російськими атаками на критичну інфраструктуру міста.",
-  "posted": true,
-  "link": "https://kyivindependent.com/kyiv-implements-free-public-transportation-program-to-offset-disruptions-of-russian-attacks/",
-  "msg_id": 339
- },
- {
   "t": 1797911240.9533138,
   "src": "MPs call for extra £250 payment to cover soaring energy bills",
   "headline": "🇬🇧 Заклики до додаткової допомоги через зростання цін на енергоносії",
@@ -490,5 +481,14 @@
   "posted": true,
   "link": "https://www.independent.co.uk/news/world/europe/avengers-zelensky-ukraine-gym-doomsday-b3107587.html",
   "msg_id": 387
+ },
+ {
+  "t": 1798031921.3582034,
+  "src": "\"Therapy keeps the trauma from consuming you,\"  the Kyiv Independent on what your support has changed for their mental health",
+  "headline": "🧠 Вплив війни на ментальне здоров’я журналістів: досвід The Kyiv Independent",
+  "summary": "🧠 Вплив війни на ментальне здоров’я журналістів: досвід The Kyiv Independent У серпні видання The Kyiv Independent звернулося до своїх читачів із закликом про фінансування програми психологічної підтримки для команди. Журналісти, які щодня висвітлюють жахіття війни, та менеджмент, що розбудовує медіастартап в умовах постійних загроз, потребували професійної допомоги для запобігання професійному ви",
+  "posted": true,
+  "link": "https://kyivindependent.com/therapy-keeps-the-trauma-from-consuming-you-the-kyiv-independent-on-what-your-support-has-changed-for-their-mental-health/",
+  "msg_id": 388
  }
 ]
