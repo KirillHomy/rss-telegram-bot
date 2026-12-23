@@ -1,14 +1,5 @@
 [
  {
-  "t": 1797930234.1024282,
-  "src": "Russia planning more attacks before Christmas after deadly shelling – Zelensky",
-  "headline": "⚠️ Зеленський попередив про підготовку нових атак РФ перед Різдвом",
-  "summary": "⚠️ Зеленський попередив про підготовку нових атак РФ перед Різдвом Президент України Володимир Зеленський заявив, що Росія планує завдати нових ударів по українській території напередодні різдвяних свят. Це попередження пролунало на тлі чергових масованих обстрілів мирних міст, які призвели до людських жертв та значних руйнувань інфраструктури.",
-  "posted": true,
-  "link": "https://www.independent.co.uk/bulletin/news/ukraine-russia-attacks-zelensky-zaporizhzhia-b3106863.html",
-  "msg_id": 346
- },
- {
   "t": 1797934613.042568,
   "src": "Ukraine reportedly strikes bridge linking Crimea to Russian-occupied part of Kherson Oblast",
   "headline": "💥 Удар по мосту між Кримом та Херсонщиною: рух транспорту припинено",
@@ -484,5 +475,14 @@
   "posted": true,
   "link": "https://kyivindependent.com/ukraine-brings-back-13-citizens-from-russian-occupied-territories-ombudsman-says/",
   "msg_id": 394
+ },
+ {
+  "t": 1798060620.3231108,
+  "src": "SpaceX defends Starlink speed restrictions in Ukraine, claims unauthorized drone use",
+  "headline": "🛰 SpaceX пояснила обмеження швидкості Starlink в Україні несанкціонованим використанням для дронів",
+  "summary": "🛰 SpaceX пояснила обмеження швидкості Starlink в Україні несанкціонованим використанням для дронів Компанія SpaceX обнародувала позицію щодо запроваджених раніше обмежень швидкості супутникового інтернету Starlink в Україні. У компанії стверджують, що такі заходи були вжиті через несанкціоноване використання технології для управління безпілотними літальними апаратами.",
+  "posted": true,
+  "link": "https://kyivindependent.com/spacex-defends-starlink-speed-restrictions-in-ukraine-claims-unauthorized-drone-use/",
+  "msg_id": 395
  }
 ]
