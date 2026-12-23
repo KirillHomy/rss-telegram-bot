@@ -1,20 +1,5 @@
 [
  {
-  "t": 1797899488.4948487,
-  "src": "Ukrainians in 'tormented city' see life upended by Russian strikes",
-  "headline": "(dup) Ukrainians in 'tormented city' see life upended by Russian strikes",
-  "posted": false
- },
- {
-  "t": 1797899522.7081542,
-  "src": "Zelensky approves new long-range strikes against Russia",
-  "headline": "🇺🇦 <b>Зеленський схвалив нові далекобійні удари по території Росії</b>",
-  "summary": "🇺🇦 <b>Зеленський схвалив нові далекобійні удари по території Росії</b> Президент Володимир Зеленський повідомив про затвердження нових далекобійних операцій, спрямованих на послаблення військового потенціалу Росії. За словами глави держави, Україна продовжує розвивати власні спроможності для завдання ударів углиб російської території.",
-  "posted": true,
-  "link": "https://kyivindependent.com/zelensky-approves-new-long-range-strikes-against-russia/",
-  "msg_id": 336
- },
- {
   "t": 1797900383.833078,
   "src": "US tells Europe: Make a security deal with Putin or we won’t protect Ukraine",
   "headline": "🇺🇸 🇪🇺 США висунули Європі ультиматум щодо безпекових гарантій для України",
@@ -490,5 +475,11 @@
   "posted": true,
   "link": "https://www.france24.com/en/tv-shows/the-observers/20261223-ukraine-volunteers-evacuate-residents-from-fortress-belt-cities",
   "msg_id": 385
+ },
+ {
+  "t": 1798029978.5921078,
+  "src": "Russian drones caused massive blast at Serbian explosives factory that killed 20, says report",
+  "headline": "(dup) Russian drones caused massive blast at Serbian explosives factory that killed 20, says report",
+  "posted": false
  }
 ]
