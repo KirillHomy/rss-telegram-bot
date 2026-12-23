@@ -1,20 +1,5 @@
 [
  {
-  "t": 1797873371.8128953,
-  "src": "How Putin’s prized £3 billion Crimea Bridge became Ukraine’s prime target",
-  "headline": "(dup) How Putin’s prized £3 billion Crimea Bridge became Ukraine’s prime target",
-  "posted": false
- },
- {
-  "t": 1797873444.6680717,
-  "src": "Ukraine wants to build business ties in Africa. It's proving harder than expected",
-  "headline": "🌾 Україна стикається з труднощами у розбудові бізнес-зв'язків в Африці",
-  "summary": "🌾 Україна стикається з труднощами у розбудові бізнес-зв'язків в Африці Створення першого українського сільськогосподарського хабу в Африці, який відкрився у квітні в столиці Гани Аккрі, мало стати початком масштабної мережі хабів на континенті. Комплекс площею 3000 квадратних метрів об'єднав 11 переробних підприємств та понад 80 фермерських господарств.",
-  "posted": true,
-  "link": "https://kyivindependent.com/ukraine-wants-to-build-business-ties-in-africa-its-proving-harder-than-expected/",
-  "msg_id": 327
- },
- {
   "t": 1797876109.8521144,
   "src": "Nach Angriff der Ukraine auf Krim-Brücke: Erste Züge fahren wieder",
   "headline": "(dup) Nach Angriff der Ukraine auf Krim-Brücke: Erste Züge fahren wieder",
@@ -508,5 +493,14 @@
   "posted": true,
   "link": "https://www.lemonde.fr/en/international/article/2026/12/23/war-in-ukraine-inside-the-workshops-where-the-ukrainian-army-turns-its-armored-vehicles-into-drone-resistant-hedgehogs_6810790_4.html",
   "msg_id": 376
+ },
+ {
+  "t": 1798003894.7464917,
+  "src": "Russia believed to have directed drones at Serbian defense plant ahead of deadly blast, NYT reports",
+  "headline": "drone Підозри щодо причетності РФ до вибуху на оборонному заводі в Сербії — NYT",
+  "summary": "drone Підозри щодо причетності РФ до вибуху на оборонному заводі в Сербії — NYT Росія може бути причетна до запуску безпілотників поблизу сербського оборонного підприємства незадовго до масштабної та смертельної катастрофи. Про це повідомляє The New York Times.",
+  "posted": true,
+  "link": "https://kyivindependent.com/russia-suspected-of-directing-drones-at-serbian-defense-plant-ahead-of-deadly-blast-nyt-reports/",
+  "msg_id": 377
  }
 ]
