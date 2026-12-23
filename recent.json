@@ -1,32 +1,5 @@
 [
  {
-  "t": 1797885099.0156028,
-  "src": "EU says it’s perturbed by reports linking Russia to Serbian explosion",
-  "headline": "(dup) EU says it’s perturbed by reports linking Russia to Serbian explosion",
-  "posted": false
- },
- {
-  "t": 1797885104.0738797,
-  "src": "Serbien: Steckt der Kreml hinter dem Inferno? Viele Serben halten Russland für einen Freund, noch immer",
-  "headline": "(dup) Serbien: Steckt der Kreml hinter dem Inferno? Viele Serben halten Russland für einen Freund, noch immer",
-  "posted": false
- },
- {
-  "t": 1797885107.9673815,
-  "src": "Zelensky pledges to bolster air defenses in Zaporizhzhia as new wave of Russian attacks hits city",
-  "headline": "(dup) Zelensky pledges to bolster air defenses in Zaporizhzhia as new wave of Russian attacks hits city",
-  "posted": false
- },
- {
-  "t": 1797885116.784634,
-  "src": "Trump is ‘encouraging’ Putin by using Russian talking points, former MI6 chief warns",
-  "headline": "⚠️ Ексглава МІ-6: Риторика Трампа підігрує Путіну",
-  "summary": "⚠️ Ексглава МІ-6: Риторика Трампа підігрує Путіну Колишній керівник британської розвідки МІ-6 сер Джон Соверс заявив, що заяви Дональда Трампа щодо війни в Україні фактично заохочують президента Росії Володимира Путіна. За його словами, використання американським політиком кремлівських тез під час передвиборчої кампанії підриває зусилля західних партнерів із підтримки Києва.",
-  "posted": true,
-  "link": "https://www.independent.co.uk/news/world/europe/serbia-donald-trump-putin-russia-ukraine-b3106349.html",
-  "msg_id": 330
- },
- {
   "t": 1797889585.1482198,
   "src": "Russian daytime strike in Vinnytsia Oblast kills 16-year-old boy, injures 18",
   "headline": "🚨 Унаслідок російського удару на Вінниччині загинув підліток, є поранені",
@@ -468,6 +441,12 @@
   "t": 1798012738.9242918,
   "src": "General Staff: Russia has lost 1,702,011 troops in Ukraine since Feb. 24, 2022",
   "headline": "(dup) General Staff: Russia has lost 1,702,011 troops in Ukraine since Feb. 24, 2022",
+  "posted": false
+ },
+ {
+  "t": 1798015572.0889828,
+  "src": "Five updates from the Ukraine-Russia war as nine people killed in strikes",
+  "headline": "(dup) Five updates from the Ukraine-Russia war as nine people killed in strikes",
   "posted": false
  }
 ]
