@@ -1,14 +1,5 @@
 [
  {
-  "t": 1797897714.8857014,
-  "src": "Left to freeze last winter, residents of one Kyiv building take survival into their own hands",
-  "headline": "🏢 Виживання на «курячих ніжках»: як мешканці київської багатоповерхівки готуються до зими",
-  "summary": "🏢 Виживання на «курячих ніжках»: як мешканці київської багатоповерхівки готуються до зими У мікрорайоні Русанівта в Києві мешканці 17-поверхового будинку, відомого серед місцевих як «дім на курячих ніжках», самостійно беруться за забезпечення свого виживання в умовах можливих блекаутів. Минулої зими через російські атаки на енергосистему люди опинилися перед загрозою повного замерзання без опаленн",
-  "posted": true,
-  "link": "https://kyivindependent.com/left-to-freeze-last-winter-residents-of-one-kyiv-building-take-survival-into-their-own-hands/",
-  "msg_id": 335
- },
- {
   "t": 1797899488.4948487,
   "src": "Ukrainians in 'tormented city' see life upended by Russian strikes",
   "headline": "(dup) Ukrainians in 'tormented city' see life upended by Russian strikes",
@@ -490,5 +481,14 @@
   "posted": true,
   "link": "https://www.independent.co.uk/news/world/europe/teaching-in-ukraine-schools-students-russia-war-b3081921.html",
   "msg_id": 383
+ },
+ {
+  "t": 1798028240.1267772,
+  "src": "Ukraine: Volunteers evacuate residents from 'fortress belt' cities",
+  "headline": "🚨 Евакуація з прифронтової зони на Донбасі",
+  "summary": "🚨 Евакуація з прифронтової зони на Донбасі Волонтери та гуманітарні працівники активізують евакуацію цивільного населення з українських міст Слов'янськ та Краматорськ. Пошуково-рятувальні групи здійснюють рейди в умовах високого ризику, оскільки ці населені пункти розташовані лише за кілька кілометрів від лінії фронту.",
+  "posted": true,
+  "link": "https://www.france24.com/en/tv-shows/the-observers/20261223-ukraine-volunteers-evacuate-residents-from-fortress-belt-cities",
+  "msg_id": 385
  }
 ]
