@@ -1,14 +1,5 @@
 [
  {
-  "t": 1797934613.042568,
-  "src": "Ukraine reportedly strikes bridge linking Crimea to Russian-occupied part of Kherson Oblast",
-  "headline": "💥 Удар по мосту між Кримом та Херсонщиною: рух транспорту припинено",
-  "summary": "💥 Удар по мосту між Кримом та Херсонщиною: рух транспорту припинено Сили оборони України, ймовірно, завдали удару по мосту, який сполучає тимчасово окупований Крим із загарбаною частиною Херсонської області. Про це повідомляє видання The Kyiv Independent.",
-  "posted": true,
-  "link": "https://kyivindependent.com/ukraine-reportedly-strikes-bridge-linking-crimea-to-russian-occupied-part-of-kherson-oblast/",
-  "msg_id": 347
- },
- {
   "t": 1797940930.5167336,
   "src": "Russia forced to use ferry after Ukrainian strikes paralyse Crimean Bridge",
   "headline": "(dup) Russia forced to use ferry after Ukrainian strikes paralyse Crimean Bridge",
@@ -484,5 +475,20 @@
   "posted": true,
   "link": "https://kyivindependent.com/spacex-defends-starlink-speed-restrictions-in-ukraine-claims-unauthorized-drone-use/",
   "msg_id": 395
+ },
+ {
+  "t": 1798065089.339494,
+  "src": "SpaceX says it slowed Starlink in Ukraine over unauthorised drone use",
+  "headline": "(dup) SpaceX says it slowed Starlink in Ukraine over unauthorised drone use",
+  "posted": false
+ },
+ {
+  "t": 1798065105.5531893,
+  "src": "Canada to summon Russian ambassador after strike damages diplomatic accommodation in Kyiv",
+  "headline": "🇨🇦 Канада викликає посола РФ через пошкодження дипломатичного житла в Києві",
+  "summary": "🇨🇦 Канада викликає посола РФ через пошкодження дипломатичного житла в Києві Міністерство закордонних справ Канади вирішило викликати російського посола після того, як внаслідок російської атаки на Київ було пошкоджено житлове приміщення канадського дипломатичного персоналу.",
+  "posted": true,
+  "link": "https://kyivindependent.com/canada-to-summon-russian-ambassador-after-strike-damages-diplomatic-accommodation-in-kyiv/",
+  "msg_id": 397
  }
 ]
