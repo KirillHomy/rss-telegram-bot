@@ -1,14 +1,5 @@
 [
  {
-  "t": 1797911240.9533138,
-  "src": "MPs call for extra £250 payment to cover soaring energy bills",
-  "headline": "🇬🇧 Заклики до додаткової допомоги через зростання цін на енергоносії",
-  "summary": "🇬🇧 Заклики до додаткової допомоги через зростання цін на енергоносії Депутати британського парламенту закликають уряд запровадити додаткову виплату у розмірі 250 фунтів стерлінгів для домогосподарств, щоб допомогти їм справитися зі стрімким зростанням рахунків за комунальні послуги.",
-  "posted": true,
-  "link": "https://www.independent.co.uk/news/uk/home-news/energy-price-cap-bill-warm-home-discount-b3106537.html",
-  "msg_id": 340
- },
- {
   "t": 1797913003.5166268,
   "src": "North Korean leader Kim calls for further expansion of nuclear forces in 2027",
   "headline": "🇰🇵 Кім Чен Ин закликав до розширення ядерного арсеналу Північної Кореї",
@@ -490,5 +481,14 @@
   "posted": true,
   "link": "https://kyivindependent.com/therapy-keeps-the-trauma-from-consuming-you-the-kyiv-independent-on-what-your-support-has-changed-for-their-mental-health/",
   "msg_id": 388
+ },
+ {
+  "t": 1798041791.7094285,
+  "src": "Ukraine develops new drone to replace China's DJI Mavic, Matrice",
+  "headline": "🇺🇦 В Україні розробляють аналог китайських дронів DJI Mavic та Matrice",
+  "summary": "🇺🇦 В Україні розробляють аналог китайських дронів DJI Mavic та Matrice Україна розпочала розробку нового безпілотного літального апарата, покликаного замінити популярні китайські моделі DJI Mavic та Matrice, які активно використовуються на фронті.",
+  "posted": true,
+  "link": "https://kyivindependent.com/ukraine-develops-new-drone-to-replace-chinas-dji-mavic-matrice/",
+  "msg_id": 389
  }
 ]
