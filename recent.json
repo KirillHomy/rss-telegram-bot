@@ -1,14 +1,5 @@
 [
  {
-  "t": 1797928380.0772505,
-  "src": "Ukraine: Kyjiws Truppen gaukeln Russlands Drohnen vor, plötzlich über Lima zu sein",
-  "headline": "🛰️ Українські засоби РЕБ збивають з пантелику російські дрони, «переносячи» їх до Перу",
-  "summary": "🛰️ Українські засоби РЕБ збивають з пантелику російські дрони, «переносячи» їх до Перу Українські військові активно застосовують технології спуфінгу (підробки GPS-сигналів) для захисту від російських повітряних атак. Завдяки роботі систем радіоелектронної боротьби дрони противника втрачають орієнтацію в просторі та починають фіксувати своє місцеперебування за тисячі кілометрів від реального маршру",
-  "posted": true,
-  "link": "https://www.spiegel.de/ausland/ukraine-kyjiws-truppen-gaukeln-russlands-drohnen-vor-ploetzlich-ueber-lima-zu-sein-a-22ee2a72-a2d3-46d9-a013-25da23701a27#ref=rss",
-  "msg_id": 345
- },
- {
   "t": 1797930234.1024282,
   "src": "Russia planning more attacks before Christmas after deadly shelling – Zelensky",
   "headline": "⚠️ Зеленський попередив про підготовку нових атак РФ перед Різдвом",
@@ -484,5 +475,14 @@
   "posted": true,
   "link": "https://www.independent.co.uk/news/world/europe/ukraine-russia-war-missile-christmas-ceasefire-b3107708.html",
   "msg_id": 393
+ },
+ {
+  "t": 1798058772.5118477,
+  "src": "Ukraine brings back 13 citizens from Russian-occupied territories, ombudsman says",
+  "headline": "🇺🇦 З окупованих територій вдалося повернути ще 13 українців",
+  "summary": "🇺🇦 З окупованих територій вдалося повернути ще 13 українців Україна повернула на підконтрольну територію ще 13 громадян із тимчасово окупованих регіонів. Про це повідомив уповноважений Верховної Ради з прав людини Дмитро Лубінець.",
+  "posted": true,
+  "link": "https://kyivindependent.com/ukraine-brings-back-13-citizens-from-russian-occupied-territories-ombudsman-says/",
+  "msg_id": 394
  }
 ]
