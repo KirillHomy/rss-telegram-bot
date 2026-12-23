@@ -1,14 +1,5 @@
 [
  {
-  "t": 1797913003.5166268,
-  "src": "North Korean leader Kim calls for further expansion of nuclear forces in 2027",
-  "headline": "🇰🇵 Кім Чен Ин закликав до розширення ядерного арсеналу Північної Кореї",
-  "summary": "🇰🇵 Кім Чен Ин закликав до розширення ядерного арсеналу Північної Кореї Лідер Північної Кореї Кім Чен Ин заявив про необхідність подальшого нарощування ядерного потенціалу країни. Під час свого виступу він наголосив на важливості зміцнення позицій держави як ядерної сили.",
-  "posted": true,
-  "link": "https://www.independent.co.uk/news/kim-jong-un-south-korea-pyongyang-korean-central-news-agency-seoul-b3106769.html",
-  "msg_id": 341
- },
- {
   "t": 1797913910.1465743,
   "src": "My not-so-fun, not entirely practical guide for surviving wartime Ukraine",
   "headline": "🪖 Посібник з виживання у воєнній Україні: реалії життя під час щоденних загроз",
@@ -490,5 +481,14 @@
   "posted": true,
   "link": "https://kyivindependent.com/ukraine-develops-new-drone-to-replace-chinas-dji-mavic-matrice/",
   "msg_id": 389
+ },
+ {
+  "t": 1798043515.0814872,
+  "src": "Finland’s air force intercepts suspected drone entering air space",
+  "headline": "🇫🇮 ВПС Фінляндії перехопили підозрілий безпілотник у своєму повітряному просторі",
+  "summary": "🇫🇮 ВПС Фінляндії перехопили підозрілий безпілотник у своєму повітряному просторі Військово-повітряні сили Фінляндії фіксують зростання кількості інцидентів у повітряному просторі країни. Останній випадок пов'язаний із перехопленням нерозпізнаного дрона, який порушив державний кордон.",
+  "posted": true,
+  "link": "https://www.independent.co.uk/bulletin/news/finland-drone-air-force-shooting-b3107637.html",
+  "msg_id": 390
  }
 ]
