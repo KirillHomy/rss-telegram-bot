@@ -1,14 +1,5 @@
 [
  {
-  "t": 1797877960.8855343,
-  "src": "Investigation: How Czech machine tools used by Russian arms makers kept flowing after EU ban",
-  "headline": "🛠 <b>Обхід санкцій: як чеські верстати продовжують надходити до російського ВПК</b>",
-  "summary": "🛠 <b>Обхід санкцій: як чеські верстати продовжують надходити до російського ВПК</b> Попри заборону Європейського Союзу, у 2024 році до Росії було поставлено верстатів та запчастин чеського виробника Pegas-Gonda на суму понад 600 000 доларів. Про це свідчать митні та імпортні записи.",
-  "posted": true,
-  "link": "https://kyivindependent.com/investigation-how-czech-machine-tools-used-by-russian-arms-makers-kept-flowing-after-eu-ban/",
-  "msg_id": 329
- },
- {
   "t": 1797885099.0156028,
   "src": "EU says it’s perturbed by reports linking Russia to Serbian explosion",
   "headline": "(dup) EU says it’s perturbed by reports linking Russia to Serbian explosion",
@@ -466,5 +457,17 @@
   "posted": true,
   "link": "https://www.france24.com/en/europe/20261223-music-explosions-kill-ukrainian-soldier-front-line-bartending-kyiv-raves",
   "msg_id": 378
+ },
+ {
+  "t": 1798012735.92177,
+  "src": "Russian strikes kill at least 10 in Ukraine on eve of Christmas ceasefire",
+  "headline": "(dup) Russian strikes kill at least 10 in Ukraine on eve of Christmas ceasefire",
+  "posted": false
+ },
+ {
+  "t": 1798012738.9242918,
+  "src": "General Staff: Russia has lost 1,702,011 troops in Ukraine since Feb. 24, 2022",
+  "headline": "(dup) General Staff: Russia has lost 1,702,011 troops in Ukraine since Feb. 24, 2022",
+  "posted": false
  }
 ]
