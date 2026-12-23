@@ -1,44 +1,5 @@
 [
  {
-  "t": 1797921086.0614235,
-  "src": "General Staff: Russia has lost 1,700,473 troops in Ukraine since Feb. 24, 2022",
-  "headline": "(dup) General Staff: Russia has lost 1,700,473 troops in Ukraine since Feb. 24, 2022",
-  "posted": false
- },
- {
-  "t": 1797921095.036284,
-  "src": "‘We joke about dying while dancing’: How Kyiv’s techno scene helps Daryna live with war",
-  "headline": "(dup) ‘We joke about dying while dancing’: How Kyiv’s techno scene helps Daryna live with war",
-  "posted": false
- },
- {
-  "t": 1797921098.7378755,
-  "src": "North Korea leader Kim calls for further expansion of nuclear forces next year",
-  "headline": "(dup) North Korea leader Kim calls for further expansion of nuclear forces next year",
-  "posted": false
- },
- {
-  "t": 1797921971.240696,
-  "src": "How Putin’s prized £3 billion Crimea Bridge became Ukraine’s prime target",
-  "headline": "(dup) How Putin’s prized £3 billion Crimea Bridge became Ukraine’s prime target",
-  "posted": false
- },
- {
-  "t": 1797923766.4436867,
-  "src": "Russian attacks kill 7, injure 71 across Ukraine over past day as Russian forces launch 6 missile strikes on Zaporizhzhia Oblast",
-  "headline": "(dup) Russian attacks kill 7, injure 71 across Ukraine over past day as Russian forces launch 6 missile strikes on Zaporizhzhia Oblast",
-  "posted": false
- },
- {
-  "t": 1797923776.2756913,
-  "src": "‘We know the Russian threats’: how plans for a military drone factory divided an English village",
-  "headline": "🇬🇧 Британське село розкололося через плани будівництва заводу військових дронів",
-  "summary": "🇬🇧 Британське село розкололося через плани будівництва заводу військових дронів План будівництва підприємства з виробництва військових безпілотників на місці колишньої молочної ферми в селі Семлі (графство Вілтшир, Англія) розділив місцевих жителів на два табори. Проєкт є частиною зусиль Великої Британії з переозброєння для епохи дронових війн, проте він викликав не лише внутрішні суперечки, а й у",
-  "posted": true,
-  "link": "https://www.theguardian.com/business/2026/dec/22/semley-wiltshire-village-drone-factory-rotron",
-  "msg_id": 344
- },
- {
   "t": 1797928380.0772505,
   "src": "Ukraine: Kyjiws Truppen gaukeln Russlands Drohnen vor, plötzlich über Lima zu sein",
   "headline": "🛰️ Українські засоби РЕБ збивають з пантелику російські дрони, «переносячи» їх до Перу",
@@ -496,5 +457,32 @@
   "posted": true,
   "link": "https://kyivindependent.com/imf-adds-9-reform-deadlines-to-ukraines-program-after-1-6-billion-tranche-approved/",
   "msg_id": 392
+ },
+ {
+  "t": 1798054299.265999,
+  "src": "Russian drones, missiles hit Ukraine in hours before holiday ceasefire",
+  "headline": "(dup) Russian drones, missiles hit Ukraine in hours before holiday ceasefire",
+  "posted": false
+ },
+ {
+  "t": 1798054304.1787467,
+  "src": "Christmas ceasefire to begin at 11:01 p.m. Kyiv time as Russia's mass attack continues",
+  "headline": "(dup) Christmas ceasefire to begin at 11:01 p.m. Kyiv time as Russia's mass attack continues",
+  "posted": false
+ },
+ {
+  "t": 1798054308.0336466,
+  "src": "General Zaluzhnyi plays his hand",
+  "headline": "(dup) General Zaluzhnyi plays his hand",
+  "posted": false
+ },
+ {
+  "t": 1798054333.876976,
+  "src": "Zelensky condemns ‘senseless evil’ of missile attacks that killed 19 in Ukraine ahead of Christmas ceasefire",
+  "headline": "🚀 Володимир Зеленський назвав «безглуздим злом» ракетні удари по Україні напередодні перемир'я",
+  "summary": "🚀 Володимир Зеленський назвав «безглуздим злом» ракетні удари по Україні напередодні перемир'я Президент України Володимир Зеленський засудив масовані російські ракетні удари, внаслідок яких загинули щонайменше 19 людей. Черговий обстріл цивільної інфраструктури відбувся безпосередньо перед запланованим припиненням вогню.",
+  "posted": true,
+  "link": "https://www.independent.co.uk/news/world/europe/ukraine-russia-war-missile-christmas-ceasefire-b3107708.html",
+  "msg_id": 393
  }
 ]
