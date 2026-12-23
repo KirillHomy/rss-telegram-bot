@@ -1,50 +1,5 @@
 [
  {
-  "t": 1797876109.8521144,
-  "src": "Nach Angriff der Ukraine auf Krim-Brücke: Erste Züge fahren wieder",
-  "headline": "(dup) Nach Angriff der Ukraine auf Krim-Brücke: Erste Züge fahren wieder",
-  "posted": false
- },
- {
-  "t": 1797876117.0060453,
-  "src": "EU sends experts to Serbia to help investigate explosives factory blasts",
-  "headline": "(dup) EU sends experts to Serbia to help investigate explosives factory blasts",
-  "posted": false
- },
- {
-  "t": 1797876120.6214664,
-  "src": "Polish authorities arrest four for alleged sabotage on behalf of Russia",
-  "headline": "(dup) Polish authorities arrest four for alleged sabotage on behalf of Russia",
-  "posted": false
- },
- {
-  "t": 1797876124.4055638,
-  "src": "Ukraine target Putin’s £3 billion Kerch bridge 20 times in just one day",
-  "headline": "(dup) Ukraine target Putin’s £3 billion Kerch bridge 20 times in just one day",
-  "posted": false
- },
- {
-  "t": 1797876133.0278158,
-  "src": "Poland foils Russian plot to set fire to tires destined for Ukrainian military vehicles",
-  "headline": "(dup) Poland foils Russian plot to set fire to tires destined for Ukrainian military vehicles",
-  "posted": false
- },
- {
-  "t": 1797876146.016363,
-  "src": "Russia suspends rail traffic on Kerch bridge after Ukraine’s latest strike",
-  "headline": "(dup) Russia suspends rail traffic on Kerch bridge after Ukraine’s latest strike",
-  "posted": false
- },
- {
-  "t": 1797876157.1489782,
-  "src": "‘There’s a visible threat’: How Poland is racing to secure its border with Russian exclave",
-  "headline": "🛡 Польща посилює безпеку на кордоні з російським анклавом",
-  "summary": "🛡 Польща посилює безпеку на кордоні з російським анклавом Польські Збройні сили створюють мережу нових складів поблизу кордону з Калінінградською областю РФ та активно накопичують там оборонні конструкції. Такі заходи вживаються на тлі зростання напруженості та потенційних загроз із боку Росії.",
-  "posted": true,
-  "link": "https://www.independent.co.uk/news/world/europe/poland-border-security-russia-kaliningrad-b3106401.html",
-  "msg_id": 328
- },
- {
   "t": 1797877960.8855343,
   "src": "Investigation: How Czech machine tools used by Russian arms makers kept flowing after EU ban",
   "headline": "🛠 <b>Обхід санкцій: як чеські верстати продовжують надходити до російського ВПК</b>",
@@ -502,5 +457,14 @@
   "posted": true,
   "link": "https://kyivindependent.com/russia-suspected-of-directing-drones-at-serbian-defense-plant-ahead-of-deadly-blast-nyt-reports/",
   "msg_id": 377
+ },
+ {
+  "t": 1798007515.4154818,
+  "src": "‘Music heals; explosions kill’: Ukrainian soldier swaps front line for bartending at Kyiv raves",
+  "headline": "🎵 «Музика лікує, вибухи вбивають»: історія військового, який повертається з фронту до рейвів у Києві",
+  "summary": "🎵 «Музика лікує, вибухи вбивають»: історія військового, який повертається з фронту до рейвів у Києві 35-річний військовослужбовець Національної гвардії України Стан під час відпусток із передової працює барменом на київських техно-фестивалях. До повномасштабного вторгнення він вивчав психологію, а зараз поєднує службу в Збройних силах із пристрастю до електронної музики.",
+  "posted": true,
+  "link": "https://www.france24.com/en/europe/20261223-music-explosions-kill-ukrainian-soldier-front-line-bartending-kyiv-raves",
+  "msg_id": 378
  }
 ]
