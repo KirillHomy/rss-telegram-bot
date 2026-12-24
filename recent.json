@@ -1,47 +1,5 @@
 [
  {
-  "t": 1797977818.332065,
-  "src": "Video Editor (Freelance)",
-  "headline": "📹 The Kyiv Independent шукає відеомонтажера",
-  "summary": "📹 The Kyiv Independent шукає відеомонтажера Найбільше англомовне видання України The Kyiv Independent оголошує набір на вакансію відеомонтажера-фрилансера (Video Editor) до складу своєї команди з розслідування воєнних злочинів (War Crimes Investigations Unit).",
-  "posted": true,
-  "link": "https://kyivindependent.com/video-editor-freelance-4/",
-  "msg_id": 359
- },
- {
-  "t": 1797977939.9189584,
-  "src": "Zelenskyy picks new ambassadors to US and UK",
-  "headline": "🇺🇸🇬🇧 Зеленський призначив нових послів України у США та Великій Британії",
-  "summary": "🇺🇸🇬🇧 Зеленський призначив нових послів України у США та Великій Британії Президент України Володимир Зеленський обрав Олексія Гавриша новим послом у США, а Андрія Яневського — послом у Великій Британії. Окрім того, колишнього міністра закордонних справ Павла Клімкіна номіновано на посаду посла у Франції.",
-  "posted": true,
-  "link": "https://www.politico.eu/article/ukraine-volodymyr-zelenskyy-new-candidates-top-ambassador-us-uk/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
-  "msg_id": 360
- },
- {
-  "t": 1797977945.0013986,
-  "src": "Europe brushes off Kushner’s Ukraine ultimatum as ‘hot air’",
-  "headline": "(dup) Europe brushes off Kushner’s Ukraine ultimatum as ‘hot air’",
-  "posted": false
- },
- {
-  "t": 1797978060.4719107,
-  "src": "Germany arrests 2 Latvian nationals on suspicion of planning arson attack on defense company",
-  "headline": "🇩🇪 У Німеччині затримали двох громадян Латвії за підозрою у підготовці підпалу оборонного підприємства",
-  "summary": "🇩🇪 У Німеччині затримали двох громадян Латвії за підозрою у підготовці підпалу оборонного підприємства Правоохоронні органи Німеччини затримали двох громадян Латвії, яких підозрюють у плануванні диверсії на об'єкті оборонної промисловості.",
-  "posted": true,
-  "link": "https://kyivindependent.com/germany-arrests-2-latvian-nationals-on-suspicion-of-planning-arson-attack-on-defense-company/",
-  "msg_id": 362
- },
- {
-  "t": 1797978181.0175798,
-  "src": "Ukraine’s war-hero ambassador to U.K. resigns, reopening political wounds",
-  "headline": "🇬🇧 Посол України у Великій Британії та колишній головнокомандувач ЗСУ Валерій Залужний подав у відставку. Цей крок може знову загострити політичні протистояння ",
-  "summary": "🇬🇧 Посол України у Великій Британії та колишній головнокомандувач ЗСУ Валерій Залужний подав у відставку. Цей крок може знову загострити політичні протистояння всередині українського керівництва. Нагадаємо, президент Володимир Зеленський звільнив Залужного з посади очільника армії у 2024 році та призначив його дипломатичним представником у Лондоні. Тоді чимало спостерігачів розцінили це кадрове рі",
-  "posted": true,
-  "link": "https://www.washingtonpost.com/world/2026/12/22/ukraines-war-hero-ambassador-uk-resigns-reopening-political-wounds/",
-  "msg_id": 363
- },
- {
   "t": 1797978702.0710413,
   "src": "Fake website impersonating Kyiv Independent publishes fabricated interview accusing Zelensky of corruption",
   "headline": "⚠️ Фейковий клон Kyiv Independent опублікував сфабриковане інтерв'ю зі звинуваченнями на адресу Зеленського",
@@ -613,5 +571,29 @@
   "posted": true,
   "link": "https://www.washingtonpost.com/world/2026/12/24/built-around-an-energy-plant-this-ukrainian-town-faces-winter-without-heat/",
   "msg_id": 407
+ },
+ {
+  "t": 1798108317.9745224,
+  "src": "'My name is Hope' — Inside the Christmas prayers of wartime Kyiv",
+  "headline": "🕯️ Молитва під звуки тривог: як у воєнному Києві проходять різдвяні богослужіння",
+  "summary": "🕯️ Молитва під звуки тривог: як у воєнному Києві проходять різдвяні богослужіння У столиці України відбулися різдвяні служби в умовах постійної загрози російських обстрілів. Попри повітряні тривоги, мешканці міста продовжують збиратися в храмах для спільної молитви.",
+  "posted": true,
+  "link": "https://kyivindependent.com/my-name-is-hope-inside-the-christmas-prayers-of-wartime-kyiv-2/",
+  "msg_id": 408
+ },
+ {
+  "t": 1798108328.2743716,
+  "src": "A US-brokered Christmas truce begins between Russia and Ukraine",
+  "headline": "(dup) A US-brokered Christmas truce begins between Russia and Ukraine",
+  "posted": false
+ },
+ {
+  "t": 1798108438.2984123,
+  "src": "The Theater Was Bombed, but Ukraine’s Christmas Show Will Go On",
+  "headline": "🎭 Попри російські обстріли: у Києві відбудеться прем’єра балету про автора «Щедрика»",
+  "summary": "🎭 Попри російські обстріли: у Києві відбудеться прем’єра балету про автора «Щедрика» У Національній опері України в Києві відбудеться прем’єра балету, присвяченого життю Миколи Леонтовича — композитора найвідомішої у світі української різдвяної мелодії. Показ вистави проходитиме всього через кілька тижнів після того, як театр зазнав пошкоджень внаслідок російського обстрілу.",
+  "posted": true,
+  "link": "https://www.nytimes.com/2026/12/24/world/europe/ukraine-opera-theater-bomb-russia.html",
+  "msg_id": 409
  }
 ]
