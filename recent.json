@@ -1,14 +1,5 @@
 [
  {
-  "t": 1797997630.0369012,
-  "src": "War in Ukraine: Inside the workshops where the Ukrainian army turns its armored vehicles into drone-resistant 'hedgehogs'",
-  "headline": "🛡 Як українські майстерні перетворюють бронетехніку на захищені від дронів «їжаки» — Le Monde",
-  "summary": "🛡 Як українські майстерні перетворюють бронетехніку на захищені від дронів «їжаки» — Le Monde Українські військові механіки на сході України розробили новий спосіб захисту гусеничної бронетехніки від атак FPV-дронів. На бронемашини монтують спеціальний каркас із металевих тросів, який створює ефект «їжака» та нейтралізує загрозу до моменту контакту боєприпасу з корпусом.",
-  "posted": true,
-  "link": "https://www.lemonde.fr/en/international/article/2026/12/23/war-in-ukraine-inside-the-workshops-where-the-ukrainian-army-turns-its-armored-vehicles-into-drone-resistant-hedgehogs_6810790_4.html",
-  "msg_id": 376
- },
- {
   "t": 1798003894.7464917,
   "src": "Russia believed to have directed drones at Serbian defense plant ahead of deadly blast, NYT reports",
   "headline": "drone Підозри щодо причетності РФ до вибуху на оборонному заводі в Сербії — NYT",
@@ -616,5 +607,11 @@
   "posted": true,
   "link": "https://www.independent.co.uk/news/world/europe/ukraine-fp7-missiles-russia-strike-b3108092.html",
   "msg_id": 417
+ },
+ {
+  "t": 1798129895.6029074,
+  "src": "Ukraine und Russland werfen sich begrenzte Verstöße gegen Waffenruhe vor",
+  "headline": "(dup) Ukraine und Russland werfen sich begrenzte Verstöße gegen Waffenruhe vor",
+  "posted": false
  }
 ]
