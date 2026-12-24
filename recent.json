@@ -1,32 +1,5 @@
 [
  {
-  "t": 1797983174.1010742,
-  "src": "Could Russia-Ukraine Christmas truce lead to a longer ceasefire?",
-  "headline": "(dup) Could Russia-Ukraine Christmas truce lead to a longer ceasefire?",
-  "posted": false
- },
- {
-  "t": 1797983181.2473524,
-  "src": "Russian attack on Kyiv kills 1, injures 14, triggers blackouts ahead of Christmas truce",
-  "headline": "(dup) Russian attack on Kyiv kills 1, injures 14, triggers blackouts ahead of Christmas truce",
-  "posted": false
- },
- {
-  "t": 1797983184.9198308,
-  "src": "At least six killed in Zaporizhzhia by Russian attacks as Kyiv also hit",
-  "headline": "(dup) At least six killed in Zaporizhzhia by Russian attacks as Kyiv also hit",
-  "posted": false
- },
- {
-  "t": 1797983194.4756546,
-  "src": "For Ukraine to survive the winter, the West must step forward",
-  "headline": "🇺🇦 Зима для України: Захід має посилити підтримку",
-  "summary": "🇺🇦 Зима для України: Захід має посилити підтримку На тлі наближення можливих політичних змін у США російський президент Володимир Путін намагається досягти своїх цілей у війні проти України до того, як ситуація зміниться. Провідні міжнародні медіа наголошують, що міжнародна спільнота не має допустити перемоги Кремля, особливо у критичний зимовий період.",
-  "posted": true,
-  "link": "https://www.independent.co.uk/voices/editorials/ukraine-winter-russia-putin-assault-trump-administration-b3107109.html",
-  "msg_id": 373
- },
- {
   "t": 1797984989.3747249,
   "src": "International Fencing Federation moves tournaments out of EU over Russia sanctions",
   "headline": "⚔️ Міжнародна федерація фехтування переносить турніри з ЄС через санкції проти РФ",
@@ -594,6 +567,12 @@
   "t": 1798112813.008563,
   "src": "Russian attacks kill 14, injure 93 across Ukraine over past day, leaving thousands without power on Christmas Eve",
   "headline": "(dup) Russian attacks kill 14, injure 93 across Ukraine over past day, leaving thousands without power on Christmas Eve",
+  "posted": false
+ },
+ {
+  "t": 1798114576.706031,
+  "src": "Ben Wallace summoned to appear at military court hearing in Moscow",
+  "headline": "(dup) Ben Wallace summoned to appear at military court hearing in Moscow",
   "posted": false
  }
 ]
