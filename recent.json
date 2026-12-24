@@ -1,20 +1,5 @@
 [
  {
-  "t": 1797979583.7597084,
-  "src": "Trump's peace push is giving Putin more reasons to keep fighting",
-  "headline": "(dup) Trump's peace push is giving Putin more reasons to keep fighting",
-  "posted": false
- },
- {
-  "t": 1797979593.6790442,
-  "src": "Ukraine: Weihnachtsbaum unter Drohnennetz gegen Angriffe aus Russland",
-  "headline": "🎄 У Запоріжжі новорічну ялинку захистили від ударів дронів",
-  "summary": "🎄 У Запоріжжі новорічну ялинку захистили від ударів дронів На початку грудня неподалік від святкового дерева у Запоріжжі внаслідок ворожої атаки дронів постраждали п'ятеро людей. Аби убезпечити відвідувачів під час новорічних свят, місцева влада та активісти встановили над локацією спеціальне захисне сітчасте укриття.",
-  "posted": true,
-  "link": "https://www.spiegel.de/ausland/ukraine-weihnachtsbaum-unter-drohnennetz-gegen-angriffe-aus-russland-a-26cb6689-2758-4d95-acfa-9affe1c962cf#ref=rss",
-  "msg_id": 370
- },
- {
   "t": 1797982334.5962157,
   "src": "US investment fund launches $100 million real estate initiative in Ukraine",
   "headline": "🇺🇸🇺🇦 Американський інвестиційний фонд запускає ініціативу на $100 млн у сфері нерухомості в Україні",
@@ -580,5 +565,20 @@
   "src": "European leaders call for ‘full and continuous’ Ukraine Christmas ceasefire",
   "headline": "(dup) European leaders call for ‘full and continuous’ Ukraine Christmas ceasefire",
   "posted": false
+ },
+ {
+  "t": 1798110972.717988,
+  "src": "'Unique opportunity' — Europe wants Christmas ceasefire in Ukraine to last beyond holidays",
+  "headline": "(dup) 'Unique opportunity' — Europe wants Christmas ceasefire in Ukraine to last beyond holidays",
+  "posted": false
+ },
+ {
+  "t": 1798111018.4925256,
+  "src": "Former UK defence secretary summoned to appear in Russian court on terrorism charges",
+  "headline": "⚖️ У Росії викликали до суду колишнього міністра оборони Великої Британії Бена Воллеса",
+  "summary": "⚖️ У Росії викликали до суду колишнього міністра оборони Великої Британії Бена Воллеса Басманний суд Москви викликав колишнього очільника британського Міністерства оборони Бена Воллеса за звинуваченнями у «тероризмі». Російська сторона ініціювала провадження через жорстку позицію ексчиновника та активну військову підтримку України з боку Лондона.",
+  "posted": true,
+  "link": "https://www.independent.co.uk/news/uk/politics/ben-wallace-putin-moscow-ukraine-war-b3108056.html",
+  "msg_id": 410
  }
 ]
