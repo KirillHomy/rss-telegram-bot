@@ -1,14 +1,5 @@
 [
  {
-  "t": 1798003894.7464917,
-  "src": "Russia believed to have directed drones at Serbian defense plant ahead of deadly blast, NYT reports",
-  "headline": "drone Підозри щодо причетності РФ до вибуху на оборонному заводі в Сербії — NYT",
-  "summary": "drone Підозри щодо причетності РФ до вибуху на оборонному заводі в Сербії — NYT Росія може бути причетна до запуску безпілотників поблизу сербського оборонного підприємства незадовго до масштабної та смертельної катастрофи. Про це повідомляє The New York Times.",
-  "posted": true,
-  "link": "https://kyivindependent.com/russia-suspected-of-directing-drones-at-serbian-defense-plant-ahead-of-deadly-blast-nyt-reports/",
-  "msg_id": 377
- },
- {
   "t": 1798007515.4154818,
   "src": "‘Music heals; explosions kill’: Ukrainian soldier swaps front line for bartending at Kyiv raves",
   "headline": "🎵 «Музика лікує, вибухи вбивають»: історія військового, який повертається з фронту до рейвів у Києві",
@@ -618,6 +609,21 @@
   "t": 1798131704.2448978,
   "src": "'Who cares — it won't withstand a missile': Law enforcement uncovers alleged corruption in energy protection projects",
   "headline": "(dup) 'Who cares — it won't withstand a missile': Law enforcement uncovers alleged corruption in energy protection projects",
+  "posted": false
+ },
+ {
+  "t": 1798136186.4178684,
+  "src": "Aus Oleschky evakuiert: \"Der Hund ist mir von meiner Frau geblieben\"",
+  "headline": "🐕‍🦺 «Це все, що лишилося від дружини»: історія евакуації з Олешок",
+  "summary": "🐕‍🦺 «Це все, що лишилося від дружини»: історія евакуації з Олешок Українське місто Олешки протягом багатьох місяців перебувало під постійними обстрілами та залишалося фактично відрізаним від зовнішнього світу. Місцевий житель Іван Філіпов втратив там дружину — вона загинула внаслідок удару дрона під час походу до магазину.",
+  "posted": true,
+  "link": "https://www.tagesschau.de/ausland/europa/ukraine-oleschky-evakuierung-100.html",
+  "msg_id": 418
+ },
+ {
+  "t": 1798136190.024376,
+  "src": "Christmas Truce in Ukraine Mostly Holds, So Far",
+  "headline": "(dup) Christmas Truce in Ukraine Mostly Holds, So Far",
   "posted": false
  }
 ]
