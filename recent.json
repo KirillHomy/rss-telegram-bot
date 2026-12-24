@@ -583,5 +583,23 @@
   "src": "SpaceX admits it slowed Starlink in Ukraine over ‘unauthorized drone use’",
   "headline": "(dup) SpaceX admits it slowed Starlink in Ukraine over ‘unauthorized drone use’",
   "posted": false
+ },
+ {
+  "t": 1798102004.8609264,
+  "src": "US launches Christmas ceasefire monitoring mechanism as Ukraine fears Russian violations",
+  "headline": "🇺🇸 США запустили механізм моніторингу «різдвяного перемир’я» через ризик порушень з боку РФ",
+  "summary": "🇺🇸 США запустили механізм моніторингу «різдвяного перемир’я» через ризик порушень з боку РФ Сполучені Штати Америки розпочали роботу спеціального механізму для відстеження дотримання режиму припинення вогню. Рішення ухвалено на тлі побоювань української сторони щодо можливих провокацій та порушень домовленостей з боку російських військ.",
+  "posted": true,
+  "link": "https://kyivindependent.com/us-launches-christmas-ceasefire-monitoring-mechanism-as-ukraine-fears-russian-violations/",
+  "msg_id": 403
+ },
+ {
+  "t": 1798102126.533372,
+  "src": "European leaders challenge Putin to extend Ukraine Christmas ceasefire",
+  "headline": "🇪🇺 Європейські лідери закликали Путіна продовжити припинення вогню в Україні",
+  "summary": "🇪🇺 Європейські лідери закликали Путіна продовжити припинення вогню в Україні Група європейських лідерів висловила вимогу до президента РФ Володимира Путіна продовжити різдвяне припинення вогню в Україні та перетворити його на стале припинення бойових дій. Звернення відбулося на тлі сумнівів міжнародної спільноти щодо реальної готовності Москви дотримуватися оголошених пауз.",
+  "posted": true,
+  "link": "https://www.independent.co.uk/news/uk/home-news/ukraine-ceasfire-letter-russia-trump-b3108022.html",
+  "msg_id": 404
  }
 ]
