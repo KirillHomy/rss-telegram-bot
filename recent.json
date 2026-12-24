@@ -1,20 +1,5 @@
 [
  {
-  "t": 1797984989.3747249,
-  "src": "International Fencing Federation moves tournaments out of EU over Russia sanctions",
-  "headline": "⚔️ Міжнародна федерація фехтування переносить турніри з ЄС через санкції проти РФ",
-  "summary": "⚔️ Міжнародна федерація фехтування переносить турніри з ЄС через санкції проти РФ Міжнародна федерація фехтування (FIE) ухвалила рішення забрати у країн Європейського Союзу право на проведення низки міжнародних змагань, запланованих на період з січня по березень 2027 року.",
-  "posted": true,
-  "link": "https://kyivindependent.com/international-fencing-federation-moves-tournaments-out-of-eu-over-russia-sanctions/",
-  "msg_id": 374
- },
- {
-  "t": 1797986770.318159,
-  "src": "Zahlreiche Raketeneinschläge in Kiew gemeldet - Tote in Saporischschja",
-  "headline": "(dup) Zahlreiche Raketeneinschläge in Kiew gemeldet - Tote in Saporischschja",
-  "posted": false
- },
- {
   "t": 1797992249.6633208,
   "src": "6 killed, 9 injured in Zaporizhzhia as city faces mounting Russian attacks",
   "headline": "🚨 Унаслідок російського удару по Запоріжжю загинули 6 людей, ще 9 поранені",
@@ -574,5 +559,14 @@
   "src": "Ben Wallace summoned to appear at military court hearing in Moscow",
   "headline": "(dup) Ben Wallace summoned to appear at military court hearing in Moscow",
   "posted": false
+ },
+ {
+  "t": 1798117315.901641,
+  "src": "Ukraine and European allies call for 48-hour truce to extend into January",
+  "headline": "🕊 Україна та європейські союзники пропонують продовжити перемир'я до січня",
+  "summary": "🕊 Україна та європейські союзники пропонують продовжити перемир'я до січня Київ разом із низкою партнерів, зокрема Великою Британією та Францією, виступив із пропозицією продовжити поточний режим припинення вогню щонайменше на два тижні — з можливістю його подальшої пролонгації у січні.",
+  "posted": true,
+  "link": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss",
+  "msg_id": 413
  }
 ]
