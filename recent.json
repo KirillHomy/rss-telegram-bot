@@ -1,14 +1,5 @@
 [
  {
-  "t": 1797982334.5962157,
-  "src": "US investment fund launches $100 million real estate initiative in Ukraine",
-  "headline": "🇺🇸🇺🇦 Американський інвестиційний фонд запускає ініціативу на $100 млн у сфері нерухомості в Україні",
-  "summary": "🇺🇸🇺🇦 Американський інвестиційний фонд запускає ініціативу на $100 млн у сфері нерухомості в Україні Американський інвестиційний фонд оголосив про початок масштабної ініціативи обсягом 100 мільйонів доларів, спрямованої на ринок нерухомості України. Проєкт покликаний надати суттєву підтримку українській економіці у складний період.",
-  "posted": true,
-  "link": "https://kyivindependent.com/us-investment-fund-launches-100-million-real-estate-initiative-in-ukraine/",
-  "msg_id": 371
- },
- {
   "t": 1797983174.1010742,
   "src": "Could Russia-Ukraine Christmas truce lead to a longer ceasefire?",
   "headline": "(dup) Could Russia-Ukraine Christmas truce lead to a longer ceasefire?",
@@ -589,5 +580,20 @@
   "posted": true,
   "link": "https://www.independent.co.uk/news/serbia-kosovo-aleksandar-vucic-european-union-belgrade-b3108102.html",
   "msg_id": 411
+ },
+ {
+  "t": 1798112806.39461,
+  "src": "Holiday travel faces major chaos. And, temporary ceasefire begins in Ukraine, Russia",
+  "headline": "❄️ Святковий хаос у США та тимчасове припинення вогню в Україні",
+  "summary": "❄️ Святковий хаос у США та тимчасове припинення вогню в Україні На Східному узбережжі США потужний зимовий шторм спричинив масштабні збої в авіасполученні напередодні свят. Через негоду було скасовано та затримано тисячі авіарейсів по всій країні.",
+  "posted": true,
+  "link": "https://www.npr.org/2026/12/24/g-s1-161032/up-first-newsletter-holiday-travel-disruptions-economy-ukraine-russia-ceasefires",
+  "msg_id": 412
+ },
+ {
+  "t": 1798112813.008563,
+  "src": "Russian attacks kill 14, injure 93 across Ukraine over past day, leaving thousands without power on Christmas Eve",
+  "headline": "(dup) Russian attacks kill 14, injure 93 across Ukraine over past day, leaving thousands without power on Christmas Eve",
+  "posted": false
  }
 ]
