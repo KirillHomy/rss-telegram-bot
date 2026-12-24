@@ -1,32 +1,5 @@
 [
  {
-  "t": 1797964417.3375888,
-  "src": "Ukraine gets 99.5% of 2026 EU loans, but remaining 0.5% points to reform challenges ahead",
-  "headline": "🇪🇺 Україна погодила 99,5% кредитів від ЄС: решта коштів залежить від прогресу в реформах",
-  "summary": "🇪🇺 Україна погодила 99,5% кредитів від ЄС: решта коштів залежить від прогресу в реформах Європейський Союз затвердив виділення Україні 9,82 мільярда євро ($10,5 мільярда). Переважна частина цих коштів спрямована на закупівлю оборонного обладнання та задоволення пріоритетних потреб військової сфери.",
-  "posted": true,
-  "link": "https://kyivindependent.com/ukraine-gets-99-5-of-2026-eu-loans-but-remaining-0-5-points-to-reform-challenges-ahead/",
-  "msg_id": 352
- },
- {
-  "t": 1797964538.67673,
-  "src": "Zelensky warns Putin is prepping new missile strikes on Ukraine as Christmas ceasefire looms",
-  "headline": "⚠️ Зеленський попередив про підготовку Росії до нових ракетних ударів на тлі обговорень «різдвяного перемир'я»",
-  "summary": "⚠️ Зеленський попередив про підготовку Росії до нових ракетних ударів на тлі обговорень «різдвяного перемир'я» Президент України Володимир Зеленський заявив, що Російська Федерація готує нові масовані ракетні обстріли української території. За даними розвідки, російські війська здійснюють підготовчі заходи для завдання ударів по інфраструктурі найближчим часом.",
-  "posted": true,
-  "link": "https://www.independent.co.uk/news/world/europe/russia-ukraine-ceasefire-trump-putin-christmas-b3106925.html",
-  "msg_id": 353
- },
- {
-  "t": 1797964659.7716537,
-  "src": "Ukraine hit first Russian target with homegrown ballistic missile, Zelenskyy says",
-  "headline": "🚀 Україна вперше уразила російську ціль власною балістичною ракетою",
-  "summary": "🚀 Україна вперше уразила російську ціль власною балістичною ракетою Україна вперше успішно застосувала проти військового об'єкта РФ балістичну ракету вітчизняного виробництва FP-7. Про це повідомив президент Володимир Зеленський.",
-  "posted": true,
-  "link": "https://www.politico.eu/article/ukraine-hit-first-russian-target-with-homegrown-ballistic-missile-zelenskyy-says/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
-  "msg_id": 355
- },
- {
   "t": 1797974191.8810508,
   "src": "Commerce, IA, Ukraine… Les députés européens veulent amadouer leurs homologues américains",
   "headline": "🇪🇺🇺🇸 Євродепутати прагнуть зміцнити співпрацю з конгресменами США щодо України, ШІ та торгівлі",
@@ -586,5 +559,11 @@
   "posted": true,
   "link": "https://www.spiegel.de/ausland/ukraine-krieg-nur-etwa-zehn-bis-15-prozent-sagen-wir-sollten-aufgeben-a-568f85fd-7d9e-42f1-9145-2612077acd0b#ref=rss",
   "msg_id": 401
+ },
+ {
+  "t": 1798095702.7849734,
+  "src": "Two-day Christmas ceasefire between Ukraine and Russia in force after heavy bombardment",
+  "headline": "(dup) Two-day Christmas ceasefire between Ukraine and Russia in force after heavy bombardment",
+  "posted": false
  }
 ]
