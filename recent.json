@@ -1,29 +1,5 @@
 [
  {
-  "t": 1797974191.8810508,
-  "src": "Commerce, IA, Ukraine… Les députés européens veulent amadouer leurs homologues américains",
-  "headline": "🇪🇺🇺🇸 Євродепутати прагнуть зміцнити співпрацю з конгресменами США щодо України, ШІ та торгівлі",
-  "summary": "🇪🇺🇺🇸 Євродепутати прагнуть зміцнити співпрацю з конгресменами США щодо України, ШІ та торгівлі Депутати Європейського парламенту готують серію візитів до Вашингтона, аби посилити діалог із членами Конгресу США. У Брюсселі розраховують розширити співпрацю в питаннях тривалої підтримки України, регулювання штучного інтелекту та розв'язання торговельних суперечок.",
-  "posted": true,
-  "link": "https://www.politico.eu/article/commerce-ia-ukraine-les-deputes-europeens-veulent-amadouer-leurs-homologues-americains/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
-  "msg_id": 356
- },
- {
-  "t": 1797974197.27001,
-  "src": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
-  "headline": "(dup) Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
-  "posted": false
- },
- {
-  "t": 1797974312.4322276,
-  "src": "'Nuts not to invest' — Estonian banker on why his fintech entered Ukraine during war",
-  "headline": "🇪🇪 «Це божевілля — не інвестувати»: чому естонський фінтех вийшов на український ринок під час війни",
-  "summary": "🇪🇪 «Це божевілля — не інвестувати»: чому естонський фінтех вийшов на український ринок під час війни Естонський бізнесмен і генеральний директор цифрової банківської групи Iute Group Тармо Сільд вважає, що відмова від інвестицій в Україну через війну є стратегічною помилкою. На його думку, ті, хто бояться вкладати кошти зараз, грають у коротку гру та втрачають історичні можливості.",
-  "posted": true,
-  "link": "https://kyivindependent.com/nuts-not-to-invest-estonian-banker-on-why-his-fintech-entered-ukraine-during-war/",
-  "msg_id": 358
- },
- {
   "t": 1797977818.332065,
   "src": "Video Editor (Freelance)",
   "headline": "📹 The Kyiv Independent шукає відеомонтажера",
@@ -616,5 +592,11 @@
   "posted": true,
   "link": "https://kyivindependent.com/russian-missiles-flew-over-belarus-during-attack-on-ukraine-kyiv-says/",
   "msg_id": 406
+ },
+ {
+  "t": 1798104689.8939493,
+  "src": "Zelenskyy calls for two-week Christmas ceasefire between Ukraine and Russia",
+  "headline": "(dup) Zelenskyy calls for two-week Christmas ceasefire between Ukraine and Russia",
+  "posted": false
  }
 ]
