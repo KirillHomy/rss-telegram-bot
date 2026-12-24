@@ -1,14 +1,5 @@
 [
  {
-  "t": 1797960786.5386755,
-  "src": "Zelensky plans to call Trump about air defenses on Dec. 23",
-  "headline": "🇺🇦 Зеленський планує обговорити ППО з Трампом",
-  "summary": "🇺🇦 Зеленський планує обговорити ППО з Трампом Президент України Володимир Зеленський повідомив про плани провести телефонну розмову з обраним президентом США Дональдом Трампом 23 грудня. Головною темою переговорів стане постачання систем протиповітряної оборони.",
-  "posted": true,
-  "link": "https://kyivindependent.com/zelensky-plans-to-call-trump-on-dec-23-about-air-defenses/",
-  "msg_id": 349
- },
- {
   "t": 1797962542.8727272,
   "src": "12 weird and wonderful Christmas traditions from around the world",
   "headline": "🎄 Дивовижні та незвичні різдвяні традиції у світі",
@@ -568,5 +559,20 @@
   "posted": true,
   "link": "https://kyivindependent.com/gas-station-reportedly-damaged-in-southern-russia-authorities-claim-ukrainian-missile-downed-over-leningrad-oblast-for-first-time/",
   "msg_id": 398
+ },
+ {
+  "t": 1798091180.1247785,
+  "src": "En Ukraine, sous couvert de « trêve de Noël », la Russie intensifie son pilonnage de Zaporijia",
+  "headline": "(dup) En Ukraine, sous couvert de « trêve de Noël », la Russie intensifie son pilonnage de Zaporijia",
+  "posted": false
+ },
+ {
+  "t": 1798091229.6181848,
+  "src": "Ukraine uncovers bribery scheme involving energy infrastructure protection, lawmakers seek minister's dismissal",
+  "headline": "⚡ В Україні викрили корупційну схему на захисті енергоінфраструктури: нардепи вимагають відставки міністра",
+  "summary": "⚡ В Україні викрили корупційну схему на захисті енергоінфраструктури: нардепи вимагають відставки міністра В Україні правоохоронці викрили хабарницьку схему, пов'язану із забезпеченням захисту критичних об'єктів енергетичної інфраструктури. На тлі розслідування група народних депутатів ініціювала відставку профільного міністра.",
+  "posted": true,
+  "link": "https://kyivindependent.com/ukraine-uncovers-bribery-scheme-involving-energy-infrastructure-protection-lawmakers-seek-ministers-dismissal/",
+  "msg_id": 399
  }
 ]
