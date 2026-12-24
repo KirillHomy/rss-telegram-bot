@@ -1,14 +1,5 @@
 [
  {
-  "t": 1797992249.6633208,
-  "src": "6 killed, 9 injured in Zaporizhzhia as city faces mounting Russian attacks",
-  "headline": "🚨 Унаслідок російського удару по Запоріжжю загинули 6 людей, ще 9 поранені",
-  "summary": "🚨 Унаслідок російського удару по Запоріжжю загинули 6 людей, ще 9 поранені Шестеро людей загинули та щонайменше дев’ятеро отримали поранення внаслідок російських атак на Запоріжжя пізно ввечері 22 грудня. Про це повідомила Державна служба України з надзвичайних ситуацій.",
-  "posted": true,
-  "link": "https://kyivindependent.com/6-killed-9-injured-in-zaporizhzhia-as-city-faces-mounting-russian-attacks/",
-  "msg_id": 375
- },
- {
   "t": 1797997630.0369012,
   "src": "War in Ukraine: Inside the workshops where the Ukrainian army turns its armored vehicles into drone-resistant 'hedgehogs'",
   "headline": "🛡 Як українські майстерні перетворюють бронетехніку на захищені від дронів «їжаки» — Le Monde",
@@ -594,6 +585,12 @@
   "t": 1798120910.6303408,
   "src": "Trump's Christmas ceasefire faces 1st-day violations as Ukraine reports Russian attacks",
   "headline": "(dup) Trump's Christmas ceasefire faces 1st-day violations as Ukraine reports Russian attacks",
+  "posted": false
+ },
+ {
+  "t": 1798123572.3883815,
+  "src": "Russia and Ukraine accuse each other of violating Christmas ceasefire",
+  "headline": "(dup) Russia and Ukraine accuse each other of violating Christmas ceasefire",
   "posted": false
  }
 ]
