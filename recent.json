@@ -1,38 +1,5 @@
 [
  {
-  "t": 1798015572.0889828,
-  "src": "Five updates from the Ukraine-Russia war as nine people killed in strikes",
-  "headline": "(dup) Five updates from the Ukraine-Russia war as nine people killed in strikes",
-  "posted": false
- },
- {
-  "t": 1798018288.063762,
-  "src": "Russia strikes Ukraine ahead of truce",
-  "headline": "(dup) Russia strikes Ukraine ahead of truce",
-  "posted": false
- },
- {
-  "t": 1798019191.9916189,
-  "src": "Ukraine: Waves of Russian missiles launches hours before holiday ceasefire",
-  "headline": "(dup) Ukraine: Waves of Russian missiles launches hours before holiday ceasefire",
-  "posted": false
- },
- {
-  "t": 1798022009.1766245,
-  "src": "Russia jails journalist for 13 years for ‘treason in favour of Ukraine’",
-  "headline": "🇷🇺 Російського журналіста засудили до 13 років колонії за «державну зраду»",
-  "summary": "🇷🇺 Російського журналіста засудили до 13 років колонії за «державну зраду» У Росії суд виніс вирок журналісту Олександру Андрєєву, призначивши йому покарання у вигляді 13 років позбавлення волі у колонії суворого режиму. Його визнали винним у державній зраді на користь України.",
-  "posted": true,
-  "link": "https://www.independent.co.uk/news/world/europe/russia-journalist-alexander-andreyev-treason-b3107510.html",
-  "msg_id": 379
- },
- {
-  "t": 1798022013.069162,
-  "src": "Russia jails another journalist following Ukraine treason trial",
-  "headline": "(dup) Russia jails another journalist following Ukraine treason trial",
-  "posted": false
- },
- {
   "t": 1798023882.7761264,
   "src": "All to know about Ukraine’s Christmas ceasefire plan after Russia launches huge attack",
   "headline": "🎄 План різдвяного перемир'я та масована атака РФ: що відомо",
@@ -609,6 +576,12 @@
   "t": 1798142505.4413779,
   "src": "Ukraine, Russia say Christmas truce largely holding despite violations reported by both sides",
   "headline": "(dup) Ukraine, Russia say Christmas truce largely holding despite violations reported by both sides",
+  "posted": false
+ },
+ {
+  "t": 1798152375.648615,
+  "src": "Putin says ceasefire between Russia and Ukraine 'generally being observed'",
+  "headline": "(dup) Putin says ceasefire between Russia and Ukraine 'generally being observed'",
   "posted": false
  }
 ]
