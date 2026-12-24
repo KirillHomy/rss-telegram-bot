@@ -1,20 +1,5 @@
 [
  {
-  "t": 1797940930.5167336,
-  "src": "Russia forced to use ferry after Ukrainian strikes paralyse Crimean Bridge",
-  "headline": "(dup) Russia forced to use ferry after Ukrainian strikes paralyse Crimean Bridge",
-  "posted": false
- },
- {
-  "t": 1797941892.5810573,
-  "src": "Germany's Merz sees chance for peace in Ukraine in spring",
-  "headline": "🕊 Шанс на мир навесні: Фрідріх Мерц оцінив ситуацію в Україні",
-  "summary": "🕊 Шанс на мир навесні: Фрідріх Мерц оцінив ситуацію в Україні Німецький канцлер Фрідріх Мерц висловив думку, що вже наступної весни можуть з'явитися реальні передумови для досягнення миру в Україні. Водночас він наголосив, що прийдешній зимовий період буде надзвичайно важким через систематичні та цілеспрямовані атаки Росії на цивільну інфраструктуру країни.",
-  "posted": true,
-  "link": "https://kyivindependent.com/germanys-merz-sees-chance-for-peace-in-ukraine-in-spring/",
-  "msg_id": 348
- },
- {
   "t": 1797960786.5386755,
   "src": "Zelensky plans to call Trump about air defenses on Dec. 23",
   "headline": "🇺🇦 Зеленський планує обговорити ППО з Трампом",
@@ -490,5 +475,98 @@
   "posted": true,
   "link": "https://kyivindependent.com/canada-to-summon-russian-ambassador-after-strike-damages-diplomatic-accommodation-in-kyiv/",
   "msg_id": 397
+ },
+ {
+  "t": 1798072289.1927094,
+  "src": "SpaceX acknowledges limiting Starlink in Ukraine, cites unauthorized drone use",
+  "headline": "(dup) SpaceX acknowledges limiting Starlink in Ukraine, cites unauthorized drone use",
+  "posted": false
+ },
+ {
+  "t": 1798072292.821892,
+  "src": "Photos show the aftermath of deadly Russian strikes on Ukraine ahead of Christmas ceasefire",
+  "headline": "(dup) Photos show the aftermath of deadly Russian strikes on Ukraine ahead of Christmas ceasefire",
+  "posted": false
+ },
+ {
+  "t": 1798072295.824453,
+  "src": "Photos show the aftermath of deadly Russian strikes on Ukraine ahead of Christmas ceasefire",
+  "headline": "(dup) Photos show the aftermath of deadly Russian strikes on Ukraine ahead of Christmas ceasefire",
+  "posted": false
+ },
+ {
+  "t": 1798072299.6445136,
+  "src": "SpaceX says unauthorized drone use led to Starlink slowdown in Ukraine",
+  "headline": "(dup) SpaceX says unauthorized drone use led to Starlink slowdown in Ukraine",
+  "posted": false
+ },
+ {
+  "t": 1798072303.9921298,
+  "src": "SpaceX admits it slowed Starlink in Ukraine over ‘unauthorized drone use’",
+  "headline": "(dup) SpaceX admits it slowed Starlink in Ukraine over ‘unauthorized drone use’",
+  "posted": false
+ },
+ {
+  "t": 1798072308.9311707,
+  "src": "Finland shoots down unidentified aerial object that entered airspace from Russia",
+  "headline": "(dup) Finland shoots down unidentified aerial object that entered airspace from Russia",
+  "posted": false
+ },
+ {
+  "t": 1798072312.470276,
+  "src": "Russland-Ukraine-Krieg: Luftangriff auf Rotes Kreuz in Kyjiw vor Waffenruhe",
+  "headline": "(dup) Russland-Ukraine-Krieg: Luftangriff auf Rotes Kreuz in Kyjiw vor Waffenruhe",
+  "posted": false
+ },
+ {
+  "t": 1798072316.6694143,
+  "src": "SpaceX confirms limiting Starlink, Starshield in Ukraine",
+  "headline": "(dup) SpaceX confirms limiting Starlink, Starshield in Ukraine",
+  "posted": false
+ },
+ {
+  "t": 1798072320.2718637,
+  "src": "Russian sabotage suspected to be behind deadly blasts at Serbian explosives plant, AP sources say",
+  "headline": "(dup) Russian sabotage suspected to be behind deadly blasts at Serbian explosives plant, AP sources say",
+  "posted": false
+ },
+ {
+  "t": 1798072323.8529298,
+  "src": "Kiew und Moskau warnen sich gegenseitig vor Bruch der Waffenruhe",
+  "headline": "(dup) Kiew und Moskau warnen sich gegenseitig vor Bruch der Waffenruhe",
+  "posted": false
+ },
+ {
+  "t": 1798072327.6562293,
+  "src": "SpaceX says satellite speed restrictions in Ukraine are tied to drone warfare use",
+  "headline": "(dup) SpaceX says satellite speed restrictions in Ukraine are tied to drone warfare use",
+  "posted": false
+ },
+ {
+  "t": 1798072331.66642,
+  "src": "Ukraine truce begins after day of massive Russian attacks",
+  "headline": "(dup) Ukraine truce begins after day of massive Russian attacks",
+  "posted": false
+ },
+ {
+  "t": 1798072335.764887,
+  "src": "Fragile Christmas truce begins in Ukraine after deadly Russian strikes",
+  "headline": "(dup) Fragile Christmas truce begins in Ukraine after deadly Russian strikes",
+  "posted": false
+ },
+ {
+  "t": 1798072339.2367632,
+  "src": "Ukraine holds Christmas Eve ballet at Opera House just weeks after deadly drone strike",
+  "headline": "(dup) Ukraine holds Christmas Eve ballet at Opera House just weeks after deadly drone strike",
+  "posted": false
+ },
+ {
+  "t": 1798072353.85117,
+  "src": "Gas station reportedly damaged, authorities claim Ukrainian missile downed over Leningrad Oblast for first time",
+  "headline": "🚀 У Ленінградській області РФ уперше заявили про збиття української ракети",
+  "summary": "🚀 У Ленінградській області РФ уперше заявили про збиття української ракети У Ленінградській області на північному заході Росії вперше було збито українську ракету. Про це під час пресконференції для державних ЗМІ повідомив речник уряду регіону Микита Донцов.",
+  "posted": true,
+  "link": "https://kyivindependent.com/gas-station-reportedly-damaged-in-southern-russia-authorities-claim-ukrainian-missile-downed-over-leningrad-oblast-for-first-time/",
+  "msg_id": 398
  }
 ]
