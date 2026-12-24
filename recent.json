@@ -1,26 +1,5 @@
 [
  {
-  "t": 1798007515.4154818,
-  "src": "‘Music heals; explosions kill’: Ukrainian soldier swaps front line for bartending at Kyiv raves",
-  "headline": "🎵 «Музика лікує, вибухи вбивають»: історія військового, який повертається з фронту до рейвів у Києві",
-  "summary": "🎵 «Музика лікує, вибухи вбивають»: історія військового, який повертається з фронту до рейвів у Києві 35-річний військовослужбовець Національної гвардії України Стан під час відпусток із передової працює барменом на київських техно-фестивалях. До повномасштабного вторгнення він вивчав психологію, а зараз поєднує службу в Збройних силах із пристрастю до електронної музики.",
-  "posted": true,
-  "link": "https://www.france24.com/en/europe/20261223-music-explosions-kill-ukrainian-soldier-front-line-bartending-kyiv-raves",
-  "msg_id": 378
- },
- {
-  "t": 1798012735.92177,
-  "src": "Russian strikes kill at least 10 in Ukraine on eve of Christmas ceasefire",
-  "headline": "(dup) Russian strikes kill at least 10 in Ukraine on eve of Christmas ceasefire",
-  "posted": false
- },
- {
-  "t": 1798012738.9242918,
-  "src": "General Staff: Russia has lost 1,702,011 troops in Ukraine since Feb. 24, 2022",
-  "headline": "(dup) General Staff: Russia has lost 1,702,011 troops in Ukraine since Feb. 24, 2022",
-  "posted": false
- },
- {
   "t": 1798015572.0889828,
   "src": "Five updates from the Ukraine-Russia war as nine people killed in strikes",
   "headline": "(dup) Five updates from the Ukraine-Russia war as nine people killed in strikes",
@@ -624,6 +603,12 @@
   "t": 1798136190.024376,
   "src": "Christmas Truce in Ukraine Mostly Holds, So Far",
   "headline": "(dup) Christmas Truce in Ukraine Mostly Holds, So Far",
+  "posted": false
+ },
+ {
+  "t": 1798142505.4413779,
+  "src": "Ukraine, Russia say Christmas truce largely holding despite violations reported by both sides",
+  "headline": "(dup) Ukraine, Russia say Christmas truce largely holding despite violations reported by both sides",
   "posted": false
  }
 ]
