@@ -1,14 +1,5 @@
 [
  {
-  "t": 1797962542.8727272,
-  "src": "12 weird and wonderful Christmas traditions from around the world",
-  "headline": "🎄 Дивовижні та незвичні різдвяні традиції у світі",
-  "summary": "🎄 Дивовижні та незвичні різдвяні традиції у світі У різних куточках планети святкування Різдва супроводжується унікальними звичаями, які суттєво відрізняються від звичних традицій. Видання The Independent зібрало список найменш типових святкових обрядів — від спалення солом'яних фігур до святкових обідів у мережах фастфуду.",
-  "posted": true,
-  "link": "https://www.independent.co.uk/travel/news-and-advice/christmas-traditions-around-the-world-spanish-german-b3107029.html",
-  "msg_id": 350
- },
- {
   "t": 1797964417.3375888,
   "src": "Ukraine gets 99.5% of 2026 EU loans, but remaining 0.5% points to reform challenges ahead",
   "headline": "🇪🇺 Україна погодила 99,5% кредитів від ЄС: решта коштів залежить від прогресу в реформах",
@@ -574,5 +565,26 @@
   "posted": true,
   "link": "https://kyivindependent.com/ukraine-uncovers-bribery-scheme-involving-energy-infrastructure-protection-lawmakers-seek-ministers-dismissal/",
   "msg_id": 399
+ },
+ {
+  "t": 1798092966.7220037,
+  "src": "SpaceX says unauthorized drone use led to Starlink slowdown in Ukraine",
+  "headline": "(dup) SpaceX says unauthorized drone use led to Starlink slowdown in Ukraine",
+  "posted": false
+ },
+ {
+  "t": 1798092969.7247403,
+  "src": "Avengers star bumps into Zelensky at the gym and gets humbled by Ukraine’s leader on the treadmill",
+  "headline": "(dup) Avengers star bumps into Zelensky at the gym and gets humbled by Ukraine’s leader on the treadmill",
+  "posted": false
+ },
+ {
+  "t": 1798092978.48533,
+  "src": "Ukraine-Krieg: »Nur etwa zehn bis 15 Prozent sagen: Wir sollten aufgeben«",
+  "headline": "sociologist Anton Grushetskyi",
+  "summary": "sociologist Anton Grushetskyi Spiegel",
+  "posted": true,
+  "link": "https://www.spiegel.de/ausland/ukraine-krieg-nur-etwa-zehn-bis-15-prozent-sagen-wir-sollten-aufgeben-a-568f85fd-7d9e-42f1-9145-2612077acd0b#ref=rss",
+  "msg_id": 401
  }
 ]
