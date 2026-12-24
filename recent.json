@@ -1,14 +1,5 @@
 [
  {
-  "t": 1798023882.7761264,
-  "src": "All to know about Ukraine’s Christmas ceasefire plan after Russia launches huge attack",
-  "headline": "🎄 План різдвяного перемир'я та масована атака РФ: що відомо",
-  "summary": "🎄 План різдвяного перемир'я та масована атака РФ: що відомо Київ відхилив попередню пропозицію Росії щодо різдвяного перемир'я, назвавши її «цинічною пасткою». Це сталося на тлі чергового масштабного повітряного удару російських військ по українській інфраструктурі, який завдав значних руйнувань у кількох регіонах країни.",
-  "posted": true,
-  "link": "https://www.independent.co.uk/news/world/europe/russia-ukraine-ceasefire-trump-putin-christmas-b3107534.html",
-  "msg_id": 380
- },
- {
   "t": 1798024700.0581431,
   "src": "Russia Attacks Ukraine Ahead of Christmas Truce",
   "headline": "⚡️ Росія завдала ударів по Україні на тлі обговорень різдвяного перемир'я",
@@ -582,6 +573,12 @@
   "t": 1798152375.648615,
   "src": "Putin says ceasefire between Russia and Ukraine 'generally being observed'",
   "headline": "(dup) Putin says ceasefire between Russia and Ukraine 'generally being observed'",
+  "posted": false
+ },
+ {
+  "t": 1798154174.3522906,
+  "src": "War in Ukraine: Christmas truce holds despite violations",
+  "headline": "(dup) War in Ukraine: Christmas truce holds despite violations",
   "posted": false
  }
 ]
