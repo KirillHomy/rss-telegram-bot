@@ -1,32 +1,5 @@
 [
  {
-  "t": 1798054299.265999,
-  "src": "Russian drones, missiles hit Ukraine in hours before holiday ceasefire",
-  "headline": "(dup) Russian drones, missiles hit Ukraine in hours before holiday ceasefire",
-  "posted": false
- },
- {
-  "t": 1798054304.1787467,
-  "src": "Christmas ceasefire to begin at 11:01 p.m. Kyiv time as Russia's mass attack continues",
-  "headline": "(dup) Christmas ceasefire to begin at 11:01 p.m. Kyiv time as Russia's mass attack continues",
-  "posted": false
- },
- {
-  "t": 1798054308.0336466,
-  "src": "General Zaluzhnyi plays his hand",
-  "headline": "(dup) General Zaluzhnyi plays his hand",
-  "posted": false
- },
- {
-  "t": 1798054333.876976,
-  "src": "Zelensky condemns ‘senseless evil’ of missile attacks that killed 19 in Ukraine ahead of Christmas ceasefire",
-  "headline": "🚀 Володимир Зеленський назвав «безглуздим злом» ракетні удари по Україні напередодні перемир'я",
-  "summary": "🚀 Володимир Зеленський назвав «безглуздим злом» ракетні удари по Україні напередодні перемир'я Президент України Володимир Зеленський засудив масовані російські ракетні удари, внаслідок яких загинули щонайменше 19 людей. Черговий обстріл цивільної інфраструктури відбувся безпосередньо перед запланованим припиненням вогню.",
-  "posted": true,
-  "link": "https://www.independent.co.uk/news/world/europe/ukraine-russia-war-missile-christmas-ceasefire-b3107708.html",
-  "msg_id": 393
- },
- {
   "t": 1798058772.5118477,
   "src": "Ukraine brings back 13 citizens from Russian-occupied territories, ombudsman says",
   "headline": "🇺🇦 З окупованих територій вдалося повернути ще 13 українців",
@@ -493,5 +466,11 @@
   "posted": true,
   "link": "https://www.france24.com/en/europe/20261225-pope-leo-prays-for-peace-as-world-celebrates-christmas",
   "msg_id": 422
+ },
+ {
+  "t": 1798185699.670137,
+  "src": "General Staff: Russia has lost 1,704,626 troops in Ukraine since Feb. 24, 2022",
+  "headline": "(dup) General Staff: Russia has lost 1,704,626 troops in Ukraine since Feb. 24, 2022",
+  "posted": false
  }
 ]
