@@ -1,98 +1,5 @@
 [
  {
-  "t": 1798072289.1927094,
-  "src": "SpaceX acknowledges limiting Starlink in Ukraine, cites unauthorized drone use",
-  "headline": "(dup) SpaceX acknowledges limiting Starlink in Ukraine, cites unauthorized drone use",
-  "posted": false
- },
- {
-  "t": 1798072292.821892,
-  "src": "Photos show the aftermath of deadly Russian strikes on Ukraine ahead of Christmas ceasefire",
-  "headline": "(dup) Photos show the aftermath of deadly Russian strikes on Ukraine ahead of Christmas ceasefire",
-  "posted": false
- },
- {
-  "t": 1798072295.824453,
-  "src": "Photos show the aftermath of deadly Russian strikes on Ukraine ahead of Christmas ceasefire",
-  "headline": "(dup) Photos show the aftermath of deadly Russian strikes on Ukraine ahead of Christmas ceasefire",
-  "posted": false
- },
- {
-  "t": 1798072299.6445136,
-  "src": "SpaceX says unauthorized drone use led to Starlink slowdown in Ukraine",
-  "headline": "(dup) SpaceX says unauthorized drone use led to Starlink slowdown in Ukraine",
-  "posted": false
- },
- {
-  "t": 1798072303.9921298,
-  "src": "SpaceX admits it slowed Starlink in Ukraine over ‘unauthorized drone use’",
-  "headline": "(dup) SpaceX admits it slowed Starlink in Ukraine over ‘unauthorized drone use’",
-  "posted": false
- },
- {
-  "t": 1798072308.9311707,
-  "src": "Finland shoots down unidentified aerial object that entered airspace from Russia",
-  "headline": "(dup) Finland shoots down unidentified aerial object that entered airspace from Russia",
-  "posted": false
- },
- {
-  "t": 1798072312.470276,
-  "src": "Russland-Ukraine-Krieg: Luftangriff auf Rotes Kreuz in Kyjiw vor Waffenruhe",
-  "headline": "(dup) Russland-Ukraine-Krieg: Luftangriff auf Rotes Kreuz in Kyjiw vor Waffenruhe",
-  "posted": false
- },
- {
-  "t": 1798072316.6694143,
-  "src": "SpaceX confirms limiting Starlink, Starshield in Ukraine",
-  "headline": "(dup) SpaceX confirms limiting Starlink, Starshield in Ukraine",
-  "posted": false
- },
- {
-  "t": 1798072320.2718637,
-  "src": "Russian sabotage suspected to be behind deadly blasts at Serbian explosives plant, AP sources say",
-  "headline": "(dup) Russian sabotage suspected to be behind deadly blasts at Serbian explosives plant, AP sources say",
-  "posted": false
- },
- {
-  "t": 1798072323.8529298,
-  "src": "Kiew und Moskau warnen sich gegenseitig vor Bruch der Waffenruhe",
-  "headline": "(dup) Kiew und Moskau warnen sich gegenseitig vor Bruch der Waffenruhe",
-  "posted": false
- },
- {
-  "t": 1798072327.6562293,
-  "src": "SpaceX says satellite speed restrictions in Ukraine are tied to drone warfare use",
-  "headline": "(dup) SpaceX says satellite speed restrictions in Ukraine are tied to drone warfare use",
-  "posted": false
- },
- {
-  "t": 1798072331.66642,
-  "src": "Ukraine truce begins after day of massive Russian attacks",
-  "headline": "(dup) Ukraine truce begins after day of massive Russian attacks",
-  "posted": false
- },
- {
-  "t": 1798072335.764887,
-  "src": "Fragile Christmas truce begins in Ukraine after deadly Russian strikes",
-  "headline": "(dup) Fragile Christmas truce begins in Ukraine after deadly Russian strikes",
-  "posted": false
- },
- {
-  "t": 1798072339.2367632,
-  "src": "Ukraine holds Christmas Eve ballet at Opera House just weeks after deadly drone strike",
-  "headline": "(dup) Ukraine holds Christmas Eve ballet at Opera House just weeks after deadly drone strike",
-  "posted": false
- },
- {
-  "t": 1798072353.85117,
-  "src": "Gas station reportedly damaged, authorities claim Ukrainian missile downed over Leningrad Oblast for first time",
-  "headline": "🚀 У Ленінградській області РФ уперше заявили про збиття української ракети",
-  "summary": "🚀 У Ленінградській області РФ уперше заявили про збиття української ракети У Ленінградській області на північному заході Росії вперше було збито українську ракету. Про це під час пресконференції для державних ЗМІ повідомив речник уряду регіону Микита Донцов.",
-  "posted": true,
-  "link": "https://kyivindependent.com/gas-station-reportedly-damaged-in-southern-russia-authorities-claim-ukrainian-missile-downed-over-leningrad-oblast-for-first-time/",
-  "msg_id": 398
- },
- {
   "t": 1798091180.1247785,
   "src": "En Ukraine, sous couvert de « trêve de Noël », la Russie intensifie son pilonnage de Zaporijia",
   "headline": "(dup) En Ukraine, sous couvert de « trêve de Noël », la Russie intensifie son pilonnage de Zaporijia",
@@ -571,5 +478,23 @@
   "src": "Pope Leo XIV laments suffering of children in Ukraine, Gaza and Sudan in Christmas message",
   "headline": "(dup) Pope Leo XIV laments suffering of children in Ukraine, Gaza and Sudan in Christmas message",
   "posted": false
+ },
+ {
+  "t": 1798204600.6191509,
+  "src": "Trump says Ukraine 'desperately' needs Patriot missiles, Bloomberg reports, gives no details on delivery",
+  "headline": "🚨 Дональд Трамп заявив, що Україна «відчайдушно потребує» ракет для систем Patriot",
+  "summary": "🚨 Дональд Трамп заявив, що Україна «відчайдушно потребує» ракет для систем Patriot Президент США Дональд Трамп зазначив, що Україна має критичну потребу в ракетах-перехоплювачах до систем протиповітряної оборони Patriot. Про це повідомляє видання Bloomberg.",
+  "posted": true,
+  "link": "https://kyivindependent.com/trump-says-ukraine-desperately-needs-patriot-missiles-bloomberg-reports-gives-no-details-on-delivery/",
+  "msg_id": 433
+ },
+ {
+  "t": 1798204721.3539226,
+  "src": "OTAN : à la base de Norfolk, aux Etats-Unis, les alliés ont les yeux rivés sur la péninsule russe de Kola et le Groenland",
+  "headline": "🌐 НАТО посилює контроль над Арктикою: увага союзників зосереджена на Кольському півострові та Гренландії",
+  "summary": "🌐 НАТО посилює контроль над Арктикою: увага союзників зосереджена на Кольському півострові та Гренландії Союзники по НАТО активізують спостереження та військову присутність у північному регіоні, зокрема в районі російського Кольського півострова та Гренландії. Командування об'єднаних сил НАТО у Норфолку (США) відіграє ключову роль у координації дій військово-морських і повітряних сил у Північній А",
+  "posted": true,
+  "link": "https://www.lemonde.fr/international/article/2026/12/25/otan-a-la-base-de-norfolk-aux-etats-unis-les-allies-ont-les-yeux-rives-sur-la-peninsule-russe-de-kola-et-le-groenland_6825264_3210.html",
+  "msg_id": 434
  }
 ]
