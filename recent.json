@@ -1,26 +1,5 @@
 [
  {
-  "t": 1798091180.1247785,
-  "src": "En Ukraine, sous couvert de « trêve de Noël », la Russie intensifie son pilonnage de Zaporijia",
-  "headline": "(dup) En Ukraine, sous couvert de « trêve de Noël », la Russie intensifie son pilonnage de Zaporijia",
-  "posted": false
- },
- {
-  "t": 1798091229.6181848,
-  "src": "Ukraine uncovers bribery scheme involving energy infrastructure protection, lawmakers seek minister's dismissal",
-  "headline": "⚡ В Україні викрили корупційну схему на захисті енергоінфраструктури: нардепи вимагають відставки міністра",
-  "summary": "⚡ В Україні викрили корупційну схему на захисті енергоінфраструктури: нардепи вимагають відставки міністра В Україні правоохоронці викрили хабарницьку схему, пов'язану із забезпеченням захисту критичних об'єктів енергетичної інфраструктури. На тлі розслідування група народних депутатів ініціювала відставку профільного міністра.",
-  "posted": true,
-  "link": "https://kyivindependent.com/ukraine-uncovers-bribery-scheme-involving-energy-infrastructure-protection-lawmakers-seek-ministers-dismissal/",
-  "msg_id": 399
- },
- {
-  "t": 1798092966.7220037,
-  "src": "SpaceX says unauthorized drone use led to Starlink slowdown in Ukraine",
-  "headline": "(dup) SpaceX says unauthorized drone use led to Starlink slowdown in Ukraine",
-  "posted": false
- },
- {
   "t": 1798092969.7247403,
   "src": "Avengers star bumps into Zelensky at the gym and gets humbled by Ukraine’s leader on the treadmill",
   "headline": "(dup) Avengers star bumps into Zelensky at the gym and gets humbled by Ukraine’s leader on the treadmill",
@@ -571,5 +550,11 @@
   "posted": true,
   "link": "https://www.spiegel.de/politik/deutschland/gerhard-schroeder-ex-bundeskanzler-ruft-in-weihnachtsansprache-zu-frieden-auf-aber-erwaehnt-wladimir-putin-mit-keiner-silbe-a-2e1837e3-0759-4e9f-bcae-cdfbda28ade9#ref=rss",
   "msg_id": 438
+ },
+ {
+  "t": 1798222569.8436012,
+  "src": "Two killed in Russian attacks on Ukraine as both sides accuse each other of ceasefire violations",
+  "headline": "(dup) Two killed in Russian attacks on Ukraine as both sides accuse each other of ceasefire violations",
+  "posted": false
  }
 ]
