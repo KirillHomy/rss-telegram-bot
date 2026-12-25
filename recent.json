@@ -1,14 +1,5 @@
 [
  {
-  "t": 1798046199.3066134,
-  "src": "IMF adds 9 reform deadlines to Ukraine's program after $1.6 billion tranche approved",
-  "headline": "🏛 МВФ висунув Україні дев’ять нових вимог після схвалення траншу на $1,6 млрд",
-  "summary": "🏛 МВФ висунув Україні дев’ять нових вимог після схвалення траншу на $1,6 млрд Міжнародний валютний фонд додав дев'ять нових структурних маяків до програми співпраці з Україною. Це рішення було ухвалене наступного дня після того, як виконавча рада МВФ погодила виділення Києву чергового фінансового траншу в розмірі близько 1,6 мільярда доларів.",
-  "posted": true,
-  "link": "https://kyivindependent.com/imf-adds-9-reform-deadlines-to-ukraines-program-after-1-6-billion-tranche-approved/",
-  "msg_id": 392
- },
- {
   "t": 1798054299.265999,
   "src": "Russian drones, missiles hit Ukraine in hours before holiday ceasefire",
   "headline": "(dup) Russian drones, missiles hit Ukraine in hours before holiday ceasefire",
@@ -493,5 +484,14 @@
   "src": "Capturing Christmas joy in Kyiv as a ceasefire brings temporary peace",
   "headline": "(dup) Capturing Christmas joy in Kyiv as a ceasefire brings temporary peace",
   "posted": false
+ },
+ {
+  "t": 1798181216.0894277,
+  "src": "Pope Leo prays for peace as world celebrates Christmas",
+  "headline": "🕊 Папа Лев XIV закликав до миру під час Різдвяної літургії",
+  "summary": "🕊 Папа Лев XIV закликав до миру під час Різдвяної літургії Під час урочистої меси в четвер Папа Римський Лев XIV звернувся до вірян із молитвою про те, щоб «різдвяний мир» поширився по всьому світу. Це звернення відбулося напередодні його традиційного благословення Urbi et Orbi («Місту та світу»), запланованого на п'ятницю.",
+  "posted": true,
+  "link": "https://www.france24.com/en/europe/20261225-pope-leo-prays-for-peace-as-world-celebrates-christmas",
+  "msg_id": 422
  }
 ]
