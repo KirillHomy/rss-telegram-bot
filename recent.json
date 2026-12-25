@@ -1,14 +1,5 @@
 [
  {
-  "t": 1798065105.5531893,
-  "src": "Canada to summon Russian ambassador after strike damages diplomatic accommodation in Kyiv",
-  "headline": "🇨🇦 Канада викликає посола РФ через пошкодження дипломатичного житла в Києві",
-  "summary": "🇨🇦 Канада викликає посола РФ через пошкодження дипломатичного житла в Києві Міністерство закордонних справ Канади вирішило викликати російського посола після того, як внаслідок російської атаки на Київ було пошкоджено житлове приміщення канадського дипломатичного персоналу.",
-  "posted": true,
-  "link": "https://kyivindependent.com/canada-to-summon-russian-ambassador-after-strike-damages-diplomatic-accommodation-in-kyiv/",
-  "msg_id": 397
- },
- {
   "t": 1798072289.1927094,
   "src": "SpaceX acknowledges limiting Starlink in Ukraine, cites unauthorized drone use",
   "headline": "(dup) SpaceX acknowledges limiting Starlink in Ukraine, cites unauthorized drone use",
@@ -493,5 +484,14 @@
   "posted": true,
   "link": "https://kyivindependent.com/for-a-ukrainian-family-that-lost-their-home-in-december-the-holiday-spirit-feels-out-of-reach/",
   "msg_id": 425
+ },
+ {
+  "t": 1798195590.899702,
+  "src": "Guerre en Ukraine : SpaceX reconnaît avoir bridé Starlink, privant Kiev d’une partie de ses capacités offensives et défensives",
+  "headline": "🛰️ SpaceX визнала обмеження роботи Starlink для українських військових",
+  "summary": "🛰️ SpaceX визнала обмеження роботи Starlink для українських військових Американська компанія SpaceX підтвердила, що свідомо обмежила функціонал супутникового зв'язку Starlink для Збройних сил України. Це рішення знизило частину наступальних та оборонних спроможностей української армії на лінії фронту.",
+  "posted": true,
+  "link": "https://www.lemonde.fr/international/article/2026/12/25/guerre-en-ukraine-spacex-reconnait-avoir-bride-starlink-privant-kiev-d-une-partie-de-ses-capacites-offensives-et-defensives_6825252_3210.html",
+  "msg_id": 426
  }
 ]
