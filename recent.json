@@ -1,26 +1,5 @@
 [
  {
-  "t": 1798102902.0203006,
-  "src": "‘The opposite of what Christmas should be’ — A day of death and darkness in Kyiv",
-  "headline": "(dup) ‘The opposite of what Christmas should be’ — A day of death and darkness in Kyiv",
-  "posted": false
- },
- {
-  "t": 1798102920.721021,
-  "src": "Russian missiles flew over Belarus during attack on Ukraine, Kyiv says",
-  "headline": "🚀 Російські ракети пролетіли через повітряний простір Білорусі під час атаки на Україну",
-  "summary": "🚀 Російські ракети пролетіли через повітряний простір Білорусі під час атаки на Україну Під час чергового масованого удару по території України російські ракети зафіксували в повітряному просторі Білорусі. Про це повідомили у Міністерстві закордонних справ України.",
-  "posted": true,
-  "link": "https://kyivindependent.com/russian-missiles-flew-over-belarus-during-attack-on-ukraine-kyiv-says/",
-  "msg_id": 406
- },
- {
-  "t": 1798104689.8939493,
-  "src": "Zelenskyy calls for two-week Christmas ceasefire between Ukraine and Russia",
-  "headline": "(dup) Zelenskyy calls for two-week Christmas ceasefire between Ukraine and Russia",
-  "posted": false
- },
- {
   "t": 1798105569.4612494,
   "src": "Russia batters Ukraine's Zaporizhzhia ahead of 'Christmas truce'",
   "headline": "(dup) Russia batters Ukraine's Zaporizhzhia ahead of 'Christmas truce'",
@@ -504,6 +483,18 @@
   "t": 1798232501.2569418,
   "src": "Serbien: Präsidentschaftskandidat Radomir Saicic warnt nach Explosion in Sprengstoffwerk nahe Belgrad vor Vorwürfen gegen Russland",
   "headline": "(dup) Serbien: Präsidentschaftskandidat Radomir Saicic warnt nach Explosion in Sprengstoffwerk nahe Belgrad vor Vorwürfen gegen Russland",
+  "posted": false
+ },
+ {
+  "t": 1798234295.629865,
+  "src": "Pope Leo prays for children in Ukraine, Gaza and Sudan in Christmas blessing",
+  "headline": "(dup) Pope Leo prays for children in Ukraine, Gaza and Sudan in Christmas blessing",
+  "posted": false
+ },
+ {
+  "t": 1798234302.0590255,
+  "src": "Christmas truce between Russia and Ukraine ends with no reports of major strikes",
+  "headline": "(dup) Christmas truce between Russia and Ukraine ends with no reports of major strikes",
   "posted": false
  }
 ]
