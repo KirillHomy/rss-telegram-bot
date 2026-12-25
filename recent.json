@@ -1,14 +1,5 @@
 [
  {
-  "t": 1798107408.4489532,
-  "src": "Built around an energy plant, this Ukrainian town faces winter without heat",
-  "headline": "⚡️ Місто Українка на Київщині може залишитися без тепла взимку через атаки РФ на енергооб'єкти",
-  "summary": "⚡️ Місто Українка на Київщині може залишитися без тепла взимку через атаки РФ на енергооб'єкти Місто Українка в Київській області, побудоване навколо містоутворювального енергетичного підприємства, опинилося під загрозою проведення зимового періоду без централізованого опалення. Тривалий час населений пункт майже не зазнавав масштабних відключень, які переживали інші регіони України.",
-  "posted": true,
-  "link": "https://www.washingtonpost.com/world/2026/12/24/built-around-an-energy-plant-this-ukrainian-town-faces-winter-without-heat/",
-  "msg_id": 407
- },
- {
   "t": 1798108317.9745224,
   "src": "'My name is Hope' — Inside the Christmas prayers of wartime Kyiv",
   "headline": "🕯️ Молитва під звуки тривог: як у воєнному Києві проходять різдвяні богослужіння",
@@ -501,6 +492,12 @@
   "t": 1798236972.0137918,
   "src": "Ukraine-Krieg: Weihnachts-Waffenruhe offiziell beendet",
   "headline": "(dup) Ukraine-Krieg: Weihnachts-Waffenruhe offiziell beendet",
+  "posted": false
+ },
+ {
+  "t": 1798237890.6462433,
+  "src": "Russia launches ballistic missiles at Kyiv shortly after Christmas ceasefire ends",
+  "headline": "(dup) Russia launches ballistic missiles at Kyiv shortly after Christmas ceasefire ends",
   "posted": false
  }
 ]
