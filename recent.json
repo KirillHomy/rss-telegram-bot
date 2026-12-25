@@ -1,80 +1,5 @@
 [
  {
-  "t": 1798024700.0581431,
-  "src": "Russia Attacks Ukraine Ahead of Christmas Truce",
-  "headline": "⚡️ Росія завдала ударів по Україні на тлі обговорень різдвяного перемир'я",
-  "summary": "⚡️ Росія завдала ударів по Україні на тлі обговорень різдвяного перемир'я Російські війська здійснили чергову серію ракетних ударів по українських містах, зокрема по Києву та Запоріжжю, попри триваючі міжнародні обговорення можливого припинення вогню на період свят. Внаслідок атаки у столиці зафіксовано пошкодження житлової інфраструктури, на місцях влучань працюють рятувальні служби.",
-  "posted": true,
-  "link": "https://www.nytimes.com/2026/12/23/world/europe/ukraine-kyiv-zaporizhzhia-russia-ceasefire.html",
-  "msg_id": 381
- },
- {
-  "t": 1798025501.7188954,
-  "src": "Ukraine: An diesem Zug lässt sich ablesen, wie es dem Land wirklich geht",
-  "headline": "🚆 1116 кілометрів крізь війну: Der Spiegel показує реальний стан України на прикладі одного потяга",
-  "summary": "🚆 1116 кілометрів крізь війну: Der Spiegel показує реальний стан України на прикладі одного потяга Німецьке видання Der Spiegel опублікувало репортаж із потяга № 021, який долає 1116 кілометрів від ліній фронту на сході до західного кордону України. Журналісти зазначають, що цей рейс є своєрідним зрізом усього українського суспільства в умовах повномасштабного вторгнення.",
-  "posted": true,
-  "link": "https://www.spiegel.de/ausland/ukraine-an-diesem-zug-laesst-sich-ablesen-wie-es-dem-land-wirklich-geht-a-eb91ef61-fd6e-4e62-b29f-a97c95abbf30#ref=rss",
-  "msg_id": 382
- },
- {
-  "t": 1798026379.4628353,
-  "src": "Russian attacks kill at least 15, injure 66 across Ukraine as mass attack continues ahead of Christmas ceasefire",
-  "headline": "(dup) Russian attacks kill at least 15, injure 66 across Ukraine as mass attack continues ahead of Christmas ceasefire",
-  "posted": false
- },
- {
-  "t": 1798027468.0347538,
-  "src": "Teaching in Ukraine has become a ‘frontline profession,’ educators warn",
-  "headline": "🏫 Робота вчителя в Україні стала «професією на лінії фронту»",
-  "summary": "🏫 Робота вчителя в Україні стала «професією на лінії фронту» Видання The Independent опублікувало матеріал про те, як освіта в Україні функціонує в умовах повномасштабної війни. Російські обстріли та бомбардування знищують інфраструктуру навчальних закладів, змушуючи педагогів та учнів адаптуватися до реалій сьогодення.",
-  "posted": true,
-  "link": "https://www.independent.co.uk/news/world/europe/teaching-in-ukraine-schools-students-russia-war-b3081921.html",
-  "msg_id": 383
- },
- {
-  "t": 1798028240.1267772,
-  "src": "Ukraine: Volunteers evacuate residents from 'fortress belt' cities",
-  "headline": "🚨 Евакуація з прифронтової зони на Донбасі",
-  "summary": "🚨 Евакуація з прифронтової зони на Донбасі Волонтери та гуманітарні працівники активізують евакуацію цивільного населення з українських міст Слов'янськ та Краматорськ. Пошуково-рятувальні групи здійснюють рейди в умовах високого ризику, оскільки ці населені пункти розташовані лише за кілька кілометрів від лінії фронту.",
-  "posted": true,
-  "link": "https://www.france24.com/en/tv-shows/the-observers/20261223-ukraine-volunteers-evacuate-residents-from-fortress-belt-cities",
-  "msg_id": 385
- },
- {
-  "t": 1798029978.5921078,
-  "src": "Russian drones caused massive blast at Serbian explosives factory that killed 20, says report",
-  "headline": "(dup) Russian drones caused massive blast at Serbian explosives factory that killed 20, says report",
-  "posted": false
- },
- {
-  "t": 1798031007.1582549,
-  "src": "Thailand seeks Russia’s help tracing 39 Thais reportedly lured into Ukraine war",
-  "headline": "🇹🇭 Таїланд звернувся до РФ через зникнення громадян",
-  "summary": "🇹🇭 Таїланд звернувся до РФ через зникнення громадян МЗС Таїланду провело зустріч із послом Росії в країні з вимогою допомогти встановити місцеперебування понад тридцяти громадян Таїланду. За даними відомства, цих людей обманом або під примусом завербували для участі у бойових діях проти України на боці російської армії.",
-  "posted": true,
-  "link": "https://www.independent.co.uk/news/ukraine-thailand-russia-bangkok-philippines-b3107625.html",
-  "msg_id": 386
- },
- {
-  "t": 1798031127.72265,
-  "src": "Avengers star bumps into Zelensky at the gym and gets humbled by Ukraine’s leader on the treadmill",
-  "headline": "🏋️ Зірка «Месників» зустріла Зеленського у спортзалі",
-  "summary": "🏋️ Зірка «Месників» зустріла Зеленського у спортзалі Канадський актор китайського походження Сіму Лю, відомий за ролями у фільмах «Манг-Чі та легенда десяти кілець» і прийдешній стрічці «Месники: Судний день», розповів про несподівану зустріч із Президентом України Володимиром Зеленським у тренажерному залі.",
-  "posted": true,
-  "link": "https://www.independent.co.uk/news/world/europe/avengers-zelensky-ukraine-gym-doomsday-b3107587.html",
-  "msg_id": 387
- },
- {
-  "t": 1798031921.3582034,
-  "src": "\"Therapy keeps the trauma from consuming you,\"  the Kyiv Independent on what your support has changed for their mental health",
-  "headline": "🧠 Вплив війни на ментальне здоров’я журналістів: досвід The Kyiv Independent",
-  "summary": "🧠 Вплив війни на ментальне здоров’я журналістів: досвід The Kyiv Independent У серпні видання The Kyiv Independent звернулося до своїх читачів із закликом про фінансування програми психологічної підтримки для команди. Журналісти, які щодня висвітлюють жахіття війни, та менеджмент, що розбудовує медіастартап в умовах постійних загроз, потребували професійної допомоги для запобігання професійному ви",
-  "posted": true,
-  "link": "https://kyivindependent.com/therapy-keeps-the-trauma-from-consuming-you-the-kyiv-independent-on-what-your-support-has-changed-for-their-mental-health/",
-  "msg_id": 388
- },
- {
   "t": 1798041791.7094285,
   "src": "Ukraine develops new drone to replace China's DJI Mavic, Matrice",
   "headline": "🇺🇦 В Україні розробляють аналог китайських дронів DJI Mavic та Matrice",
@@ -580,5 +505,14 @@
   "src": "War in Ukraine: Christmas truce holds despite violations",
   "headline": "(dup) War in Ukraine: Christmas truce holds despite violations",
   "posted": false
+ },
+ {
+  "t": 1798165928.9233446,
+  "src": "Inside Ukraine's Tuzly Lagoons National Park, where nature bears the scars of war",
+  "headline": "🌊 Нацпарк «Тузлівські лимани» відчуває наслідки війни: як бойові дії вплинули на природу Одещини",
+  "summary": "🌊 Нацпарк «Тузлівські лимани» відчуває наслідки війни: як бойові дії вплинули на природу Одещини Національний природний парк «Тузлівські лимани», розташований в Одеській області, продовжує зазнавати екологічних та інфраструктурних трансформацій через повномасштабне російське вторгнення. З перших днів війни територія заповідника перетворилася на один із рубежів оборони південного регіону.",
+  "posted": true,
+  "link": "https://www.lemonde.fr/en/international/article/2026/12/25/inside-ukraine-s-tuzly-lagoons-national-park-where-nature-bears-the-scars-of-war_6812401_4.html",
+  "msg_id": 420
  }
 ]
