@@ -1,14 +1,5 @@
 [
  {
-  "t": 1798058772.5118477,
-  "src": "Ukraine brings back 13 citizens from Russian-occupied territories, ombudsman says",
-  "headline": "🇺🇦 З окупованих територій вдалося повернути ще 13 українців",
-  "summary": "🇺🇦 З окупованих територій вдалося повернути ще 13 українців Україна повернула на підконтрольну територію ще 13 громадян із тимчасово окупованих регіонів. Про це повідомив уповноважений Верховної Ради з прав людини Дмитро Лубінець.",
-  "posted": true,
-  "link": "https://kyivindependent.com/ukraine-brings-back-13-citizens-from-russian-occupied-territories-ombudsman-says/",
-  "msg_id": 394
- },
- {
   "t": 1798060620.3231108,
   "src": "SpaceX defends Starlink speed restrictions in Ukraine, claims unauthorized drone use",
   "headline": "🛰 SpaceX пояснила обмеження швидкості Starlink в Україні несанкціонованим використанням для дронів",
@@ -481,5 +472,11 @@
   "posted": true,
   "link": "https://www.independent.co.uk/news/serbia-russia-aleksandar-vucic-belgrade-moscow-b3108351.html",
   "msg_id": 423
+ },
+ {
+  "t": 1798190170.2154334,
+  "src": "Russia launches 101 attacks on Ukrainian forces despite Christmas ceasefire, General Staff says",
+  "headline": "(dup) Russia launches 101 attacks on Ukrainian forces despite Christmas ceasefire, General Staff says",
+  "posted": false
  }
 ]
