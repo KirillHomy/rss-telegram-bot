@@ -1,17 +1,5 @@
 [
  {
-  "t": 1798109171.6706722,
-  "src": "EU-Staatschefs fordern Verlängerung der Waffenruhe in der Ukraine",
-  "headline": "(dup) EU-Staatschefs fordern Verlängerung der Waffenruhe in der Ukraine",
-  "posted": false
- },
- {
-  "t": 1798109182.5322936,
-  "src": "European leaders call for ‘full and continuous’ Ukraine Christmas ceasefire",
-  "headline": "(dup) European leaders call for ‘full and continuous’ Ukraine Christmas ceasefire",
-  "posted": false
- },
- {
   "t": 1798110972.717988,
   "src": "'Unique opportunity' — Europe wants Christmas ceasefire in Ukraine to last beyond holidays",
   "headline": "(dup) 'Unique opportunity' — Europe wants Christmas ceasefire in Ukraine to last beyond holidays",
@@ -484,5 +472,11 @@
   "posted": true,
   "link": "https://www.spiegel.de/ausland/finnland-meldet-weitere-mutmassliche-verletzung-des-luftraums-durch-russland-a-b55841a8-d6c7-479b-a125-c9586230212a#ref=rss",
   "msg_id": 441
+ },
+ {
+  "t": 1798239705.5479307,
+  "src": "Nato to bolster defences after suspected Russian missile shot down over Finland",
+  "headline": "(dup) Nato to bolster defences after suspected Russian missile shot down over Finland",
+  "posted": false
  }
 ]
