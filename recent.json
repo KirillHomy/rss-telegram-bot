@@ -517,5 +517,29 @@
   "src": "Russian attacks kill 2, injure 10 across Ukraine despite ceasefire, strike Kherson apartment building on Christmas Eve",
   "headline": "(dup) Russian attacks kill 2, injure 10 across Ukraine despite ceasefire, strike Kherson apartment building on Christmas Eve",
   "posted": false
+ },
+ {
+  "t": 1798199169.9708076,
+  "src": "Kyiv, Moscow trade blame over ceasefire violations",
+  "headline": "(dup) Kyiv, Moscow trade blame over ceasefire violations",
+  "posted": false
+ },
+ {
+  "t": 1798199252.746566,
+  "src": "A lot of Ukrainian books were translated in 2026. Here are 10 you should read",
+  "headline": "📚 Українська література у 2026 році: сплеск англомовних перекладів",
+  "summary": "📚 Українська література у 2026 році: сплеск англомовних перекладів 2026 рік відзначився значним зростанням кількості англомовних перекладів творів українських авторів. Міжнародні видавництва виявили високий інтерес до широкого спектра жанрів — від поезії, написаної безпосередньо на лінії фронту, до романів, що досліджують теми еміграції, родинних зв’язків та спадщини минулих імперій.",
+  "posted": true,
+  "link": "https://kyivindependent.com/many-ukrainian-books-were-translated-in-2026-here-are-10-you-should-read/",
+  "msg_id": 431
+ },
+ {
+  "t": 1798199373.1287768,
+  "src": "Vladimir Putin directly responds to Andy Burnham’s Ukraine stance",
+  "headline": "🌐 Володимир Путін відреагував на позицію британських політиків щодо війни в Україні",
+  "summary": "🌐 Володимир Путін відреагував на позицію британських політиків щодо війни в Україні Президент Росії Володимир Путін публічно відреагував на жорстку позицію представників Великої Британії стосовно російської агресії проти України.",
+  "posted": true,
+  "link": "https://www.independent.co.uk/news/uk/politics/putin-war-andy-burnham-russia-ukraine-b3108366.html",
+  "msg_id": 432
  }
 ]
