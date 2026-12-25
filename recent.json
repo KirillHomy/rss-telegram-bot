@@ -1,11 +1,5 @@
 [
  {
-  "t": 1798065089.339494,
-  "src": "SpaceX says it slowed Starlink in Ukraine over unauthorised drone use",
-  "headline": "(dup) SpaceX says it slowed Starlink in Ukraine over unauthorised drone use",
-  "posted": false
- },
- {
   "t": 1798065105.5531893,
   "src": "Canada to summon Russian ambassador after strike damages diplomatic accommodation in Kyiv",
   "headline": "🇨🇦 Канада викликає посола РФ через пошкодження дипломатичного житла в Києві",
@@ -481,5 +475,23 @@
   "src": "Pope prays for ‘peace of Christmas’ as he suggests global tensions match height of Cold War",
   "headline": "(dup) Pope prays for ‘peace of Christmas’ as he suggests global tensions match height of Cold War",
   "posted": false
+ },
+ {
+  "t": 1798194722.52145,
+  "src": "Russian attack kills 2 as Moscow and Kyiv trade accusations of Christmas truce violations",
+  "headline": "🚨 Росія та Україна обмінялися звинуваченнями у порушенні «різдвяного перемир’я»: є загиблі",
+  "summary": "🚨 Росія та Україна обмінялися звинуваченнями у порушенні «різдвяного перемир’я»: є загиблі Російські та українські обстріли вздовж лінії фронту призвели до загибелі та поранень серед цивільного населення. Про це повідомляють офіційні особи з обох боків, звинувачуючи один одного у порушенні оголошеного тимчасового припинення вогню.",
+  "posted": true,
+  "link": "https://www.independent.co.uk/news/ukraine-kyiv-donald-trump-moscow-donetsk-b3108369.html",
+  "msg_id": 424
+ },
+ {
+  "t": 1798194843.0976098,
+  "src": "For a Ukrainian family that lost their home in December, the holiday spirit feels out of reach",
+  "headline": "🏠 Без домівки перед святами: історія української родини, яка втратила житло у грудні",
+  "summary": "🏠 Без домівки перед святами: історія української родини, яка втратила житло у грудні Для сім'ї юристки та авторки контенту Юлії Майбороди Різдво завжди було затишним родинним святом. Разом із чоловіком та чотирирічним сином вони щороку дотримувалися власних традицій: прикрашали ялинку, готували улюблені страви дитини та влаштовували перегляд святкових фільмів.",
+  "posted": true,
+  "link": "https://kyivindependent.com/for-a-ukrainian-family-that-lost-their-home-in-december-the-holiday-spirit-feels-out-of-reach/",
+  "msg_id": 425
  }
 ]
