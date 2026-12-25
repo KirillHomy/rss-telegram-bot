@@ -1,14 +1,5 @@
 [
  {
-  "t": 1798041791.7094285,
-  "src": "Ukraine develops new drone to replace China's DJI Mavic, Matrice",
-  "headline": "🇺🇦 В Україні розробляють аналог китайських дронів DJI Mavic та Matrice",
-  "summary": "🇺🇦 В Україні розробляють аналог китайських дронів DJI Mavic та Matrice Україна розпочала розробку нового безпілотного літального апарата, покликаного замінити популярні китайські моделі DJI Mavic та Matrice, які активно використовуються на фронті.",
-  "posted": true,
-  "link": "https://kyivindependent.com/ukraine-develops-new-drone-to-replace-chinas-dji-mavic-matrice/",
-  "msg_id": 389
- },
- {
   "t": 1798043515.0814872,
   "src": "Finland’s air force intercepts suspected drone entering air space",
   "headline": "🇫🇮 ВПС Фінляндії перехопили підозрілий безпілотник у своєму повітряному просторі",
@@ -514,5 +505,11 @@
   "posted": true,
   "link": "https://www.lemonde.fr/en/international/article/2026/12/25/inside-ukraine-s-tuzly-lagoons-national-park-where-nature-bears-the-scars-of-war_6812401_4.html",
   "msg_id": 420
+ },
+ {
+  "t": 1798172171.832122,
+  "src": "Krieg gegen die Ukraine: Waffenruhe weiterhin größtenteils intakt",
+  "headline": "(dup) Krieg gegen die Ukraine: Waffenruhe weiterhin größtenteils intakt",
+  "posted": false
  }
 ]
