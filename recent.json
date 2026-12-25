@@ -1,14 +1,5 @@
 [
  {
-  "t": 1798060620.3231108,
-  "src": "SpaceX defends Starlink speed restrictions in Ukraine, claims unauthorized drone use",
-  "headline": "🛰 SpaceX пояснила обмеження швидкості Starlink в Україні несанкціонованим використанням для дронів",
-  "summary": "🛰 SpaceX пояснила обмеження швидкості Starlink в Україні несанкціонованим використанням для дронів Компанія SpaceX обнародувала позицію щодо запроваджених раніше обмежень швидкості супутникового інтернету Starlink в Україні. У компанії стверджують, що такі заходи були вжиті через несанкціоноване використання технології для управління безпілотними літальними апаратами.",
-  "posted": true,
-  "link": "https://kyivindependent.com/spacex-defends-starlink-speed-restrictions-in-ukraine-claims-unauthorized-drone-use/",
-  "msg_id": 395
- },
- {
   "t": 1798065089.339494,
   "src": "SpaceX says it slowed Starlink in Ukraine over unauthorised drone use",
   "headline": "(dup) SpaceX says it slowed Starlink in Ukraine over unauthorised drone use",
@@ -477,6 +468,12 @@
   "t": 1798190170.2154334,
   "src": "Russia launches 101 attacks on Ukrainian forces despite Christmas ceasefire, General Staff says",
   "headline": "(dup) Russia launches 101 attacks on Ukrainian forces despite Christmas ceasefire, General Staff says",
+  "posted": false
+ },
+ {
+  "t": 1798191968.2880552,
+  "src": "Ukraine-Krieg: Kyjiw meldet zahlreiche Angriffe zu Weihnachten",
+  "headline": "(dup) Ukraine-Krieg: Kyjiw meldet zahlreiche Angriffe zu Weihnachten",
   "posted": false
  }
 ]
