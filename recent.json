@@ -1,14 +1,5 @@
 [
  {
-  "t": 1798043515.0814872,
-  "src": "Finland’s air force intercepts suspected drone entering air space",
-  "headline": "🇫🇮 ВПС Фінляндії перехопили підозрілий безпілотник у своєму повітряному просторі",
-  "summary": "🇫🇮 ВПС Фінляндії перехопили підозрілий безпілотник у своєму повітряному просторі Військово-повітряні сили Фінляндії фіксують зростання кількості інцидентів у повітряному просторі країни. Останній випадок пов'язаний із перехопленням нерозпізнаного дрона, який порушив державний кордон.",
-  "posted": true,
-  "link": "https://www.independent.co.uk/bulletin/news/finland-drone-air-force-shooting-b3107637.html",
-  "msg_id": 390
- },
- {
   "t": 1798044375.7930963,
   "src": "Finnish fighter jets shoot down suspected drone flying over Finland's airspace",
   "headline": "(dup) Finnish fighter jets shoot down suspected drone flying over Finland's airspace",
@@ -510,6 +501,12 @@
   "t": 1798172171.832122,
   "src": "Krieg gegen die Ukraine: Waffenruhe weiterhin größtenteils intakt",
   "headline": "(dup) Krieg gegen die Ukraine: Waffenruhe weiterhin größtenteils intakt",
+  "posted": false
+ },
+ {
+  "t": 1798173973.951543,
+  "src": "Ukraine’s FP-7: The homegrown ballistic missile that gives Kyiv much-needed boost",
+  "headline": "(dup) Ukraine’s FP-7: The homegrown ballistic missile that gives Kyiv much-needed boost",
   "posted": false
  }
 ]
