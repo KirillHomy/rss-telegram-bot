@@ -1,29 +1,5 @@
 [
  {
-  "t": 1798108317.9745224,
-  "src": "'My name is Hope' — Inside the Christmas prayers of wartime Kyiv",
-  "headline": "🕯️ Молитва під звуки тривог: як у воєнному Києві проходять різдвяні богослужіння",
-  "summary": "🕯️ Молитва під звуки тривог: як у воєнному Києві проходять різдвяні богослужіння У столиці України відбулися різдвяні служби в умовах постійної загрози російських обстрілів. Попри повітряні тривоги, мешканці міста продовжують збиратися в храмах для спільної молитви.",
-  "posted": true,
-  "link": "https://kyivindependent.com/my-name-is-hope-inside-the-christmas-prayers-of-wartime-kyiv-2/",
-  "msg_id": 408
- },
- {
-  "t": 1798108328.2743716,
-  "src": "A US-brokered Christmas truce begins between Russia and Ukraine",
-  "headline": "(dup) A US-brokered Christmas truce begins between Russia and Ukraine",
-  "posted": false
- },
- {
-  "t": 1798108438.2984123,
-  "src": "The Theater Was Bombed, but Ukraine’s Christmas Show Will Go On",
-  "headline": "🎭 Попри російські обстріли: у Києві відбудеться прем’єра балету про автора «Щедрика»",
-  "summary": "🎭 Попри російські обстріли: у Києві відбудеться прем’єра балету про автора «Щедрика» У Національній опері України в Києві відбудеться прем’єра балету, присвяченого життю Миколи Леонтовича — композитора найвідомішої у світі української різдвяної мелодії. Показ вистави проходитиме всього через кілька тижнів після того, як театр зазнав пошкоджень внаслідок російського обстрілу.",
-  "posted": true,
-  "link": "https://www.nytimes.com/2026/12/24/world/europe/ukraine-opera-theater-bomb-russia.html",
-  "msg_id": 409
- },
- {
   "t": 1798109171.6706722,
   "src": "EU-Staatschefs fordern Verlängerung der Waffenruhe in der Ukraine",
   "headline": "(dup) EU-Staatschefs fordern Verlängerung der Waffenruhe in der Ukraine",
@@ -499,5 +475,14 @@
   "src": "Russia launches ballistic missiles at Kyiv shortly after Christmas ceasefire ends",
   "headline": "(dup) Russia launches ballistic missiles at Kyiv shortly after Christmas ceasefire ends",
   "posted": false
+ },
+ {
+  "t": 1798238791.1351652,
+  "src": "Finnland meldet weitere mutmaßliche Verletzung des Luftraums durch Russland",
+  "headline": "🇫🇮 Фінляндія заявила про чергове ймовірне порушення повітряного простору з боку Росії",
+  "summary": "🇫🇮 Фінляндія заявила про чергове ймовірне порушення повітряного простору з боку Росії Міністерство оборони Фінляндії повідомило про можливе порушення повітряного простору країни російським військовим літаком. Гельсінкі фіксує вже не перший подібний інцидент за останній час.",
+  "posted": true,
+  "link": "https://www.spiegel.de/ausland/finnland-meldet-weitere-mutmassliche-verletzung-des-luftraums-durch-russland-a-b55841a8-d6c7-479b-a125-c9586230212a#ref=rss",
+  "msg_id": 441
  }
 ]
