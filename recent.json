@@ -1,11 +1,5 @@
 [
  {
-  "t": 1798105569.4612494,
-  "src": "Russia batters Ukraine's Zaporizhzhia ahead of 'Christmas truce'",
-  "headline": "(dup) Russia batters Ukraine's Zaporizhzhia ahead of 'Christmas truce'",
-  "posted": false
- },
- {
   "t": 1798107408.4489532,
   "src": "Built around an energy plant, this Ukrainian town faces winter without heat",
   "headline": "⚡️ Місто Українка на Київщині може залишитися без тепла взимку через атаки РФ на енергооб'єкти",
@@ -501,6 +495,12 @@
   "t": 1798235166.2561789,
   "src": "Weihnachts-Waffenruhe im Ukraine-Krieg offiziell zu Ende",
   "headline": "(dup) Weihnachts-Waffenruhe im Ukraine-Krieg offiziell zu Ende",
+  "posted": false
+ },
+ {
+  "t": 1798236972.0137918,
+  "src": "Ukraine-Krieg: Weihnachts-Waffenruhe offiziell beendet",
+  "headline": "(dup) Ukraine-Krieg: Weihnachts-Waffenruhe offiziell beendet",
   "posted": false
  }
 ]
