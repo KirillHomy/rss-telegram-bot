@@ -1,11 +1,5 @@
 [
  {
-  "t": 1798154174.3522906,
-  "src": "War in Ukraine: Christmas truce holds despite violations",
-  "headline": "(dup) War in Ukraine: Christmas truce holds despite violations",
-  "posted": false
- },
- {
   "t": 1798165928.9233446,
   "src": "Inside Ukraine's Tuzly Lagoons National Park, where nature bears the scars of war",
   "headline": "🌊 Нацпарк «Тузлівські лимани» відчуває наслідки війни: як бойові дії вплинули на природу Одещини",
@@ -409,5 +403,20 @@
   "src": "Andrij Melnyk nennt AfD »fünfte Kolonne« Wladimir Putins in Deutschland",
   "headline": "(dup) Andrij Melnyk nennt AfD »fünfte Kolonne« Wladimir Putins in Deutschland",
   "posted": false
+ },
+ {
+  "t": 1798287365.8766167,
+  "src": "Russian attacks across Ukraine kill 4, injure 25 as Moscow targets energy infrastructure in Kyiv",
+  "headline": "(dup) Russian attacks across Ukraine kill 4, injure 25 as Moscow targets energy infrastructure in Kyiv",
+  "posted": false
+ },
+ {
+  "t": 1798287464.3332644,
+  "src": "Sibirien: Bärenpopulation nimmt zu – auch, weil die Jäger an der Front sind",
+  "headline": "🐻 У Сибіру зросла кількість нападів ведмедів через війну в Україні та зміну клімату",
+  "summary": "🐻 У Сибіру зросла кількість нападів ведмедів через війну в Україні та зміну клімату У сибірських регіонах РФ зафіксовано суттєве зростання кількості смертельних нападів ведмедів на людей. На ситуацію одночасно вплинули кліматичні зміни та повномасштабне вторгнення Росії в Україну.",
+  "posted": true,
+  "link": "https://www.spiegel.de/panorama/sibirien-baerenpopulation-nimmt-zu-auch-weil-die-jaeger-an-der-front-sind-a-78705cd3-f2d4-4e86-b83c-33d774210756#ref=rss",
+  "msg_id": 449
  }
 ]
