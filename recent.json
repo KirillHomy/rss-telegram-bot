@@ -1,14 +1,5 @@
 [
  {
-  "t": 1798186600.8567667,
-  "src": "Serbia's presidential vote this weekend overshadowed by explosives factory blasts",
-  "headline": "🗳 Президентські вибори у Сербії відбудуться на тлі вибухів на оборонному заводі",
-  "summary": "🗳 Президентські вибори у Сербії відбудуться на тлі вибухів на оборонному заводі Цими вихідними у Сербії пройдуть президентські вибори, підготовка до яких виявилася затьмарена надзвичайними подіями. Напругу в країні посилили вибухи на заводі з виробництва вибухових речовин, що привернуло підвищену увагу до питань внутрішньої безпеки та контролю з боку держави.",
-  "posted": true,
-  "link": "https://www.independent.co.uk/news/serbia-russia-aleksandar-vucic-belgrade-moscow-b3108351.html",
-  "msg_id": 423
- },
- {
   "t": 1798190170.2154334,
   "src": "Russia launches 101 attacks on Ukrainian forces despite Christmas ceasefire, General Staff says",
   "headline": "(dup) Russia launches 101 attacks on Ukrainian forces despite Christmas ceasefire, General Staff says",
@@ -511,5 +502,14 @@
   "src": "Zelensky warns of ‘massive’ Russian attack before New Year as Christmas truce ends",
   "headline": "(dup) Zelensky warns of ‘massive’ Russian attack before New Year as Christmas truce ends",
   "posted": false
+ },
+ {
+  "t": 1798316877.5659168,
+  "src": "Russian drone violates Polish airspace before crashing, officials say",
+  "headline": "🚨 Російський безпілотник порушив повітряний простір Польщі та впав на її території",
+  "summary": "🚨 Російський безпілотник порушив повітряний простір Польщі та впав на її території Російський безпілотний літальний апарат увійшов у повітряний простір Польщі та згодом упав. Інцидент стався під час чергової атаки російських БПЛА на міста України.",
+  "posted": true,
+  "link": "https://kyivindependent.com/russian-drone-violates-polish-airspace-officials-say/",
+  "msg_id": 467
  }
 ]
