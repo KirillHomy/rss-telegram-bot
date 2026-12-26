@@ -1,11 +1,5 @@
 [
  {
-  "t": 1798142505.4413779,
-  "src": "Ukraine, Russia say Christmas truce largely holding despite violations reported by both sides",
-  "headline": "(dup) Ukraine, Russia say Christmas truce largely holding despite violations reported by both sides",
-  "posted": false
- },
- {
   "t": 1798152375.648615,
   "src": "Putin says ceasefire between Russia and Ukraine 'generally being observed'",
   "headline": "(dup) Putin says ceasefire between Russia and Ukraine 'generally being observed'",
@@ -379,5 +373,11 @@
   "posted": true,
   "link": "https://www.spiegel.de/politik/deutschland/andrij-melnyk-nennt-afd-fuenfte-kolonne-putins-in-deutschland-a-1b985ee3-70ae-4371-8bab-6fadd2eb5ee3#ref=rss",
   "msg_id": 445
+ },
+ {
+  "t": 1798274764.8043067,
+  "src": "General Staff: Russia has lost 1,705,641 troops in Ukraine since Feb. 24, 2022",
+  "headline": "(dup) General Staff: Russia has lost 1,705,641 troops in Ukraine since Feb. 24, 2022",
+  "posted": false
  }
 ]
