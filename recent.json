@@ -1,74 +1,5 @@
 [
  {
-  "t": 1798190170.2154334,
-  "src": "Russia launches 101 attacks on Ukrainian forces despite Christmas ceasefire, General Staff says",
-  "headline": "(dup) Russia launches 101 attacks on Ukrainian forces despite Christmas ceasefire, General Staff says",
-  "posted": false
- },
- {
-  "t": 1798191968.2880552,
-  "src": "Ukraine-Krieg: Kyjiw meldet zahlreiche Angriffe zu Weihnachten",
-  "headline": "(dup) Ukraine-Krieg: Kyjiw meldet zahlreiche Angriffe zu Weihnachten",
-  "posted": false
- },
- {
-  "t": 1798193765.5304532,
-  "src": "Pope prays for ‘peace of Christmas’ as he suggests global tensions match height of Cold War",
-  "headline": "(dup) Pope prays for ‘peace of Christmas’ as he suggests global tensions match height of Cold War",
-  "posted": false
- },
- {
-  "t": 1798194722.52145,
-  "src": "Russian attack kills 2 as Moscow and Kyiv trade accusations of Christmas truce violations",
-  "headline": "🚨 Росія та Україна обмінялися звинуваченнями у порушенні «різдвяного перемир’я»: є загиблі",
-  "summary": "🚨 Росія та Україна обмінялися звинуваченнями у порушенні «різдвяного перемир’я»: є загиблі Російські та українські обстріли вздовж лінії фронту призвели до загибелі та поранень серед цивільного населення. Про це повідомляють офіційні особи з обох боків, звинувачуючи один одного у порушенні оголошеного тимчасового припинення вогню.",
-  "posted": true,
-  "link": "https://www.independent.co.uk/news/ukraine-kyiv-donald-trump-moscow-donetsk-b3108369.html",
-  "msg_id": 424
- },
- {
-  "t": 1798194843.0976098,
-  "src": "For a Ukrainian family that lost their home in December, the holiday spirit feels out of reach",
-  "headline": "🏠 Без домівки перед святами: історія української родини, яка втратила житло у грудні",
-  "summary": "🏠 Без домівки перед святами: історія української родини, яка втратила житло у грудні Для сім'ї юристки та авторки контенту Юлії Майбороди Різдво завжди було затишним родинним святом. Разом із чоловіком та чотирирічним сином вони щороку дотримувалися власних традицій: прикрашали ялинку, готували улюблені страви дитини та влаштовували перегляд святкових фільмів.",
-  "posted": true,
-  "link": "https://kyivindependent.com/for-a-ukrainian-family-that-lost-their-home-in-december-the-holiday-spirit-feels-out-of-reach/",
-  "msg_id": 425
- },
- {
-  "t": 1798195590.899702,
-  "src": "Guerre en Ukraine : SpaceX reconnaît avoir bridé Starlink, privant Kiev d’une partie de ses capacités offensives et défensives",
-  "headline": "🛰️ SpaceX визнала обмеження роботи Starlink для українських військових",
-  "summary": "🛰️ SpaceX визнала обмеження роботи Starlink для українських військових Американська компанія SpaceX підтвердила, що свідомо обмежила функціонал супутникового зв'язку Starlink для Збройних сил України. Це рішення знизило частину наступальних та оборонних спроможностей української армії на лінії фронту.",
-  "posted": true,
-  "link": "https://www.lemonde.fr/international/article/2026/12/25/guerre-en-ukraine-spacex-reconnait-avoir-bride-starlink-privant-kiev-d-une-partie-de-ses-capacites-offensives-et-defensives_6825252_3210.html",
-  "msg_id": 426
- },
- {
-  "t": 1798196553.5582676,
-  "src": "Georgia's surrogacy industry is booming, but at what cost?",
-  "headline": "🇬🇪 Стрімке зростання ринку сурогатного материнства в Грузії: які приховані ризики?",
-  "summary": "🇬🇪 Стрімке зростання ринку сурогатного материнства в Грузії: які приховані ризики? Після початку повномасштабного вторгнення Росії в Україну у 2022 році Грузія перетворилася на один із головних світових центрів сурогатного материнства. Значна частина іноземних клієнтів, які раніше зверталися до українських клінік, переорієнтувала свій попит на грузинський ринок через безпекові ризики в Україні.",
-  "posted": true,
-  "link": "https://www.dw.com/en/georgia-s-surrogacy-industry-is-booming-but-at-what-cost/a-79629971?maca=en-rss-en-world-4025-rdf",
-  "msg_id": 428
- },
- {
-  "t": 1798197431.9151213,
-  "src": "Finnish president says downed object was likely a Russian cruise missile",
-  "headline": "🇫🇮 Збитий у Фінляндії об'єкт з високою ймовірністю був російською крилатою ракетою — Президент Стубб",
-  "summary": "🇫🇮 Збитий у Фінляндії об'єкт з високою ймовірністю був російською крилатою ракетою — Президент Стубб Об'єкт, який було збито у повітряному просторі Фінляндії, з «високою ймовірністю» виявився російською крилатою ракетою. Про це заявив президент країни Александр Стубб.",
-  "posted": true,
-  "link": "https://www.independent.co.uk/news/helsinki-poland-ukraine-nato-moscow-b3108382.html",
-  "msg_id": 430
- },
- {
-  "t": 1798198289.7691011,
-  "src": "Russian attacks kill 2, injure 10 across Ukraine despite ceasefire, strike Kherson apartment building on Christmas Eve",
-  "headline": "(dup) Russian attacks kill 2, injure 10 across Ukraine despite ceasefire, strike Kherson apartment building on Christmas Eve",
-  "posted": false
- },
- {
   "t": 1798199169.9708076,
   "src": "Kyiv, Moscow trade blame over ceasefire violations",
   "headline": "(dup) Kyiv, Moscow trade blame over ceasefire violations",
@@ -522,6 +453,12 @@
   "t": 1798319769.288359,
   "src": "Russian strikes on Kyiv kill 1, wound 13 after Christmas ceasefire ends",
   "headline": "(dup) Russian strikes on Kyiv kill 1, wound 13 after Christmas ceasefire ends",
+  "posted": false
+ },
+ {
+  "t": 1798328766.837676,
+  "src": "Russia preparing 'massive' strikes on Ukraine ahead of New Year's ceasefire, Zelensky says",
+  "headline": "(dup) Russia preparing 'massive' strikes on Ukraine ahead of New Year's ceasefire, Zelensky says",
   "posted": false
  }
 ]
