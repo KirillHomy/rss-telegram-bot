@@ -1,35 +1,5 @@
 [
  {
-  "t": 1798125417.8927402,
-  "src": "Hours into holiday ceasefire, Ukraine and Russia allege violations",
-  "headline": "🕊️ Україна та РФ заявили про порушення «різдвяного перемир'я» вже через кілька годин після його початку",
-  "summary": "🕊️ Україна та РФ заявили про порушення «різдвяного перемир'я» вже через кілька годин після його початку У перші години після оголошення святкового припинення вогню інтенсивність бойових дій на фронті знизилася. За попередніми даними, Росія утрималася від проведення масованих ракетних атак.",
-  "posted": true,
-  "link": "https://www.washingtonpost.com/world/2026/12/24/hours-into-holiday-ceasefire-ukraine-russia-allege-violations/",
-  "msg_id": 416
- },
- {
-  "t": 1798125422.5122037,
-  "src": "Waffenruhe im Ukraine-Krieg scheint weitgehend zu halten",
-  "headline": "(dup) Waffenruhe im Ukraine-Krieg scheint weitgehend zu halten",
-  "posted": false
- },
- {
-  "t": 1798126349.6095574,
-  "src": "Ukraine’s FP-7: The homegrown ballistic missile that gives Kyiv much-needed boost",
-  "headline": "🚀 Україна застосувала власну балістичну ракету FP-7 у бою",
-  "summary": "🚀 Україна застосувала власну балістичну ракету FP-7 у бою Україна вперше успішно застосувала в реальних бойових умовах балістичну ракету власного виробництва FP-7. Перший бойовий пуск новітнього вітчизняного озброєння відбувся у жовтні цього року.",
-  "posted": true,
-  "link": "https://www.independent.co.uk/news/world/europe/ukraine-fp7-missiles-russia-strike-b3108092.html",
-  "msg_id": 417
- },
- {
-  "t": 1798129895.6029074,
-  "src": "Ukraine und Russland werfen sich begrenzte Verstöße gegen Waffenruhe vor",
-  "headline": "(dup) Ukraine und Russland werfen sich begrenzte Verstöße gegen Waffenruhe vor",
-  "posted": false
- },
- {
   "t": 1798131704.2448978,
   "src": "'Who cares — it won't withstand a missile': Law enforcement uncovers alleged corruption in energy protection projects",
   "headline": "(dup) 'Who cares — it won't withstand a missile': Law enforcement uncovers alleged corruption in energy protection projects",
@@ -403,5 +373,14 @@
   "src": "Russia Hammers Kyiv Minutes After Cease-Fire Ends",
   "headline": "(dup) Russia Hammers Kyiv Minutes After Cease-Fire Ends",
   "posted": false
+ },
+ {
+  "t": 1798261395.1185825,
+  "src": "En Ukraine, les crimes de guerre contre l’environnement, terrain d’une bataille judiciaire sans précédent",
+  "headline": "🌱 Екоцид в Україні: безпрецедентна юридична боротьба за воєнні злочини проти довкілля",
+  "summary": "🌱 Екоцид в Україні: безпрецедентна юридична боротьба за воєнні злочини проти довкілля В Україні розгортається безпрецедентна судова боротьба за притягнення до відповідальності за воєнні злочини, спрямовані проти довкілля. Українські фахівці спільно з міжнародними експертами ретельно документують наслідки бойових дій для екосистеми, які мають руйнівний та довготривалий характер.",
+  "posted": true,
+  "link": "https://www.lemonde.fr/planete/article/2026/12/26/en-ukraine-les-crimes-de-guerre-contre-l-environnement-terrain-d-une-bataille-judiciaire-sans-precedent_6825465_3244.html",
+  "msg_id": 442
  }
 ]
