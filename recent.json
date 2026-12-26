@@ -1,11 +1,5 @@
 [
  {
-  "t": 1798152375.648615,
-  "src": "Putin says ceasefire between Russia and Ukraine 'generally being observed'",
-  "headline": "(dup) Putin says ceasefire between Russia and Ukraine 'generally being observed'",
-  "posted": false
- },
- {
   "t": 1798154174.3522906,
   "src": "War in Ukraine: Christmas truce holds despite violations",
   "headline": "(dup) War in Ukraine: Christmas truce holds despite violations",
@@ -409,5 +403,11 @@
   "posted": true,
   "link": "https://kyivindependent.com/5-of-ukraines-biggest-military-innovations-of-2026/",
   "msg_id": 448
+ },
+ {
+  "t": 1798282898.0889797,
+  "src": "Andrij Melnyk nennt AfD »fünfte Kolonne« Wladimir Putins in Deutschland",
+  "headline": "(dup) Andrij Melnyk nennt AfD »fünfte Kolonne« Wladimir Putins in Deutschland",
+  "posted": false
  }
 ]
