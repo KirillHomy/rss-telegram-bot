@@ -1,11 +1,5 @@
 [
  {
-  "t": 1798175767.7750413,
-  "src": "Capturing Christmas joy in Kyiv as a ceasefire brings temporary peace",
-  "headline": "(dup) Capturing Christmas joy in Kyiv as a ceasefire brings temporary peace",
-  "posted": false
- },
- {
   "t": 1798181216.0894277,
   "src": "Pope Leo prays for peace as world celebrates Christmas",
   "headline": "🕊 Папа Лев XIV закликав до миру під час Різдвяної літургії",
@@ -475,5 +469,23 @@
   "src": "Ukraine: One killed, 13 wounded in Kyiv as Christmas ceasefire ends",
   "headline": "(dup) Ukraine: One killed, 13 wounded in Kyiv as Christmas ceasefire ends",
   "posted": false
+ },
+ {
+  "t": 1798305397.861145,
+  "src": "The intriguing journey of a fighter for Ukraine jailed in Burkina Faso and Russia",
+  "headline": "🌍 Затримання добровольця: шлях бійця за Україну через Буркіна-Фасо та РФ",
+  "summary": "🌍 Затримання добровольця: шлях бійця за Україну через Буркіна-Фасо та РФ Французьке видання Le Monde опублікувало розслідування про складний та загадковий шлях іноземного добровольця, який брав участь у бойових діях на боці України, а згодом опинився в ув'язненні в Буркіна-Фасо та Російській Федерації.",
+  "posted": true,
+  "link": "https://www.lemonde.fr/en/le-monde-africa/article/2026/12/26/the-intriguing-journey-of-a-fighter-for-ukraine-jailed-in-burkina-faso-and-russia_6813523_124.html",
+  "msg_id": 460
+ },
+ {
+  "t": 1798305518.3213193,
+  "src": "Polish fighter jets intercept Russian aircraft over Baltic Sea",
+  "headline": "🇵🇱✈️ Польські винищувачі перехопили російський літак над Балтійським морем",
+  "summary": "🇵🇱✈️ Польські винищувачі перехопили російський літак над Балтійським морем Військово-повітряні сили Польщі підняли у повітря два винищувачі з авіабази в місті Мальборк для перехоплення російського літака в міжнародному повітряному просторі над Балтійським морем.",
+  "posted": true,
+  "link": "https://kyivindependent.com/polish-fighter-jets-intercept-russian-aircraft-over-baltic-sea/",
+  "msg_id": 462
  }
 ]
