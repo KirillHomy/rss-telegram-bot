@@ -1,11 +1,5 @@
 [
  {
-  "t": 1798131704.2448978,
-  "src": "'Who cares — it won't withstand a missile': Law enforcement uncovers alleged corruption in energy protection projects",
-  "headline": "(dup) 'Who cares — it won't withstand a missile': Law enforcement uncovers alleged corruption in energy protection projects",
-  "posted": false
- },
- {
   "t": 1798136186.4178684,
   "src": "Aus Oleschky evakuiert: \"Der Hund ist mir von meiner Frau geblieben\"",
   "headline": "🐕‍🦺 «Це все, що лишилося від дружини»: історія евакуації з Олешок",
@@ -382,5 +376,14 @@
   "posted": true,
   "link": "https://www.lemonde.fr/planete/article/2026/12/26/en-ukraine-les-crimes-de-guerre-contre-l-environnement-terrain-d-une-bataille-judiciaire-sans-precedent_6825465_3244.html",
   "msg_id": 442
+ },
+ {
+  "t": 1798262172.7452743,
+  "src": "Kyiv hit with missiles shortly after Christmas ceasefire ends, says mayor",
+  "headline": "💥 Росія завдала ракетних ударів по Києву після завершення різдвяного перемир'я",
+  "summary": "💥 Росія завдала ракетних ударів по Києву після завершення різдвяного перемир'я У суботу внаслідок ракетної атаки на українську столицю постраждали щонайменше 11 людей. У місті зафіксовано перебої з електро- та водопостачанням через пошкодження критичної інфраструктури.",
+  "posted": true,
+  "link": "https://www.theguardian.com/world/2026/dec/26/kyiv-hit-missiles-after-christmas-ceasefire-ends-russia",
+  "msg_id": 444
  }
 ]
