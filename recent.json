@@ -1,11 +1,5 @@
 [
  {
-  "t": 1798185699.670137,
-  "src": "General Staff: Russia has lost 1,704,626 troops in Ukraine since Feb. 24, 2022",
-  "headline": "(dup) General Staff: Russia has lost 1,704,626 troops in Ukraine since Feb. 24, 2022",
-  "posted": false
- },
- {
   "t": 1798186600.8567667,
   "src": "Serbia's presidential vote this weekend overshadowed by explosives factory blasts",
   "headline": "🗳 Президентські вибори у Сербії відбудуться на тлі вибухів на оборонному заводі",
@@ -511,5 +505,11 @@
   "posted": true,
   "link": "https://www.euronews.com/2026/12/26/french-candidate-teddy-riner-holds-first-major-rally-in-guadeloupe-amid-poll-struggles",
   "msg_id": 466
+ },
+ {
+  "t": 1798316172.1355734,
+  "src": "Zelensky warns of ‘massive’ Russian attack before New Year as Christmas truce ends",
+  "headline": "(dup) Zelensky warns of ‘massive’ Russian attack before New Year as Christmas truce ends",
+  "posted": false
  }
 ]
