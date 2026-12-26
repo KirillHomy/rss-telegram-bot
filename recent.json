@@ -1,11 +1,5 @@
 [
  {
-  "t": 1798172171.832122,
-  "src": "Krieg gegen die Ukraine: Waffenruhe weiterhin größtenteils intakt",
-  "headline": "(dup) Krieg gegen die Ukraine: Waffenruhe weiterhin größtenteils intakt",
-  "posted": false
- },
- {
   "t": 1798173973.951543,
   "src": "Ukraine’s FP-7: The homegrown ballistic missile that gives Kyiv much-needed boost",
   "headline": "(dup) Ukraine’s FP-7: The homegrown ballistic missile that gives Kyiv much-needed boost",
@@ -472,5 +466,14 @@
   "posted": true,
   "link": "https://www.lemonde.fr/international/article/2026/12/26/en-ukraine-a-bord-du-train-de-nuit-lviv-krementchouk-le-soir-de-noel-je-ne-souhaite-qu-une-chose-un-ciel-sans-missiles-russes-c-est-tout_6825509_3210.html",
   "msg_id": 454
+ },
+ {
+  "t": 1798302723.4290714,
+  "src": "Russians snap up new homes built on Ukraine 'graveyard'",
+  "headline": "🏗 Росіяни масово купують житло у зруйнованому Маріуполі: DW про забудову на місці воєнних злочинів",
+  "summary": "🏗 Росіяни масово купують житло у зруйнованому Маріуполі: DW про забудову на місці воєнних злочинів У тимчасово окупованому Маріуполі російська влада та приватні забудовники активно зводять нові багатоповерхівки. Житло будують безпосередньо на місцях зруйнованих під час повномасштабного вторгнення будинків. Основні покупці цієї нерухомості — громадяни РФ, які розглядають покупку як інвестицію або м",
+  "posted": true,
+  "link": "https://www.dw.com/en/russians-snap-up-new-homes-built-on-ukraine-graveyard/a-78360176?maca=en-rss-en-world-4025-rdf",
+  "msg_id": 456
  }
 ]
