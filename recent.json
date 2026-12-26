@@ -1,20 +1,5 @@
 [
  {
-  "t": 1798136186.4178684,
-  "src": "Aus Oleschky evakuiert: \"Der Hund ist mir von meiner Frau geblieben\"",
-  "headline": "🐕‍🦺 «Це все, що лишилося від дружини»: історія евакуації з Олешок",
-  "summary": "🐕‍🦺 «Це все, що лишилося від дружини»: історія евакуації з Олешок Українське місто Олешки протягом багатьох місяців перебувало під постійними обстрілами та залишалося фактично відрізаним від зовнішнього світу. Місцевий житель Іван Філіпов втратив там дружину — вона загинула внаслідок удару дрона під час походу до магазину.",
-  "posted": true,
-  "link": "https://www.tagesschau.de/ausland/europa/ukraine-oleschky-evakuierung-100.html",
-  "msg_id": 418
- },
- {
-  "t": 1798136190.024376,
-  "src": "Christmas Truce in Ukraine Mostly Holds, So Far",
-  "headline": "(dup) Christmas Truce in Ukraine Mostly Holds, So Far",
-  "posted": false
- },
- {
   "t": 1798142505.4413779,
   "src": "Ukraine, Russia say Christmas truce largely holding despite violations reported by both sides",
   "headline": "(dup) Ukraine, Russia say Christmas truce largely holding despite violations reported by both sides",
@@ -385,5 +370,14 @@
   "posted": true,
   "link": "https://www.theguardian.com/world/2026/dec/26/kyiv-hit-missiles-after-christmas-ceasefire-ends-russia",
   "msg_id": 444
+ },
+ {
+  "t": 1798270305.7632608,
+  "src": "Andrij Melnyk nennt AfD »fünfte Kolonne« Putins in Deutschland",
+  "headline": "🇩🇪 Андрій Мельник назвав партію «Альтернатива для Німеччини» «п'ятою колоною» Путіна",
+  "summary": "🇩🇪 Андрій Мельник назвав партію «Альтернатива для Німеччини» «п'ятою колоною» Путіна Дипломат та нинішній посол України в ООН Андрій Мельник висловив глибоке занепокоєння щодо майбутнього європейської підтримки Києва на тлі зростання політичних рейтингів ультраправої партії «Альтернатива для Німеччини» (AfD).",
+  "posted": true,
+  "link": "https://www.spiegel.de/politik/deutschland/andrij-melnyk-nennt-afd-fuenfte-kolonne-putins-in-deutschland-a-1b985ee3-70ae-4371-8bab-6fadd2eb5ee3#ref=rss",
+  "msg_id": 445
  }
 ]
