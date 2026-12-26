@@ -1,92 +1,5 @@
 [
  {
-  "t": 1798110972.717988,
-  "src": "'Unique opportunity' — Europe wants Christmas ceasefire in Ukraine to last beyond holidays",
-  "headline": "(dup) 'Unique opportunity' — Europe wants Christmas ceasefire in Ukraine to last beyond holidays",
-  "posted": false
- },
- {
-  "t": 1798111018.4925256,
-  "src": "Former UK defence secretary summoned to appear in Russian court on terrorism charges",
-  "headline": "⚖️ У Росії викликали до суду колишнього міністра оборони Великої Британії Бена Воллеса",
-  "summary": "⚖️ У Росії викликали до суду колишнього міністра оборони Великої Британії Бена Воллеса Басманний суд Москви викликав колишнього очільника британського Міністерства оборони Бена Воллеса за звинуваченнями у «тероризмі». Російська сторона ініціювала провадження через жорстку позицію ексчиновника та активну військову підтримку України з боку Лондона.",
-  "posted": true,
-  "link": "https://www.independent.co.uk/news/uk/politics/ben-wallace-putin-moscow-ukraine-war-b3108056.html",
-  "msg_id": 410
- },
- {
-  "t": 1798111898.4538274,
-  "src": "Serbia's new leaders face the challenge of resolving Kosovo dispute",
-  "headline": "🇷🇸 Новий уряд Сербії постане перед викликом врегулювання суперечки з Косовом",
-  "summary": "🇷🇸 Новий уряд Сербії постане перед викликом врегулювання суперечки з Косовом У Сербії сформують новий уряд, до якого увійдуть лідери студентського руху країни. Основним завданням для нового керівництва стане вирішення тривалого територіального та політичного конфлікту з Косовом.",
-  "posted": true,
-  "link": "https://www.independent.co.uk/news/serbia-kosovo-aleksandar-vucic-european-union-belgrade-b3108102.html",
-  "msg_id": 411
- },
- {
-  "t": 1798112806.39461,
-  "src": "Holiday travel faces major chaos. And, temporary ceasefire begins in Ukraine, Russia",
-  "headline": "❄️ Святковий хаос у США та тимчасове припинення вогню в Україні",
-  "summary": "❄️ Святковий хаос у США та тимчасове припинення вогню в Україні На Східному узбережжі США потужний зимовий шторм спричинив масштабні збої в авіасполученні напередодні свят. Через негоду було скасовано та затримано тисячі авіарейсів по всій країні.",
-  "posted": true,
-  "link": "https://www.npr.org/2026/12/24/g-s1-161032/up-first-newsletter-holiday-travel-disruptions-economy-ukraine-russia-ceasefires",
-  "msg_id": 412
- },
- {
-  "t": 1798112813.008563,
-  "src": "Russian attacks kill 14, injure 93 across Ukraine over past day, leaving thousands without power on Christmas Eve",
-  "headline": "(dup) Russian attacks kill 14, injure 93 across Ukraine over past day, leaving thousands without power on Christmas Eve",
-  "posted": false
- },
- {
-  "t": 1798114576.706031,
-  "src": "Ben Wallace summoned to appear at military court hearing in Moscow",
-  "headline": "(dup) Ben Wallace summoned to appear at military court hearing in Moscow",
-  "posted": false
- },
- {
-  "t": 1798117315.901641,
-  "src": "Ukraine and European allies call for 48-hour truce to extend into January",
-  "headline": "🕊 Україна та європейські союзники пропонують продовжити перемир'я до січня",
-  "summary": "🕊 Україна та європейські союзники пропонують продовжити перемир'я до січня Київ разом із низкою партнерів, зокрема Великою Британією та Францією, виступив із пропозицією продовжити поточний режим припинення вогню щонайменше на два тижні — з можливістю його подальшої пролонгації у січні.",
-  "posted": true,
-  "link": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss",
-  "msg_id": 413
- },
- {
-  "t": 1798119997.6624177,
-  "src": "Nobel Peace Prize laureate discusses Christmas in Ukraine amid ongoing war",
-  "headline": "🎄 Різдво в умовах війни: Олександра Матвійчук про стійкість українців для NPR",
-  "summary": "🎄 Різдво в умовах війни: Олександра Матвійчук про стійкість українців для NPR Українська правозахисниця та лауреатка Нобелівської премії миру Олександра Матвійчук в інтерв'ю виданню NPR розповіла, як громадяни України зустрічають чергове Різдво в умовах триваючої повномасштабної агресії Росії.",
-  "posted": true,
-  "link": "https://www.npr.org/2026/12/24/nx-s1-6089999/nobel-peace-prize-laureate-discusses-christmas-in-ukraine-amid-ongoing-war",
-  "msg_id": 414
- },
- {
-  "t": 1798120903.295147,
-  "src": "Zelensky says Russia has violated Christmas ceasefire with shelling and drone attacks",
-  "headline": "(dup) Zelensky says Russia has violated Christmas ceasefire with shelling and drone attacks",
-  "posted": false
- },
- {
-  "t": 1798120907.0744722,
-  "src": "Russia accused of breaking Christmas ceasefire on Ukraine frontline",
-  "headline": "(dup) Russia accused of breaking Christmas ceasefire on Ukraine frontline",
-  "posted": false
- },
- {
-  "t": 1798120910.6303408,
-  "src": "Trump's Christmas ceasefire faces 1st-day violations as Ukraine reports Russian attacks",
-  "headline": "(dup) Trump's Christmas ceasefire faces 1st-day violations as Ukraine reports Russian attacks",
-  "posted": false
- },
- {
-  "t": 1798123572.3883815,
-  "src": "Russia and Ukraine accuse each other of violating Christmas ceasefire",
-  "headline": "(dup) Russia and Ukraine accuse each other of violating Christmas ceasefire",
-  "posted": false
- },
- {
   "t": 1798125417.8927402,
   "src": "Hours into holiday ceasefire, Ukraine and Russia allege violations",
   "headline": "🕊️ Україна та РФ заявили про порушення «різдвяного перемир'я» вже через кілька годин після його початку",
@@ -477,6 +390,18 @@
   "t": 1798239705.5479307,
   "src": "Nato to bolster defences after suspected Russian missile shot down over Finland",
   "headline": "(dup) Nato to bolster defences after suspected Russian missile shot down over Finland",
+  "posted": false
+ },
+ {
+  "t": 1798254106.1852262,
+  "src": "Ukraine: Gleich nach der Waffenruhe fallen wieder Bomben",
+  "headline": "(dup) Ukraine: Gleich nach der Waffenruhe fallen wieder Bomben",
+  "posted": false
+ },
+ {
+  "t": 1798254109.8283393,
+  "src": "Russia Hammers Kyiv Minutes After Cease-Fire Ends",
+  "headline": "(dup) Russia Hammers Kyiv Minutes After Cease-Fire Ends",
   "posted": false
  }
 ]
