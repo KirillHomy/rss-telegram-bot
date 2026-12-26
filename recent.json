@@ -424,5 +424,23 @@
   "src": "Ukraine: Several Russian strikes reported after Christmas truce ends",
   "headline": "(dup) Ukraine: Several Russian strikes reported after Christmas truce ends",
   "posted": false
+ },
+ {
+  "t": 1798292837.330062,
+  "src": "‘I deserted Russian army after paying $60,000 to dodge the frontline’",
+  "headline": "🪖 «Я дезертирував із російської армії, сплативши $60 000 за можливість утекти з передової»",
+  "summary": "🪖 «Я дезертирував із російської армії, сплативши $60 000 за можливість утекти з передової» Російський військовослужбовець, який брав участь у війні проти України протягом 18 місяців, дезертирував із фронту, віддавши всі заощадження своєї родини на хабарі вищому командуванню. Про це він розповів у ексклюзивному інтерв'ю виданню The Independent.",
+  "posted": true,
+  "link": "https://www.independent.co.uk/news/world/europe/russia-soldier-deserter-ukraine-corruption-b3096135.html",
+  "msg_id": 450
+ },
+ {
+  "t": 1798292960.6912014,
+  "src": "Inside the underground network helping thousands of Russian soldiers desert the Ukraine war",
+  "headline": "🚪 Як працює підпільна мережа, що допомагає російським військовим дезертирувати з війни",
+  "summary": "🚪 Як працює підпільна мережа, що допомагає російським військовим дезертирувати з війни Видання The Independent розповіло про діяльність підпільної організації «Ідіте лісом» (Get Lost), заснованої Григорієм Свердліним. Ініціатива допомагає росіянам уникати мобілізації та дезертирувати зі складу збройних сил РФ, щоб не брати участі у війні проти України.",
+  "posted": true,
+  "link": "https://www.independent.co.uk/news/world/europe/get-lost-russia-ukraine-war-b3103835.html",
+  "msg_id": 451
  }
 ]
