@@ -1,14 +1,5 @@
 [
  {
-  "t": 1798165928.9233446,
-  "src": "Inside Ukraine's Tuzly Lagoons National Park, where nature bears the scars of war",
-  "headline": "🌊 Нацпарк «Тузлівські лимани» відчуває наслідки війни: як бойові дії вплинули на природу Одещини",
-  "summary": "🌊 Нацпарк «Тузлівські лимани» відчуває наслідки війни: як бойові дії вплинули на природу Одещини Національний природний парк «Тузлівські лимани», розташований в Одеській області, продовжує зазнавати екологічних та інфраструктурних трансформацій через повномасштабне російське вторгнення. З перших днів війни територія заповідника перетворилася на один із рубежів оборони південного регіону.",
-  "posted": true,
-  "link": "https://www.lemonde.fr/en/international/article/2026/12/25/inside-ukraine-s-tuzly-lagoons-national-park-where-nature-bears-the-scars-of-war_6812401_4.html",
-  "msg_id": 420
- },
- {
   "t": 1798172171.832122,
   "src": "Krieg gegen die Ukraine: Waffenruhe weiterhin größtenteils intakt",
   "headline": "(dup) Krieg gegen die Ukraine: Waffenruhe weiterhin größtenteils intakt",
@@ -447,6 +438,12 @@
   "t": 1798295485.432717,
   "src": "Russia restarts strikes across Ukraine",
   "headline": "(dup) Russia restarts strikes across Ukraine",
+  "posted": false
+ },
+ {
+  "t": 1798298171.1467328,
+  "src": "Finland investigates suspected Russian airspace violation on Christmas evening, minister says",
+  "headline": "(dup) Finland investigates suspected Russian airspace violation on Christmas evening, minister says",
   "posted": false
  }
 ]
