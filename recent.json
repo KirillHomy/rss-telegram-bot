@@ -1,14 +1,5 @@
 [
  {
-  "t": 1798181216.0894277,
-  "src": "Pope Leo prays for peace as world celebrates Christmas",
-  "headline": "🕊 Папа Лев XIV закликав до миру під час Різдвяної літургії",
-  "summary": "🕊 Папа Лев XIV закликав до миру під час Різдвяної літургії Під час урочистої меси в четвер Папа Римський Лев XIV звернувся до вірян із молитвою про те, щоб «різдвяний мир» поширився по всьому світу. Це звернення відбулося напередодні його традиційного благословення Urbi et Orbi («Місту та світу»), запланованого на п'ятницю.",
-  "posted": true,
-  "link": "https://www.france24.com/en/europe/20261225-pope-leo-prays-for-peace-as-world-celebrates-christmas",
-  "msg_id": 422
- },
- {
   "t": 1798185699.670137,
   "src": "General Staff: Russia has lost 1,704,626 troops in Ukraine since Feb. 24, 2022",
   "headline": "(dup) General Staff: Russia has lost 1,704,626 troops in Ukraine since Feb. 24, 2022",
@@ -502,5 +493,14 @@
   "src": "Ukraine's Lviv-Kremenchuk night train on Christmas Eve: 'I only wish for one thing: a sky without Russian missiles'",
   "headline": "(dup) Ukraine's Lviv-Kremenchuk night train on Christmas Eve: 'I only wish for one thing: a sky without Russian missiles'",
   "posted": false
+ },
+ {
+  "t": 1798311734.3460472,
+  "src": "UK could see ‘huge uptick’ in individual cyber attacks following wave of data breaches, warn experts",
+  "headline": "⚠️ Велика Британія очікує на сплеск кібератак після серії витоків даних",
+  "summary": "⚠️ Велика Британія очікує на сплеск кібератак після серії витоків даних У Великій Британії прогнозують різке зростання кількості персональних кібератак. Експерти з кібербезпеки попереджають, що серія масштабних витоків даних останнього часу створила сприятливі умови для зловмисників, які можуть використати вкрадену інформацію проти окремих громадян.",
+  "posted": true,
+  "link": "https://www.independent.co.uk/news/uk/home-news/uk-cyber-attacks-data-breaches-uptick-b3108653.html",
+  "msg_id": 465
  }
 ]
