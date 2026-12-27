@@ -1,17 +1,5 @@
 [
  {
-  "t": 1798236972.0137918,
-  "src": "Ukraine-Krieg: Weihnachts-Waffenruhe offiziell beendet",
-  "headline": "(dup) Ukraine-Krieg: Weihnachts-Waffenruhe offiziell beendet",
-  "posted": false
- },
- {
-  "t": 1798237890.6462433,
-  "src": "Russia launches ballistic missiles at Kyiv shortly after Christmas ceasefire ends",
-  "headline": "(dup) Russia launches ballistic missiles at Kyiv shortly after Christmas ceasefire ends",
-  "posted": false
- },
- {
   "t": 1798238791.1351652,
   "src": "Finnland meldet weitere mutmaßliche Verletzung des Luftraums durch Russland",
   "headline": "🇫🇮 Фінляндія заявила про чергове ймовірне порушення повітряного простору з боку Росії",
@@ -403,5 +391,14 @@
   "posted": true,
   "link": "https://www.nytimes.com/2026/12/27/world/europe/ukraine-russia-war-world.html",
   "msg_id": 478
+ },
+ {
+  "t": 1798368385.668881,
+  "src": "Russia ‘hacked thousands of flights with false GPS locations’",
+  "headline": "⚠️ Росію звинувачують у масовому фальсифікуванні GPS-даних для комерційних рейсів",
+  "summary": "⚠️ Росію звинувачують у масовому фальсифікуванні GPS-даних для комерційних рейсів Російські системи електронної боротьби причетні до тисяч випадків глушіння та підробки сигналів GPS для комерційних літаків. Унаслідок масштабного глушіння навігаційні системи цивільної авіації отримували хибні координати, що змушувало їх відображати неправильне місцерозташування.",
+  "posted": true,
+  "link": "https://www.independent.co.uk/news/world/europe/russia-hacking-gps-locations-commercial-flights-b3108783.html",
+  "msg_id": 480
  }
 ]
