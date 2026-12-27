@@ -1,11 +1,5 @@
 [
  {
-  "t": 1798274764.8043067,
-  "src": "General Staff: Russia has lost 1,705,641 troops in Ukraine since Feb. 24, 2022",
-  "headline": "(dup) General Staff: Russia has lost 1,705,641 troops in Ukraine since Feb. 24, 2022",
-  "posted": false
- },
- {
   "t": 1798277490.695475,
   "src": "Russia hits Kyiv with missiles after Christmas truce ends",
   "headline": "(dup) Russia hits Kyiv with missiles after Christmas truce ends",
@@ -469,5 +463,14 @@
   "posted": true,
   "link": "https://kyivindependent.com/russia-attacks-volyn-oblast-in-western-ukraine-killing-1-injuring-1/",
   "msg_id": 493
+ },
+ {
+  "t": 1798406017.6266556,
+  "src": "Russian strikes kill at least 12 in Ukraine as neighbouring countries report airspace incursions",
+  "headline": "🚨 Масовані російські удари по Україні: щонайменше 12 загиблих та порушення повітряного простору сусідніх держав",
+  "summary": "🚨 Масовані російські удари по Україні: щонайменше 12 загиблих та порушення повітряного простору сусідніх держав У неділю внаслідок чергової серії російських атак по території України загинули щонайменше 12 осіб, повідомляє офіційна влада. На тлі стагнації сухопутної лінії фронту обидві сторони продовжують активно застосовувати далекобійне озброєння та безпілотники.",
+  "posted": true,
+  "link": "https://www.france24.com/en/europe/20261227-russian-strikes-kill-at-least-12-in-ukraine-as-neighbouring-countries-report-airspace-incursions",
+  "msg_id": 494
  }
 ]
