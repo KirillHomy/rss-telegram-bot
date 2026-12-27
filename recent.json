@@ -1,17 +1,5 @@
 [
  {
-  "t": 1798254106.1852262,
-  "src": "Ukraine: Gleich nach der Waffenruhe fallen wieder Bomben",
-  "headline": "(dup) Ukraine: Gleich nach der Waffenruhe fallen wieder Bomben",
-  "posted": false
- },
- {
-  "t": 1798254109.8283393,
-  "src": "Russia Hammers Kyiv Minutes After Cease-Fire Ends",
-  "headline": "(dup) Russia Hammers Kyiv Minutes After Cease-Fire Ends",
-  "posted": false
- },
- {
   "t": 1798261395.1185825,
   "src": "En Ukraine, les crimes de guerre contre l’environnement, terrain d’une bataille judiciaire sans précédent",
   "headline": "🌱 Екоцид в Україні: безпрецедентна юридична боротьба за воєнні злочини проти довкілля",
@@ -418,5 +406,14 @@
   "posted": true,
   "link": "https://kyivindependent.com/suspected-russian-drone-crashes-explodes-in-moldova-near-border-with-ukraine-amid-overnight-attack/",
   "msg_id": 485
+ },
+ {
+  "t": 1798384585.2966552,
+  "src": "Russian drone attacks on residential buildings in Kremenchuk kill 1, injure 26",
+  "headline": "🚨 Удар російських дронів по Кременчуку: одна людина загинула, 26 поранено",
+  "summary": "🚨 Удар російських дронів по Кременчуку: одна людина загинула, 26 поранено Унаслідок нічної атаки російських безпілотників по житлових будинках у Кременчуці загинула одна особа, ще 26 цивільних дістали поранення різного ступеня тяжкості.",
+  "posted": true,
+  "link": "https://kyivindependent.com/russian-drone-attacks-on-residential-buildings-in-kremenchuk-kill-1-injure-26/",
+  "msg_id": 486
  }
 ]
