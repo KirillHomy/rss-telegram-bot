@@ -1,11 +1,5 @@
 [
  {
-  "t": 1798222569.8436012,
-  "src": "Two killed in Russian attacks on Ukraine as both sides accuse each other of ceasefire violations",
-  "headline": "(dup) Two killed in Russian attacks on Ukraine as both sides accuse each other of ceasefire violations",
-  "posted": false
- },
- {
   "t": 1798232501.2569418,
   "src": "Serbien: Präsidentschaftskandidat Radomir Saicic warnt nach Explosion in Sprengstoffwerk nahe Belgrad vor Vorwürfen gegen Russland",
   "headline": "(dup) Serbien: Präsidentschaftskandidat Radomir Saicic warnt nach Explosion in Sprengstoffwerk nahe Belgrad vor Vorwürfen gegen Russland",
@@ -367,5 +361,14 @@
   "posted": true,
   "link": "https://www.independent.co.uk/news/aleksandar-vucic-serbia-belgrade-dmitry-peskov-serbian-progressive-party-b3108755.html",
   "msg_id": 475
+ },
+ {
+  "t": 1798356787.56382,
+  "src": "Ukraine-Krieg: SPD-Generalsekretär Tim Klüssendorf kündigt Kurswechsel in der Außenpolitik an",
+  "headline": "🇩🇪 Зміна курсу у зовнішній політиці Німеччини: в СДПН анонсують нові дискусії",
+  "summary": "🇩🇪 Зміна курсу у зовнішній політиці Німеччини: в СДПН анонсують нові дискусії Генеральний секретар Соціал-демократичної партії Німеччини (СДПН) Тім Клюссендорф заявив про можливий перегляд підходів партії до зовнішньої політики та питань безпеки на тлі триваючої війни в Україні.",
+  "posted": true,
+  "link": "https://www.spiegel.de/politik/deutschland/ukraine-krieg-spd-generalsekretaer-tim-kluessendorf-kuendigt-kurswechsel-in-der-aussenpolitik-an-a-39494b0c-891f-49f6-ad62-b799c0b25435#ref=rss",
+  "msg_id": 476
  }
 ]
