@@ -1,23 +1,5 @@
 [
  {
-  "t": 1798204600.6191509,
-  "src": "Trump says Ukraine 'desperately' needs Patriot missiles, Bloomberg reports, gives no details on delivery",
-  "headline": "🚨 Дональд Трамп заявив, що Україна «відчайдушно потребує» ракет для систем Patriot",
-  "summary": "🚨 Дональд Трамп заявив, що Україна «відчайдушно потребує» ракет для систем Patriot Президент США Дональд Трамп зазначив, що Україна має критичну потребу в ракетах-перехоплювачах до систем протиповітряної оборони Patriot. Про це повідомляє видання Bloomberg.",
-  "posted": true,
-  "link": "https://kyivindependent.com/trump-says-ukraine-desperately-needs-patriot-missiles-bloomberg-reports-gives-no-details-on-delivery/",
-  "msg_id": 433
- },
- {
-  "t": 1798204721.3539226,
-  "src": "OTAN : à la base de Norfolk, aux Etats-Unis, les alliés ont les yeux rivés sur la péninsule russe de Kola et le Groenland",
-  "headline": "🌐 НАТО посилює контроль над Арктикою: увага союзників зосереджена на Кольському півострові та Гренландії",
-  "summary": "🌐 НАТО посилює контроль над Арктикою: увага союзників зосереджена на Кольському півострові та Гренландії Союзники по НАТО активізують спостереження та військову присутність у північному регіоні, зокрема в районі російського Кольського півострова та Гренландії. Командування об'єднаних сил НАТО у Норфолку (США) відіграє ключову роль у координації дій військово-морських і повітряних сил у Північній А",
-  "posted": true,
-  "link": "https://www.lemonde.fr/international/article/2026/12/25/otan-a-la-base-de-norfolk-aux-etats-unis-les-allies-ont-les-yeux-rives-sur-la-peninsule-russe-de-kola-et-le-groenland_6825264_3210.html",
-  "msg_id": 434
- },
- {
   "t": 1798207369.4458196,
   "src": "Vladimir Putin claims his camera was cut during major G20 meeting",
   "headline": "Володимир Путін заявив про цензуру на саміті G20 🎥",
@@ -415,5 +397,14 @@
   "posted": true,
   "link": "https://kyivindependent.com/ukrainian-fp-7-missile-reportedly-strikes-russian-electronics-manufacturing-plant-in-bryansk-oblast/",
   "msg_id": 468
+ },
+ {
+  "t": 1798337009.8854241,
+  "src": "OSZE einigt sich auf Vorsitzstaaten für die kommenden vier Jahre",
+  "headline": "🏛 ОБСЄ узгодила країни-голови на наступні чотири роки",
+  "summary": "🏛 ОБСЄ узгодила країни-голови на наступні чотири роки Організація з безпеки та співробітництва в Європі (ОБСЄ) досягла компромісу щодо держав, які по черзі обійматимуть посаду голови організації протягом наступних чотирьох років. Проривне рішення було ухвалене наприкінці року.",
+  "posted": true,
+  "link": "https://www.tagesschau.de/ausland/europa/osze-vorsitz-102.html",
+  "msg_id": 469
  }
 ]
