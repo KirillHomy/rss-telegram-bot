@@ -340,5 +340,32 @@
   "posted": true,
   "link": "https://kyivindependent.com/media-investigation-identifies-over-300-000-russian-soldiers-killed-in-ukraine/",
   "msg_id": 470
+ },
+ {
+  "t": 1798352172.9685,
+  "src": "‘There is nothing left’: a Ukrainian woman’s escape from Russian-occupied Oleshky",
+  "headline": "🇪🇺 «Нічого не залишилося»: історія втечі україннки з окупованих Олешок",
+  "summary": "🇪🇺 «Нічого не залишилося»: історія втечі україннки з окупованих Олешок Видання The Guardian опублікувало історію Надії Негри, якій вдалося виїхати з тимчасово окупованого містечка Олешки на Херсонщині. За її словами, у перші місяці окупації російські військові поводилися стримано, проте з часом ситуація радикально змінилася, а терор мирного населення посилився.",
+  "posted": true,
+  "link": "https://www.theguardian.com/world/2026/dec/27/there-is-nothing-left-a-ukrainian-womans-escape-from-russian-occupied-oleshky",
+  "msg_id": 471
+ },
+ {
+  "t": 1798352293.8536906,
+  "src": "Deadlock, denial and disowning war: how international law was undermined in 2026",
+  "headline": "🌍 Криза міжнародного права: підсумки 2026 року у світовій безпеці",
+  "summary": "🌍 Криза міжнародного права: підсумки 2026 року у світовій безпеці 2026 рік позначився глобальною ескалацією збройних конфліктів, початком нової гонки ядерних озброєнь та участю США у війні Ізраїлю проти Ірану. На тлі цих подій міжнародна система стримування та верховенства права зазнала серйозної кризи через нездатність або небажання відповідальних гравців дотримуватися встановлених норм.",
+  "posted": true,
+  "link": "https://www.theguardian.com/news/2026/dec/27/deadlock-denial-disowning-war-international-law-2026",
+  "msg_id": 473
+ },
+ {
+  "t": 1798352414.551636,
+  "src": "Serbia votes in presidential election in the wake of deadly factory blasts",
+  "headline": "🗳 У Сербії проходять президентські вибори на тлі нещодавніх трагічних подій",
+  "summary": "🗳 У Сербії проходять президентські вибори на тлі нещодавніх трагічних подій У Сербії розпочалося голосування на президентських виборах. Виборчий процес відбувається на тлі суспільного напруження, спричиненого нещодавніми вибухами на заводі, які призвели до людських жертв.",
+  "posted": true,
+  "link": "https://www.independent.co.uk/news/aleksandar-vucic-serbia-belgrade-dmitry-peskov-serbian-progressive-party-b3108755.html",
+  "msg_id": 475
  }
 ]
