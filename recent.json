@@ -1,23 +1,5 @@
 [
  {
-  "t": 1798234295.629865,
-  "src": "Pope Leo prays for children in Ukraine, Gaza and Sudan in Christmas blessing",
-  "headline": "(dup) Pope Leo prays for children in Ukraine, Gaza and Sudan in Christmas blessing",
-  "posted": false
- },
- {
-  "t": 1798234302.0590255,
-  "src": "Christmas truce between Russia and Ukraine ends with no reports of major strikes",
-  "headline": "(dup) Christmas truce between Russia and Ukraine ends with no reports of major strikes",
-  "posted": false
- },
- {
-  "t": 1798235166.2561789,
-  "src": "Weihnachts-Waffenruhe im Ukraine-Krieg offiziell zu Ende",
-  "headline": "(dup) Weihnachts-Waffenruhe im Ukraine-Krieg offiziell zu Ende",
-  "posted": false
- },
- {
   "t": 1798236972.0137918,
   "src": "Ukraine-Krieg: Weihnachts-Waffenruhe offiziell beendet",
   "headline": "(dup) Ukraine-Krieg: Weihnachts-Waffenruhe offiziell beendet",
@@ -394,5 +376,32 @@
   "src": "Poland says Russian drone flew 20km inside its airspace",
   "headline": "(dup) Poland says Russian drone flew 20km inside its airspace",
   "posted": false
+ },
+ {
+  "t": 1798365696.9093478,
+  "src": "Russian attacks kill 10, injure 36 across Ukraine over past day, leaving six regions partially without power",
+  "headline": "(dup) Russian attacks kill 10, injure 36 across Ukraine over past day, leaving six regions partially without power",
+  "posted": false
+ },
+ {
+  "t": 1798365704.1304224,
+  "src": "OSCE reaches deal for future chairmanship after diplomatic deadlock",
+  "headline": "(dup) OSCE reaches deal for future chairmanship after diplomatic deadlock",
+  "posted": false
+ },
+ {
+  "t": 1798365710.7608957,
+  "src": "Drone that crashed in southeastern Poland was likely Russian, Polish minister says",
+  "headline": "(dup) Drone that crashed in southeastern Poland was likely Russian, Polish minister says",
+  "posted": false
+ },
+ {
+  "t": 1798365742.5219793,
+  "src": "How Ukraine Is Fighting Russia Around the World",
+  "headline": "🌍 Як Україна веде боротьбу проти Росії по всьому світу",
+  "summary": "🌍 Як Україна веде боротьбу проти Росії по всьому світу Україна розширює географію протистояння з РФ, завдаючи ударів по російських об'єктах та транспортних активах далеко за межами власного кордону. Зокрема, супутникові знімки зафіксували палаюче російське судно в лівійському порту Бенгазі — відповідальність за цю операцію взяла на себе українська сторона.",
+  "posted": true,
+  "link": "https://www.nytimes.com/2026/12/27/world/europe/ukraine-russia-war-world.html",
+  "msg_id": 478
  }
 ]
