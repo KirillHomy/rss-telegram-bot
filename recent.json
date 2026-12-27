@@ -1,14 +1,5 @@
 [
  {
-  "t": 1798270305.7632608,
-  "src": "Andrij Melnyk nennt AfD »fünfte Kolonne« Putins in Deutschland",
-  "headline": "🇩🇪 Андрій Мельник назвав партію «Альтернатива для Німеччини» «п'ятою колоною» Путіна",
-  "summary": "🇩🇪 Андрій Мельник назвав партію «Альтернатива для Німеччини» «п'ятою колоною» Путіна Дипломат та нинішній посол України в ООН Андрій Мельник висловив глибоке занепокоєння щодо майбутнього європейської підтримки Києва на тлі зростання політичних рейтингів ультраправої партії «Альтернатива для Німеччини» (AfD).",
-  "posted": true,
-  "link": "https://www.spiegel.de/politik/deutschland/andrij-melnyk-nennt-afd-fuenfte-kolonne-putins-in-deutschland-a-1b985ee3-70ae-4371-8bab-6fadd2eb5ee3#ref=rss",
-  "msg_id": 445
- },
- {
   "t": 1798274764.8043067,
   "src": "General Staff: Russia has lost 1,705,641 troops in Ukraine since Feb. 24, 2022",
   "headline": "(dup) General Staff: Russia has lost 1,705,641 troops in Ukraine since Feb. 24, 2022",
@@ -463,5 +454,11 @@
   "posted": true,
   "link": "https://kyivindependent.com/slovak-government-plane-lands-in-moscow-amid-reports-that-pm-fico-planning-another-putin-visit/",
   "msg_id": 492
+ },
+ {
+  "t": 1798401712.326136,
+  "src": "Finlande : l’engin volant abattu était bien un « missile russe Kh-101 », confirme l’enquête technique",
+  "headline": "(dup) Finlande : l’engin volant abattu était bien un « missile russe Kh-101 », confirme l’enquête technique",
+  "posted": false
  }
 ]
