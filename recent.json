@@ -1,11 +1,5 @@
 [
  {
-  "t": 1798232501.2569418,
-  "src": "Serbien: Präsidentschaftskandidat Radomir Saicic warnt nach Explosion in Sprengstoffwerk nahe Belgrad vor Vorwürfen gegen Russland",
-  "headline": "(dup) Serbien: Präsidentschaftskandidat Radomir Saicic warnt nach Explosion in Sprengstoffwerk nahe Belgrad vor Vorwürfen gegen Russland",
-  "posted": false
- },
- {
   "t": 1798234295.629865,
   "src": "Pope Leo prays for children in Ukraine, Gaza and Sudan in Christmas blessing",
   "headline": "(dup) Pope Leo prays for children in Ukraine, Gaza and Sudan in Christmas blessing",
@@ -387,6 +381,12 @@
   "t": 1798361168.2311985,
   "src": "Poland says another Russian drone breached airspace as NATO watches borders",
   "headline": "(dup) Poland says another Russian drone breached airspace as NATO watches borders",
+  "posted": false
+ },
+ {
+  "t": 1798362962.3211434,
+  "src": "Zelensky fears Russia is planning large-scale attack before New Year ceasefire",
+  "headline": "(dup) Zelensky fears Russia is planning large-scale attack before New Year ceasefire",
   "posted": false
  }
 ]
