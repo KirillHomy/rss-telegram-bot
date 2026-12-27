@@ -1,20 +1,5 @@
 [
  {
-  "t": 1798238791.1351652,
-  "src": "Finnland meldet weitere mutmaßliche Verletzung des Luftraums durch Russland",
-  "headline": "🇫🇮 Фінляндія заявила про чергове ймовірне порушення повітряного простору з боку Росії",
-  "summary": "🇫🇮 Фінляндія заявила про чергове ймовірне порушення повітряного простору з боку Росії Міністерство оборони Фінляндії повідомило про можливе порушення повітряного простору країни російським військовим літаком. Гельсінкі фіксує вже не перший подібний інцидент за останній час.",
-  "posted": true,
-  "link": "https://www.spiegel.de/ausland/finnland-meldet-weitere-mutmassliche-verletzung-des-luftraums-durch-russland-a-b55841a8-d6c7-479b-a125-c9586230212a#ref=rss",
-  "msg_id": 441
- },
- {
-  "t": 1798239705.5479307,
-  "src": "Nato to bolster defences after suspected Russian missile shot down over Finland",
-  "headline": "(dup) Nato to bolster defences after suspected Russian missile shot down over Finland",
-  "posted": false
- },
- {
   "t": 1798254106.1852262,
   "src": "Ukraine: Gleich nach der Waffenruhe fallen wieder Bomben",
   "headline": "(dup) Ukraine: Gleich nach der Waffenruhe fallen wieder Bomben",
@@ -400,5 +385,11 @@
   "posted": true,
   "link": "https://www.independent.co.uk/news/world/europe/russia-hacking-gps-locations-commercial-flights-b3108783.html",
   "msg_id": 480
+ },
+ {
+  "t": 1798372942.032727,
+  "src": "GPS-Spoofing: Russische Hacker sollen Daten von mehr als 2000 britischen Flügen manipuliert haben",
+  "headline": "(dup) GPS-Spoofing: Russische Hacker sollen Daten von mehr als 2000 britischen Flügen manipuliert haben",
+  "posted": false
  }
 ]
