@@ -1,80 +1,5 @@
 [
  {
-  "t": 1798207369.4458196,
-  "src": "Vladimir Putin claims his camera was cut during major G20 meeting",
-  "headline": "Володимир Путін заявив про цензуру на саміті G20 🎥",
-  "summary": "Володимир Путін заявив про цензуру на саміті G20 🎥 Російський лідер стверджує, що під час однієї з ключових зустрічей G20 трансляцію за участю російської делегації було навмисно обрізано. За словами Путіна, він демонстрував «надзвичайну дисципліну» та був готовий вислухати критику на адресу Москви з боку інших світових лідерів.",
-  "posted": true,
-  "link": "https://www.independent.co.uk/news/world/europe/putin-g20-russia-camera-cut-trump-b3108390.html",
-  "msg_id": 436
- },
- {
-  "t": 1798208169.865465,
-  "src": "Object shot down in Finnish airspace 'highly likely' Russian Kh-101 cruise missile, Stubb says",
-  "headline": "(dup) Object shot down in Finnish airspace 'highly likely' Russian Kh-101 cruise missile, Stubb says",
-  "posted": false
- },
- {
-  "t": 1798209970.7393868,
-  "src": "Flugkörper über Finnland abgeschossen – er soll aus Russland stammen",
-  "headline": "(dup) Flugkörper über Finnland abgeschossen – er soll aus Russland stammen",
-  "posted": false
- },
- {
-  "t": 1798209974.431181,
-  "src": "Finland says it downed a suspected Russian cruise missile carrying explosives",
-  "headline": "(dup) Finland says it downed a suspected Russian cruise missile carrying explosives",
-  "posted": false
- },
- {
-  "t": 1798209977.862592,
-  "src": "Finland summons Russian ambassador after 'serious and exceptional' violation of country's airspace",
-  "headline": "(dup) Finland summons Russian ambassador after 'serious and exceptional' violation of country's airspace",
-  "posted": false
- },
- {
-  "t": 1798210910.1145897,
-  "src": "SpaceX admits to restricting Starlink, hindering Kyiv's offensive and defensive capabilities",
-  "headline": "(dup) SpaceX admits to restricting Starlink, hindering Kyiv's offensive and defensive capabilities",
-  "posted": false
- },
- {
-  "t": 1798211773.7093875,
-  "src": "Ukraine: Zweitägige Waffenruhe bringt Familien in Charkiw kurze Atempause",
-  "headline": "(dup) Ukraine: Zweitägige Waffenruhe bringt Familien in Charkiw kurze Atempause",
-  "posted": false
- },
- {
-  "t": 1798212771.7628567,
-  "src": "Russia reopens, then closes Crimean Bridge to car traffic within hours",
-  "headline": "🌉 Ситуація навколо Кримського мосту",
-  "summary": "🌉 Ситуація навколо Кримського мосту Російська окупаційна влада тимчасово відновлювала автомобільний рух через Кримський міст, проте вже за кілька годин знову закрила його для проїзду транспорту. Причини такого рішення не уточнюються.",
-  "posted": true,
-  "link": "https://kyivindependent.com/russia-reopens-then-closes-crimean-bridge-to-car-traffic-within-hours/",
-  "msg_id": 437
- },
- {
-  "t": 1798214506.3238509,
-  "src": "Pope speaks of ‘darkness’ of war in Christmas peace plea",
-  "headline": "(dup) Pope speaks of ‘darkness’ of war in Christmas peace plea",
-  "posted": false
- },
- {
-  "t": 1798215385.155371,
-  "src": "Russian drone attack injures at least 3 in Kherson Oblast despite ceasefire, officials say",
-  "headline": "(dup) Russian drone attack injures at least 3 in Kherson Oblast despite ceasefire, officials say",
-  "posted": false
- },
- {
-  "t": 1798216316.9353635,
-  "src": "Gerhard Schröder: Ex-Bundeskanzler ruft in Weihnachtsansprache zu Frieden auf – aber erwähnt Wladimir Putin mit keiner Silbe",
-  "headline": "🎄 Герхард Шредер закликав до дипломатії щодо України, але не згадав Путіна",
-  "summary": "🎄 Герхард Шредер закликав до дипломатії щодо України, але не згадав Путіна Колишній канцлер Німеччини Герхард Шредер опублікував різдвяне відеозвернення, у якому виступив за активізацію дипломатичних зусиль для припинення війни в Україні. На тлі прикрашеної ялинки він заявив про необхідність переговорів, проте реакція на його промову в німецькому суспільстві виявилася різко неоднозначною.",
-  "posted": true,
-  "link": "https://www.spiegel.de/politik/deutschland/gerhard-schroeder-ex-bundeskanzler-ruft-in-weihnachtsansprache-zu-frieden-auf-aber-erwaehnt-wladimir-putin-mit-keiner-silbe-a-2e1837e3-0759-4e9f-bcae-cdfbda28ade9#ref=rss",
-  "msg_id": 438
- },
- {
   "t": 1798222569.8436012,
   "src": "Two killed in Russian attacks on Ukraine as both sides accuse each other of ceasefire violations",
   "headline": "(dup) Two killed in Russian attacks on Ukraine as both sides accuse each other of ceasefire violations",
@@ -406,5 +331,14 @@
   "posted": true,
   "link": "https://www.tagesschau.de/ausland/europa/osze-vorsitz-102.html",
   "msg_id": 469
+ },
+ {
+  "t": 1798349484.7801578,
+  "src": "Media investigation identifies over 300,000 Russian soldiers killed in Ukraine",
+  "headline": "📉 Понад 300 тисяч загиблих: підтверджено дані про втрати російських військових в Україні",
+  "summary": "📉 Понад 300 тисяч загиблих: підтверджено дані про втрати російських військових в Україні Російське незалежне видання «Медиазона» спільно з Російською службою BBC підтвердили загибель 300 131 російського військовослужбовця від початку повномасштабного вторгнення в Україну.",
+  "posted": true,
+  "link": "https://kyivindependent.com/media-investigation-identifies-over-300-000-russian-soldiers-killed-in-ukraine/",
+  "msg_id": 470
  }
 ]
