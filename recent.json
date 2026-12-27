@@ -1,59 +1,5 @@
 [
  {
-  "t": 1798199169.9708076,
-  "src": "Kyiv, Moscow trade blame over ceasefire violations",
-  "headline": "(dup) Kyiv, Moscow trade blame over ceasefire violations",
-  "posted": false
- },
- {
-  "t": 1798199252.746566,
-  "src": "A lot of Ukrainian books were translated in 2026. Here are 10 you should read",
-  "headline": "📚 Українська література у 2026 році: сплеск англомовних перекладів",
-  "summary": "📚 Українська література у 2026 році: сплеск англомовних перекладів 2026 рік відзначився значним зростанням кількості англомовних перекладів творів українських авторів. Міжнародні видавництва виявили високий інтерес до широкого спектра жанрів — від поезії, написаної безпосередньо на лінії фронту, до романів, що досліджують теми еміграції, родинних зв’язків та спадщини минулих імперій.",
-  "posted": true,
-  "link": "https://kyivindependent.com/many-ukrainian-books-were-translated-in-2026-here-are-10-you-should-read/",
-  "msg_id": 431
- },
- {
-  "t": 1798199373.1287768,
-  "src": "Vladimir Putin directly responds to Andy Burnham’s Ukraine stance",
-  "headline": "🌐 Володимир Путін відреагував на позицію британських політиків щодо війни в Україні",
-  "summary": "🌐 Володимир Путін відреагував на позицію британських політиків щодо війни в Україні Президент Росії Володимир Путін публічно відреагував на жорстку позицію представників Великої Британії стосовно російської агресії проти України.",
-  "posted": true,
-  "link": "https://www.independent.co.uk/news/uk/politics/putin-war-andy-burnham-russia-ukraine-b3108366.html",
-  "msg_id": 432
- },
- {
-  "t": 1798200102.6925666,
-  "src": "Russian attacks kill two in Ukraine amid claims of Christmas truce violations",
-  "headline": "(dup) Russian attacks kill two in Ukraine amid claims of Christmas truce violations",
-  "posted": false
- },
- {
-  "t": 1798200979.5578642,
-  "src": "Finlande : l’engin volant abattu mercredi était « probablement » un missile russe transportant des explosifs",
-  "headline": "(dup) Finlande : l’engin volant abattu mercredi était « probablement » un missile russe transportant des explosifs",
-  "posted": false
- },
- {
-  "t": 1798200983.225471,
-  "src": "Mystery object blasted from Finnish sky was Russian Kh-101 cruise missile, Finland’s president says",
-  "headline": "(dup) Mystery object blasted from Finnish sky was Russian Kh-101 cruise missile, Finland’s president says",
-  "posted": false
- },
- {
-  "t": 1798201887.4786556,
-  "src": "Ukraine meldet Tote und Verletzte trotz Waffenruhe",
-  "headline": "(dup) Ukraine meldet Tote und Verletzte trotz Waffenruhe",
-  "posted": false
- },
- {
-  "t": 1798201893.3223493,
-  "src": "Pope Leo XIV laments suffering of children in Ukraine, Gaza and Sudan in Christmas message",
-  "headline": "(dup) Pope Leo XIV laments suffering of children in Ukraine, Gaza and Sudan in Christmas message",
-  "posted": false
- },
- {
   "t": 1798204600.6191509,
   "src": "Trump says Ukraine 'desperately' needs Patriot missiles, Bloomberg reports, gives no details on delivery",
   "headline": "🚨 Дональд Трамп заявив, що Україна «відчайдушно потребує» ракет для систем Patriot",
@@ -460,5 +406,14 @@
   "src": "Russia preparing 'massive' strikes on Ukraine ahead of New Year's ceasefire, Zelensky says",
   "headline": "(dup) Russia preparing 'massive' strikes on Ukraine ahead of New Year's ceasefire, Zelensky says",
   "posted": false
+ },
+ {
+  "t": 1798333369.5027099,
+  "src": "Ukrainian FP-7 missile reportedly strikes Russian electronics manufacturing plant in Bryansk Oblast",
+  "headline": "💥 Українська балістична ракета FP-7 уразила завод електроніки в Брянській області РФ",
+  "summary": "💥 Українська балістична ракета FP-7 уразила завод електроніки в Брянській області РФ Українські сили завдали удару по об'єкту радіоелектронної промисловості в Брянській області Росії. За попередньою інформацією, під час атаки було використано комбінацію ракетного озброєння, зокрема новітню балістичну ракету вітчизняного виробництва FP-7.",
+  "posted": true,
+  "link": "https://kyivindependent.com/ukrainian-fp-7-missile-reportedly-strikes-russian-electronics-manufacturing-plant-in-bryansk-oblast/",
+  "msg_id": 468
  }
 ]
