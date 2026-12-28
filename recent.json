@@ -1,11 +1,5 @@
 [
  {
-  "t": 1798328766.837676,
-  "src": "Russia preparing 'massive' strikes on Ukraine ahead of New Year's ceasefire, Zelensky says",
-  "headline": "(dup) Russia preparing 'massive' strikes on Ukraine ahead of New Year's ceasefire, Zelensky says",
-  "posted": false
- },
- {
   "t": 1798333369.5027099,
   "src": "Ukrainian FP-7 missile reportedly strikes Russian electronics manufacturing plant in Bryansk Oblast",
   "headline": "💥 Українська балістична ракета FP-7 уразила завод електроніки в Брянській області РФ",
@@ -427,5 +421,14 @@
   "posted": true,
   "link": "https://kyivindependent.com/marketing-manager-store-team/",
   "msg_id": 511
+ },
+ {
+  "t": 1798458398.8155532,
+  "src": "Zelensky hails historic strikes on Russia using only Ukrainian-made missiles",
+  "headline": "🚀 Україна успішно застосувала балістичні ракети власного виробництва для ударів по території РФ",
+  "summary": "🚀 Україна успішно застосувала балістичні ракети власного виробництва для ударів по території РФ Президент України Володимир Зеленський заявив про історичне досягнення вітчизняного оборонно-промислового комплексу — успішне застосування нових українських ракет для ураження військових цілей на території Росії.",
+  "posted": true,
+  "link": "https://www.independent.co.uk/bulletin/news/ukraine-ballistic-missiles-volodymyr-zelensky-war-russia-b3109079.html",
+  "msg_id": 512
  }
 ]
