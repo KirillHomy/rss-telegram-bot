@@ -1,32 +1,5 @@
 [
  {
-  "t": 1798305397.861145,
-  "src": "The intriguing journey of a fighter for Ukraine jailed in Burkina Faso and Russia",
-  "headline": "🌍 Затримання добровольця: шлях бійця за Україну через Буркіна-Фасо та РФ",
-  "summary": "🌍 Затримання добровольця: шлях бійця за Україну через Буркіна-Фасо та РФ Французьке видання Le Monde опублікувало розслідування про складний та загадковий шлях іноземного добровольця, який брав участь у бойових діях на боці України, а згодом опинився в ув'язненні в Буркіна-Фасо та Російській Федерації.",
-  "posted": true,
-  "link": "https://www.lemonde.fr/en/le-monde-africa/article/2026/12/26/the-intriguing-journey-of-a-fighter-for-ukraine-jailed-in-burkina-faso-and-russia_6813523_124.html",
-  "msg_id": 460
- },
- {
-  "t": 1798305518.3213193,
-  "src": "Polish fighter jets intercept Russian aircraft over Baltic Sea",
-  "headline": "🇵🇱✈️ Польські винищувачі перехопили російський літак над Балтійським морем",
-  "summary": "🇵🇱✈️ Польські винищувачі перехопили російський літак над Балтійським морем Військово-повітряні сили Польщі підняли у повітря два винищувачі з авіабази в місті Мальборк для перехоплення російського літака в міжнародному повітряному просторі над Балтійським морем.",
-  "posted": true,
-  "link": "https://kyivindependent.com/polish-fighter-jets-intercept-russian-aircraft-over-baltic-sea/",
-  "msg_id": 462
- },
- {
-  "t": 1798308148.8710408,
-  "src": "Putin’s war on Ukraine is unwinnable. Europe must hold its nerve",
-  "headline": "Війна Путіна проти України є програшною: Європа має зберігати витримку — The Independent",
-  "summary": "Війна Путіна проти України є програшною: Європа має зберігати витримку — The Independent Кремлівська пропаганда більше не здатна приховувати масштаби шкоди, якої війна проти України завдає російській економіці, а також масову втрату життів молодих росіян. Редакційна колегія видання The Independent наголошує, що розпочата Кремлем агресія виявилася стратегічним тупиком, у якому Росія не здатна здобу",
-  "posted": true,
-  "link": "https://www.independent.co.uk/voices/editorials/putin-ukraine-unwinnable-war-b3107516.html",
-  "msg_id": 463
- },
- {
   "t": 1798310766.5689418,
   "src": "Ukraine's Lviv-Kremenchuk night train on Christmas Eve: 'I only wish for one thing: a sky without Russian missiles'",
   "headline": "(dup) Ukraine's Lviv-Kremenchuk night train on Christmas Eve: 'I only wish for one thing: a sky without Russian missiles'",
@@ -394,5 +367,11 @@
   "posted": true,
   "link": "https://www.theguardian.com/lifeandstyle/2026/dec/28/photographs-defined-2026-stories-behind-them",
   "msg_id": 501
+ },
+ {
+  "t": 1798438568.9332936,
+  "src": "Russian drones attack Kyiv, setting fires during waves of air raid alerts",
+  "headline": "(dup) Russian drones attack Kyiv, setting fires during waves of air raid alerts",
+  "posted": false
  }
 ]
