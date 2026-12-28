@@ -370,5 +370,35 @@
   "posted": true,
   "link": "https://www.lemonde.fr/en/economy/article/2026/12/28/eu-to-ban-russian-lng-representing-major-challenges-for-both-europe-and-russia_6814513_19.html",
   "msg_id": 505
+ },
+ {
+  "t": 1798452975.8989358,
+  "src": "Ukraine’s FP-7: The homegrown ballistic missile that gives Kyiv much-needed boost",
+  "headline": "(dup) Ukraine’s FP-7: The homegrown ballistic missile that gives Kyiv much-needed boost",
+  "posted": false
+ },
+ {
+  "t": 1798453098.3261268,
+  "src": "Russian strikes on Ukraine kill 4 and bring new blackouts in the capital, Kyiv",
+  "headline": "🚨 Російські удари по Україні: четверо загиблих та нові знеструмлення у Києві",
+  "summary": "🚨 Російські удари по Україні: четверо загиблих та нові знеструмлення у Києві Внаслідок чергової повітряної атаки російських військ по території України загинули щонайменше чотири людини. Повітряні удари також спричинили нові перебої з електропостачанням у столиці.",
+  "posted": true,
+  "link": "https://www.independent.co.uk/news/kyiv-ukraine-moscow-washington-zaporizhzhia-b3109044.html",
+  "msg_id": 507
+ },
+ {
+  "t": 1798453218.8755054,
+  "src": "Moscow rules out permanent ceasefire 'regardless of the talks,' Lavrov says",
+  "headline": "❌ Москва виключає припинення вогню незалежно від переговорів, — Лавров",
+  "summary": "❌ Москва виключає припинення вогню незалежно від переговорів, — Лавров Російська Федерація не планує зупиняти бойові дії в Україні, навіть якщо між сторонами триватиме переговорний процес. Про це заявив міністр закордонних справ РФ Сергій Лавров.",
+  "posted": true,
+  "link": "https://kyivindependent.com/moscow-rules-out-permanent-ceasefire-regardless-of-the-talks-lavrov-says/",
+  "msg_id": 508
+ },
+ {
+  "t": 1798453222.449828,
+  "src": "Putin hosts Slovakian prime minister Fico, a rare visit to Moscow by an EU leader",
+  "headline": "(dup) Putin hosts Slovakian prime minister Fico, a rare visit to Moscow by an EU leader",
+  "posted": false
  }
 ]
