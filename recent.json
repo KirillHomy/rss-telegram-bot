@@ -1,23 +1,5 @@
 [
  {
-  "t": 1798333369.5027099,
-  "src": "Ukrainian FP-7 missile reportedly strikes Russian electronics manufacturing plant in Bryansk Oblast",
-  "headline": "💥 Українська балістична ракета FP-7 уразила завод електроніки в Брянській області РФ",
-  "summary": "💥 Українська балістична ракета FP-7 уразила завод електроніки в Брянській області РФ Українські сили завдали удару по об'єкту радіоелектронної промисловості в Брянській області Росії. За попередньою інформацією, під час атаки було використано комбінацію ракетного озброєння, зокрема новітню балістичну ракету вітчизняного виробництва FP-7.",
-  "posted": true,
-  "link": "https://kyivindependent.com/ukrainian-fp-7-missile-reportedly-strikes-russian-electronics-manufacturing-plant-in-bryansk-oblast/",
-  "msg_id": 468
- },
- {
-  "t": 1798337009.8854241,
-  "src": "OSZE einigt sich auf Vorsitzstaaten für die kommenden vier Jahre",
-  "headline": "🏛 ОБСЄ узгодила країни-голови на наступні чотири роки",
-  "summary": "🏛 ОБСЄ узгодила країни-голови на наступні чотири роки Організація з безпеки та співробітництва в Європі (ОБСЄ) досягла компромісу щодо держав, які по черзі обійматимуть посаду голови організації протягом наступних чотирьох років. Проривне рішення було ухвалене наприкінці року.",
-  "posted": true,
-  "link": "https://www.tagesschau.de/ausland/europa/osze-vorsitz-102.html",
-  "msg_id": 469
- },
- {
   "t": 1798349484.7801578,
   "src": "Media investigation identifies over 300,000 Russian soldiers killed in Ukraine",
   "headline": "📉 Понад 300 тисяч загиблих: підтверджено дані про втрати російських військових в Україні",
@@ -439,5 +421,14 @@
   "posted": true,
   "link": "https://kyivindependent.com/ex-ukrainian-lawmaker-sentenced-to-6-years-for-attempting-to-bribe-dnipro-mayor/",
   "msg_id": 513
+ },
+ {
+  "t": 1798468316.0675373,
+  "src": "Russia preparing 'another massive strike,' Ukraine's military intelligence warns as New Year ceasefire approaches",
+  "headline": "🚨 Росія готує новий масований удар, — воєнна розвідка України",
+  "summary": "🚨 Росія готує новий масований удар, — воєнна розвідка України Головне управління розвідки Міністерства оборони України попереджає, що РФ готується завдати чергового масованого удару по території України. Намір здійснити нову атаку фіксують на тлі наближення новорічних свят та обговорень можливого припинення вогню.",
+  "posted": true,
+  "link": "https://kyivindependent.com/russia-preparing-another-massive-strike-ukraines-military-intelligence-warns-as-new-year-ceasefire-approaches/",
+  "msg_id": 514
  }
 ]
