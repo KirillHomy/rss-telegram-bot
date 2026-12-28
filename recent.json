@@ -1,53 +1,5 @@
 [
  {
-  "t": 1798298171.1467328,
-  "src": "Finland investigates suspected Russian airspace violation on Christmas evening, minister says",
-  "headline": "(dup) Finland investigates suspected Russian airspace violation on Christmas evening, minister says",
-  "posted": false
- },
- {
-  "t": 1798300108.1731403,
-  "src": "Ukraine’s Christmas ceasefire ends with missiles and drones",
-  "headline": "⚡️ Різдвяне перемир'я в Україні завершилося атаками",
-  "summary": "⚡️ Різдвяне перемир'я в Україні завершилося атаками Щонайменше чотири людини загинули і 25 постраждали внаслідок ударів по території України після завершення першого з трьох запланованих святкових перемир'їв. Про це повідомляють місцеві органи влади.",
-  "posted": true,
-  "link": "https://www.washingtonpost.com/world/2026/12/26/ukraines-christmas-ceasefire-ends-with-missiles-drones/",
-  "msg_id": 452
- },
- {
-  "t": 1798300999.324696,
-  "src": "Selenskyj warnt vor neuen russischen Angriffen",
-  "headline": "⚠️ Зеленський попереджає про нові російські атаки наприкінці року",
-  "summary": "⚠️ Зеленський попереджає про нові російські атаки наприкінці року Президент України Володимир Зеленський застерігає громадян перед можливими новими масованими ударами з боку Росії у найближчі дні. За його словами, після нещодавнього завершення так званого перемир'я противник знову активізував атаки та наразі накопичує ракети для нових обстрілів наприкінці року.",
-  "posted": true,
-  "link": "https://www.tagesschau.de/ausland/europa/ukraine-angriffe-222.html",
-  "msg_id": 453
- },
- {
-  "t": 1798301121.0984576,
-  "src": "En Ukraine, à bord du train de nuit Lviv-Krementchouk le soir de Noël : « Je ne souhaite qu’une chose, un ciel sans missiles russes, c’est tout »",
-  "headline": "🚆 «Бажаю лише одного — неба без російських ракет»: Le Monde розповідає про різдвяний рейс потяга «Львів — Кременчук»",
-  "summary": "🚆 «Бажаю лише одного — неба без російських ракет»: Le Monde розповідає про різдвяний рейс потяга «Львів — Кременчук» Французьке видання Le Monde опублікувало репортаж із нічного потяга, що прямував за маршрутом «Львів — Кременчук» у різдвяний вечір. Журналісти висвітлили атмосферу, у якій українці змушені зустрічати свята в умовах повномасштабної війни.",
-  "posted": true,
-  "link": "https://www.lemonde.fr/international/article/2026/12/26/en-ukraine-a-bord-du-train-de-nuit-lviv-krementchouk-le-soir-de-noel-je-ne-souhaite-qu-une-chose-un-ciel-sans-missiles-russes-c-est-tout_6825509_3210.html",
-  "msg_id": 454
- },
- {
-  "t": 1798302723.4290714,
-  "src": "Russians snap up new homes built on Ukraine 'graveyard'",
-  "headline": "🏗 Росіяни масово купують житло у зруйнованому Маріуполі: DW про забудову на місці воєнних злочинів",
-  "summary": "🏗 Росіяни масово купують житло у зруйнованому Маріуполі: DW про забудову на місці воєнних злочинів У тимчасово окупованому Маріуполі російська влада та приватні забудовники активно зводять нові багатоповерхівки. Житло будують безпосередньо на місцях зруйнованих під час повномасштабного вторгнення будинків. Основні покупці цієї нерухомості — громадяни РФ, які розглядають покупку як інвестицію або м",
-  "posted": true,
-  "link": "https://www.dw.com/en/russians-snap-up-new-homes-built-on-ukraine-graveyard/a-78360176?maca=en-rss-en-world-4025-rdf",
-  "msg_id": 456
- },
- {
-  "t": 1798304501.4906368,
-  "src": "Ukraine: One killed, 13 wounded in Kyiv as Christmas ceasefire ends",
-  "headline": "(dup) Ukraine: One killed, 13 wounded in Kyiv as Christmas ceasefire ends",
-  "posted": false
- },
- {
   "t": 1798305397.861145,
   "src": "The intriguing journey of a fighter for Ukraine jailed in Burkina Faso and Russia",
   "headline": "🌍 Затримання добровольця: шлях бійця за Україну через Буркіна-Фасо та РФ",
@@ -424,5 +376,23 @@
   "posted": true,
   "link": "https://kyivindependent.com/ukrainian-forces-strike-russian-military-post-in-sochi-reports-say/",
   "msg_id": 499
+ },
+ {
+  "t": 1798434112.0731173,
+  "src": "Ukraine's military helped overthrow Syria's Assad, NYT reports",
+  "headline": "🇺🇦 Українські військові брали участь у поваленні режиму Асада в Сирії — NYT",
+  "summary": "🇺🇦 Українські військові брали участь у поваленні режиму Асада в Сирії — NYT Два підрозділи Збройних сил України наприкінці 2024 року брали участь у бойових діях проти колишнього сирійського лідера Башара аль-Асада. Про це повідомляє The New York Times із посиланням на власні джерела.",
+  "posted": true,
+  "link": "https://kyivindependent.com/ukraines-military-helped-overthrow-syrias-assad-nyt-reports/",
+  "msg_id": 500
+ },
+ {
+  "t": 1798434310.6318989,
+  "src": "The photographs that defined 2026 – and the stories behind them",
+  "headline": "📸 Головні світлини 2026 року: історії, що стояли за кадром",
+  "summary": "📸 Головні світлини 2026 року: історії, що стояли за кадром Британське видання The Guardian опублікувало підбірку найвиразніших фотографій року, що минає. До огляду увійшли знімки, які зафіксували ключові світові події: від наслідків публікації «файлів Епштейна», що призбили до нових арештів, та масштабних лісових пожеж у Європі до триваючих збройних конфліктів у Газі та в Україні.",
+  "posted": true,
+  "link": "https://www.theguardian.com/lifeandstyle/2026/dec/28/photographs-defined-2026-stories-behind-them",
+  "msg_id": 501
  }
 ]
