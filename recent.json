@@ -1,20 +1,5 @@
 [
  {
-  "t": 1798310766.5689418,
-  "src": "Ukraine's Lviv-Kremenchuk night train on Christmas Eve: 'I only wish for one thing: a sky without Russian missiles'",
-  "headline": "(dup) Ukraine's Lviv-Kremenchuk night train on Christmas Eve: 'I only wish for one thing: a sky without Russian missiles'",
-  "posted": false
- },
- {
-  "t": 1798311734.3460472,
-  "src": "UK could see ‘huge uptick’ in individual cyber attacks following wave of data breaches, warn experts",
-  "headline": "⚠️ Велика Британія очікує на сплеск кібератак після серії витоків даних",
-  "summary": "⚠️ Велика Британія очікує на сплеск кібератак після серії витоків даних У Великій Британії прогнозують різке зростання кількості персональних кібератак. Експерти з кібербезпеки попереджають, що серія масштабних витоків даних останнього часу створила сприятливі умови для зловмисників, які можуть використати вкрадену інформацію проти окремих громадян.",
-  "posted": true,
-  "link": "https://www.independent.co.uk/news/uk/home-news/uk-cyber-attacks-data-breaches-uptick-b3108653.html",
-  "msg_id": 465
- },
- {
   "t": 1798314400.92536,
   "src": "French candidate Teddy Riner holds first major rally in Guadeloupe amid poll struggles",
   "headline": "🇫🇷 Французький кандидат у президенти Тедді Рінер провів перший мітинг на тлі низьких рейтингів",
@@ -372,6 +357,12 @@
   "t": 1798438568.9332936,
   "src": "Russian drones attack Kyiv, setting fires during waves of air raid alerts",
   "headline": "(dup) Russian drones attack Kyiv, setting fires during waves of air raid alerts",
+  "posted": false
+ },
+ {
+  "t": 1798442173.7687528,
+  "src": "Ukraine-Krieg: Moskau bekennt sich zu Neujahrswaffenruhe – Kyjiw meldet Tote bei russischem Drohnenangriff",
+  "headline": "(dup) Ukraine-Krieg: Moskau bekennt sich zu Neujahrswaffenruhe – Kyjiw meldet Tote bei russischem Drohnenangriff",
   "posted": false
  }
 ]
