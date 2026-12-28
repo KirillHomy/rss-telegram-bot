@@ -1,11 +1,5 @@
 [
  {
-  "t": 1798319769.288359,
-  "src": "Russian strikes on Kyiv kill 1, wound 13 after Christmas ceasefire ends",
-  "headline": "(dup) Russian strikes on Kyiv kill 1, wound 13 after Christmas ceasefire ends",
-  "posted": false
- },
- {
   "t": 1798328766.837676,
   "src": "Russia preparing 'massive' strikes on Ukraine ahead of New Year's ceasefire, Zelensky says",
   "headline": "(dup) Russia preparing 'massive' strikes on Ukraine ahead of New Year's ceasefire, Zelensky says",
@@ -367,5 +361,14 @@
   "posted": true,
   "link": "https://www.independent.co.uk/bulletin/news/ukraine-russia-bryansk-missile-plant-zelensky-b3109016.html",
   "msg_id": 504
+ },
+ {
+  "t": 1798450369.6676068,
+  "src": "EU to ban Russian LNG, representing major challenges for both Europe and Russia",
+  "headline": "🇪🇺 ЄС готує заборону на російський ЗПГ: виклики для обох сторін",
+  "summary": "🇪🇺 ЄС готує заборону на російський ЗПГ: виклики для обох сторін Європейський Союз наближається до повної заборони імпорту російського скрапленого природного газу (ЗПГ). Цей крок покликаний остаточно позбавити Москву енергетичних доходів, проте він створює серйозні логістичні та економічні виклики як для країн Європи, так і для самої Росії.",
+  "posted": true,
+  "link": "https://www.lemonde.fr/en/economy/article/2026/12/28/eu-to-ban-russian-lng-representing-major-challenges-for-both-europe-and-russia_6814513_19.html",
+  "msg_id": 505
  }
 ]
