@@ -1,26 +1,5 @@
 [
  {
-  "t": 1798316172.1355734,
-  "src": "Zelensky warns of ‘massive’ Russian attack before New Year as Christmas truce ends",
-  "headline": "(dup) Zelensky warns of ‘massive’ Russian attack before New Year as Christmas truce ends",
-  "posted": false
- },
- {
-  "t": 1798316877.5659168,
-  "src": "Russian drone violates Polish airspace before crashing, officials say",
-  "headline": "🚨 Російський безпілотник порушив повітряний простір Польщі та впав на її території",
-  "summary": "🚨 Російський безпілотник порушив повітряний простір Польщі та впав на її території Російський безпілотний літальний апарат увійшов у повітряний простір Польщі та згодом упав. Інцидент стався під час чергової атаки російських БПЛА на міста України.",
-  "posted": true,
-  "link": "https://kyivindependent.com/russian-drone-violates-polish-airspace-officials-say/",
-  "msg_id": 467
- },
- {
-  "t": 1798317966.5762274,
-  "src": "Polen: Russische Drohne verletzt Luftraum des Nato-Lands",
-  "headline": "(dup) Polen: Russische Drohne verletzt Luftraum des Nato-Lands",
-  "posted": false
- },
- {
   "t": 1798319769.288359,
   "src": "Russian strikes on Kyiv kill 1, wound 13 after Christmas ceasefire ends",
   "headline": "(dup) Russian strikes on Kyiv kill 1, wound 13 after Christmas ceasefire ends",
@@ -379,5 +358,14 @@
   "posted": true,
   "link": "https://www.tagesschau.de/inland/innenpolitik/rekordjahr-deutsche-ruestungsindustrie-100.html",
   "msg_id": 503
+ },
+ {
+  "t": 1798448540.2740252,
+  "src": "Ukraine strikes Russian missile plant ahead of second holiday ceasefire",
+  "headline": "🚀 Україна завдала удару по російському ракетному заводу",
+  "summary": "🚀 Україна завдала удару по російському ракетному заводу Сили оборони України уразили ракетний завод у Брянській області РФ. Удар по стратегічному підприємству російського оборонно-промислового комплексу відбувся на тлі заяв про можливе повторне «святкове припинення вогню».",
+  "posted": true,
+  "link": "https://www.independent.co.uk/bulletin/news/ukraine-russia-bryansk-missile-plant-zelensky-b3109016.html",
+  "msg_id": 504
  }
 ]
