@@ -1,14 +1,5 @@
 [
  {
-  "t": 1798352172.9685,
-  "src": "‘There is nothing left’: a Ukrainian woman’s escape from Russian-occupied Oleshky",
-  "headline": "🇪🇺 «Нічого не залишилося»: історія втечі україннки з окупованих Олешок",
-  "summary": "🇪🇺 «Нічого не залишилося»: історія втечі україннки з окупованих Олешок Видання The Guardian опублікувало історію Надії Негри, якій вдалося виїхати з тимчасово окупованого містечка Олешки на Херсонщині. За її словами, у перші місяці окупації російські військові поводилися стримано, проте з часом ситуація радикально змінилася, а терор мирного населення посилився.",
-  "posted": true,
-  "link": "https://www.theguardian.com/world/2026/dec/27/there-is-nothing-left-a-ukrainian-womans-escape-from-russian-occupied-oleshky",
-  "msg_id": 471
- },
- {
   "t": 1798352293.8536906,
   "src": "Deadlock, denial and disowning war: how international law was undermined in 2026",
   "headline": "🌍 Криза міжнародного права: підсумки 2026 року у світовій безпеці",
@@ -478,5 +469,26 @@
   "posted": true,
   "link": "https://www.independent.co.uk/bulletin/news/bulletin-world-briefing-on-monday-28-december-b3109209.html",
   "msg_id": 519
+ },
+ {
+  "t": 1798481776.9189348,
+  "src": "Putin tells Finnish president Russian missile entered its airspace by mistake",
+  "headline": "(dup) Putin tells Finnish president Russian missile entered its airspace by mistake",
+  "posted": false
+ },
+ {
+  "t": 1798481780.5708158,
+  "src": "Russian strikes on Ukraine kill at least 4, cut power in Kyiv ahead of planned holiday ceasefire",
+  "headline": "(dup) Russian strikes on Ukraine kill at least 4, cut power in Kyiv ahead of planned holiday ceasefire",
+  "posted": false
+ },
+ {
+  "t": 1798481847.378162,
+  "src": "700 Ukrainian POWs to return home in Dec. 30 exchange, top negotiator says",
+  "headline": "🇺🇦 До України повернуться 700 військовополонених під час обміну 30 грудня",
+  "summary": "🇺🇦 До України повернуться 700 військовополонених під час обміну 30 грудня 30 грудня заплановано черговий обмін військовополоненими, у результаті якого додому повернуться 700 українських захисників. Про це 28 грудня повідомив керівник фракції «Слуга народу» та один із головних українських перемовників Давид Арахамія.",
+  "posted": true,
+  "link": "https://kyivindependent.com/700-ukrainian-pows-to-return-home-in-dec-30-exchange-top-negotiator-says/",
+  "msg_id": 520
  }
 ]
