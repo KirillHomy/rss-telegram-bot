@@ -1,11 +1,5 @@
 [
  {
-  "t": 1798287365.8766167,
-  "src": "Russian attacks across Ukraine kill 4, injure 25 as Moscow targets energy infrastructure in Kyiv",
-  "headline": "(dup) Russian attacks across Ukraine kill 4, injure 25 as Moscow targets energy infrastructure in Kyiv",
-  "posted": false
- },
- {
   "t": 1798287464.3332644,
   "src": "Sibirien: Bärenpopulation nimmt zu – auch, weil die Jäger an der Front sind",
   "headline": "🐻 У Сибіру зросла кількість нападів ведмедів через війну в Україні та зміну клімату",
@@ -451,5 +445,14 @@
   "posted": true,
   "link": "https://www.lemonde.fr/en/environment/article/2026/12/27/ecological-war-crimes-in-ukraine-are-becoming-the-focus-of-an-unprecedented-legal-battle_6814315_114.html",
   "msg_id": 496
+ },
+ {
+  "t": 1798417028.6460872,
+  "src": "Ukrainian missiles reportedly strike Russian aerospace plant in Smolensk",
+  "headline": "🔥 Українські ракети уразили авіаційний завод у російському Смоленську",
+  "summary": "🔥 Українські ракети уразили авіаційний завод у російському Смоленську У російському Смоленську внаслідок ракетного удару спалахнула масштабна пожежа на території місцевого авіаційного заводу.",
+  "posted": true,
+  "link": "https://kyivindependent.com/ukrainian-missiles-reportedly-strike-russian-aerospace-plant-in-smolensk/",
+  "msg_id": 498
  }
 ]
