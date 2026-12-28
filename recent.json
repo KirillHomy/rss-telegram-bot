@@ -1,14 +1,5 @@
 [
  {
-  "t": 1798349484.7801578,
-  "src": "Media investigation identifies over 300,000 Russian soldiers killed in Ukraine",
-  "headline": "📉 Понад 300 тисяч загиблих: підтверджено дані про втрати російських військових в Україні",
-  "summary": "📉 Понад 300 тисяч загиблих: підтверджено дані про втрати російських військових в Україні Російське незалежне видання «Медиазона» спільно з Російською службою BBC підтвердили загибель 300 131 російського військовослужбовця від початку повномасштабного вторгнення в Україну.",
-  "posted": true,
-  "link": "https://kyivindependent.com/media-investigation-identifies-over-300-000-russian-soldiers-killed-in-ukraine/",
-  "msg_id": 470
- },
- {
   "t": 1798352172.9685,
   "src": "‘There is nothing left’: a Ukrainian woman’s escape from Russian-occupied Oleshky",
   "headline": "🇪🇺 «Нічого не залишилося»: історія втечі україннки з окупованих Олешок",
@@ -478,5 +469,14 @@
   "posted": true,
   "link": "https://kyivindependent.com/man-beaten-by-suv-driver-while-crossing-street-in-kyiv-dies-in-hospital-sparking-public-outcry/",
   "msg_id": 518
+ },
+ {
+  "t": 1798479220.832651,
+  "src": "Bulletin world briefing: Several still missing after fatal building collapse in Germany",
+  "headline": "🇩🇪 Кілька людей досі вважаються зниклими безвісти після обвалу будівлі в Німеччині",
+  "summary": "🇩🇪 Кілька людей досі вважаються зниклими безвісти після обвалу будівлі в Німеччині У Німеччині тривають пошуково-рятувальні операції на місці трагічного обвалу будівлі, що стався напередодні. Внаслідок інциденту є загиблі, проте точна кількість жертв поки остаточно не встановлена через складність розбору завалів.",
+  "posted": true,
+  "link": "https://www.independent.co.uk/bulletin/news/bulletin-world-briefing-on-monday-28-december-b3109209.html",
+  "msg_id": 519
  }
 ]
