@@ -1,44 +1,5 @@
 [
  {
-  "t": 1798287464.3332644,
-  "src": "Sibirien: Bärenpopulation nimmt zu – auch, weil die Jäger an der Front sind",
-  "headline": "🐻 У Сибіру зросла кількість нападів ведмедів через війну в Україні та зміну клімату",
-  "summary": "🐻 У Сибіру зросла кількість нападів ведмедів через війну в Україні та зміну клімату У сибірських регіонах РФ зафіксовано суттєве зростання кількості смертельних нападів ведмедів на людей. На ситуацію одночасно вплинули кліматичні зміни та повномасштабне вторгнення Росії в Україну.",
-  "posted": true,
-  "link": "https://www.spiegel.de/panorama/sibirien-baerenpopulation-nimmt-zu-auch-weil-die-jaeger-an-der-front-sind-a-78705cd3-f2d4-4e86-b83c-33d774210756#ref=rss",
-  "msg_id": 449
- },
- {
-  "t": 1798290101.405989,
-  "src": "Ukraine: Several Russian strikes reported after Christmas truce ends",
-  "headline": "(dup) Ukraine: Several Russian strikes reported after Christmas truce ends",
-  "posted": false
- },
- {
-  "t": 1798292837.330062,
-  "src": "‘I deserted Russian army after paying $60,000 to dodge the frontline’",
-  "headline": "🪖 «Я дезертирував із російської армії, сплативши $60 000 за можливість утекти з передової»",
-  "summary": "🪖 «Я дезертирував із російської армії, сплативши $60 000 за можливість утекти з передової» Російський військовослужбовець, який брав участь у війні проти України протягом 18 місяців, дезертирував із фронту, віддавши всі заощадження своєї родини на хабарі вищому командуванню. Про це він розповів у ексклюзивному інтерв'ю виданню The Independent.",
-  "posted": true,
-  "link": "https://www.independent.co.uk/news/world/europe/russia-soldier-deserter-ukraine-corruption-b3096135.html",
-  "msg_id": 450
- },
- {
-  "t": 1798292960.6912014,
-  "src": "Inside the underground network helping thousands of Russian soldiers desert the Ukraine war",
-  "headline": "🚪 Як працює підпільна мережа, що допомагає російським військовим дезертирувати з війни",
-  "summary": "🚪 Як працює підпільна мережа, що допомагає російським військовим дезертирувати з війни Видання The Independent розповіло про діяльність підпільної організації «Ідіте лісом» (Get Lost), заснованої Григорієм Свердліним. Ініціатива допомагає росіянам уникати мобілізації та дезертирувати зі складу збройних сил РФ, щоб не брати участі у війні проти України.",
-  "posted": true,
-  "link": "https://www.independent.co.uk/news/world/europe/get-lost-russia-ukraine-war-b3103835.html",
-  "msg_id": 451
- },
- {
-  "t": 1798295485.432717,
-  "src": "Russia restarts strikes across Ukraine",
-  "headline": "(dup) Russia restarts strikes across Ukraine",
-  "posted": false
- },
- {
   "t": 1798298171.1467328,
   "src": "Finland investigates suspected Russian airspace violation on Christmas evening, minister says",
   "headline": "(dup) Finland investigates suspected Russian airspace violation on Christmas evening, minister says",
@@ -454,5 +415,14 @@
   "posted": true,
   "link": "https://kyivindependent.com/ukrainian-missiles-reportedly-strike-russian-aerospace-plant-in-smolensk/",
   "msg_id": 498
+ },
+ {
+  "t": 1798427785.4865294,
+  "src": "Ukrainian forces strike Russian military post in Sochi, reports say",
+  "headline": "💥 Сили оборони України завдали удару по військовому об'єкту в Сочі",
+  "summary": "💥 Сили оборони України завдали удару по військовому об'єкту в Сочі Українські військові уразили російський військовий пункт у місті Сочі. За наявними даними, атака на об'єкти агресора в цьому регіоні тривала близько двох годин.",
+  "posted": true,
+  "link": "https://kyivindependent.com/ukrainian-forces-strike-russian-military-post-in-sochi-reports-say/",
+  "msg_id": 499
  }
 ]
