@@ -1,26 +1,5 @@
 [
  {
-  "t": 1798356787.56382,
-  "src": "Ukraine-Krieg: SPD-Generalsekretär Tim Klüssendorf kündigt Kurswechsel in der Außenpolitik an",
-  "headline": "🇩🇪 Зміна курсу у зовнішній політиці Німеччини: в СДПН анонсують нові дискусії",
-  "summary": "🇩🇪 Зміна курсу у зовнішній політиці Німеччини: в СДПН анонсують нові дискусії Генеральний секретар Соціал-демократичної партії Німеччини (СДПН) Тім Клюссендорф заявив про можливий перегляд підходів партії до зовнішньої політики та питань безпеки на тлі триваючої війни в Україні.",
-  "posted": true,
-  "link": "https://www.spiegel.de/politik/deutschland/ukraine-krieg-spd-generalsekretaer-tim-kluessendorf-kuendigt-kurswechsel-in-der-aussenpolitik-an-a-39494b0c-891f-49f6-ad62-b799c0b25435#ref=rss",
-  "msg_id": 476
- },
- {
-  "t": 1798357569.0168693,
-  "src": "General Staff: Russia has lost 1,707,751 troops in Ukraine since Feb. 24, 2022",
-  "headline": "(dup) General Staff: Russia has lost 1,707,751 troops in Ukraine since Feb. 24, 2022",
-  "posted": false
- },
- {
-  "t": 1798359367.3515193,
-  "src": "Zelenskyy warns of potential 'massive' Russian attack ahead of New Year",
-  "headline": "(dup) Zelenskyy warns of potential 'massive' Russian attack ahead of New Year",
-  "posted": false
- },
- {
   "t": 1798361168.2311985,
   "src": "Poland says another Russian drone breached airspace as NATO watches borders",
   "headline": "(dup) Poland says another Russian drone breached airspace as NATO watches borders",
@@ -502,5 +481,14 @@
   "posted": true,
   "link": "https://kyivindependent.com/european-leaders-condemn-us-attack-on-cuba-ukraine-highlights-havanas-support-for-russia/",
   "msg_id": 522
+ },
+ {
+  "t": 1798489905.1457646,
+  "src": "3 killed after Russian drone strikes entrance to shelter in Shostka, officials say",
+  "headline": "🚨 У Шостці троє людей загинули внаслідок удару російського дрона поблизу укриття",
+  "summary": "🚨 У Шостці троє людей загинули внаслідок удару російського дрона поблизу укриття Внаслідок атаки російського безпілотника по місту Шостка Сумської області загинули троє цивільних осіб. Ворожий дрон влучив безпосередньо у вхід до бомбосховища.",
+  "posted": true,
+  "link": "https://kyivindependent.com/3-killed-after-russian-drone-strikes-entrance-to-shelter-in-shostka-officials-say/",
+  "msg_id": 523
  }
 ]
