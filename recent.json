@@ -1,14 +1,5 @@
 [
  {
-  "t": 1798314400.92536,
-  "src": "French candidate Teddy Riner holds first major rally in Guadeloupe amid poll struggles",
-  "headline": "🇫🇷 Французький кандидат у президенти Тедді Рінер провів перший мітинг на тлі низьких рейтингів",
-  "summary": "🇫🇷 Французький кандидат у президенти Тедді Рінер провів перший мітинг на тлі низьких рейтингів Незалежний кандидат на посаду президента Франції Тедді Рінер провів свій перший великий передвиборчий мітинг у Гваделупі. Наразі політик намагається активізувати кампанію на тлі вкрай низького рівня підтримки виборців.",
-  "posted": true,
-  "link": "https://www.euronews.com/2026/12/26/french-candidate-teddy-riner-holds-first-major-rally-in-guadeloupe-amid-poll-struggles",
-  "msg_id": 466
- },
- {
   "t": 1798316172.1355734,
   "src": "Zelensky warns of ‘massive’ Russian attack before New Year as Christmas truce ends",
   "headline": "(dup) Zelensky warns of ‘massive’ Russian attack before New Year as Christmas truce ends",
@@ -379,5 +370,14 @@
   "posted": true,
   "link": "https://kyivindependent.com/trump-says-us-has-attacked-cuba-threatens-further-strikes/",
   "msg_id": 502
+ },
+ {
+  "t": 1798444863.1828797,
+  "src": "Rüstungsexporte 2026: Deutschland genehmigt Rekordsumme",
+  "headline": "🚀 Німеччина встановила рекорд із дозволів на експорт зброї у 2026 році",
+  "summary": "🚀 Німеччина встановила рекорд із дозволів на експорт зброї у 2026 році Уряд Німеччини у 2026 році погодив експорт озброєнь на рекордну суму — 20,71 мільярда євро. Цей показник став найвищим в історії країни.",
+  "posted": true,
+  "link": "https://www.tagesschau.de/inland/innenpolitik/rekordjahr-deutsche-ruestungsindustrie-100.html",
+  "msg_id": 503
  }
 ]
