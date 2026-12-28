@@ -442,5 +442,14 @@
   "src": "Slovak PM Fico meets Putin in Moscow, criticizes EU plans to ban Russian gas",
   "headline": "(dup) Slovak PM Fico meets Putin in Moscow, criticizes EU plans to ban Russian gas",
   "posted": false
+ },
+ {
+  "t": 1798471905.170986,
+  "src": "Ukraine reports Starshield disruptions on Zaporizhzhia front, Russian electronic warfare suspected",
+  "headline": "⚠️ Українські військові повідомляють про збої у роботі Starshield на Запорізькому напрямку",
+  "summary": "⚠️ Українські військові повідомляють про збої у роботі Starshield на Запорізькому напрямку На Запорізькому фронті зафіксовано проблеми з функціонуванням термообробних та зв'язкових систем Starshield, які використовують Сили оборони України. Головною причиною збоїв вважають дію російських систем радіоелектронної боротьби (РЕБ).",
+  "posted": true,
+  "link": "https://kyivindependent.com/ukraine-reports-starshield-disruptions-on-zaporizhzhia-front-russian-electronic-warfare-suspected/",
+  "msg_id": 515
  }
 ]
