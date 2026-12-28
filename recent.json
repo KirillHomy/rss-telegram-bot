@@ -1,50 +1,5 @@
 [
  {
-  "t": 1798361168.2311985,
-  "src": "Poland says another Russian drone breached airspace as NATO watches borders",
-  "headline": "(dup) Poland says another Russian drone breached airspace as NATO watches borders",
-  "posted": false
- },
- {
-  "t": 1798362962.3211434,
-  "src": "Zelensky fears Russia is planning large-scale attack before New Year ceasefire",
-  "headline": "(dup) Zelensky fears Russia is planning large-scale attack before New Year ceasefire",
-  "posted": false
- },
- {
-  "t": 1798363884.671575,
-  "src": "Poland says Russian drone flew 20km inside its airspace",
-  "headline": "(dup) Poland says Russian drone flew 20km inside its airspace",
-  "posted": false
- },
- {
-  "t": 1798365696.9093478,
-  "src": "Russian attacks kill 10, injure 36 across Ukraine over past day, leaving six regions partially without power",
-  "headline": "(dup) Russian attacks kill 10, injure 36 across Ukraine over past day, leaving six regions partially without power",
-  "posted": false
- },
- {
-  "t": 1798365704.1304224,
-  "src": "OSCE reaches deal for future chairmanship after diplomatic deadlock",
-  "headline": "(dup) OSCE reaches deal for future chairmanship after diplomatic deadlock",
-  "posted": false
- },
- {
-  "t": 1798365710.7608957,
-  "src": "Drone that crashed in southeastern Poland was likely Russian, Polish minister says",
-  "headline": "(dup) Drone that crashed in southeastern Poland was likely Russian, Polish minister says",
-  "posted": false
- },
- {
-  "t": 1798365742.5219793,
-  "src": "How Ukraine Is Fighting Russia Around the World",
-  "headline": "🌍 Як Україна веде боротьбу проти Росії по всьому світу",
-  "summary": "🌍 Як Україна веде боротьбу проти Росії по всьому світу Україна розширює географію протистояння з РФ, завдаючи ударів по російських об'єктах та транспортних активах далеко за межами власного кордону. Зокрема, супутникові знімки зафіксували палаюче російське судно в лівійському порту Бенгазі — відповідальність за цю операцію взяла на себе українська сторона.",
-  "posted": true,
-  "link": "https://www.nytimes.com/2026/12/27/world/europe/ukraine-russia-war-world.html",
-  "msg_id": 478
- },
- {
   "t": 1798368385.668881,
   "src": "Russia ‘hacked thousands of flights with false GPS locations’",
   "headline": "⚠️ Росію звинувачують у масовому фальсифікуванні GPS-даних для комерційних рейсів",
@@ -490,5 +445,14 @@
   "posted": true,
   "link": "https://kyivindependent.com/3-killed-after-russian-drone-strikes-entrance-to-shelter-in-shostka-officials-say/",
   "msg_id": 523
+ },
+ {
+  "t": 1798496173.1371353,
+  "src": "Russia forcibly relocates over 30 civilians from Kinburn Spit after Ukrainian humanitarian mission delivers aid, Ukrainian military says",
+  "headline": "🇷🇺 Російські військові примусово вивезли понад 30 цивільних із Кінбурнської коси",
+  "summary": "🇷🇺 Російські військові примусово вивезли понад 30 цивільних із Кінбурнської коси Російські окупаційні війська здійснили примусове переміщення понад 30 мирних жителів із Кінбурнської коси. Це сталося одразу після того, як українська гуманітарна місія доставила на півострів допомогу місцевим жителям.",
+  "posted": true,
+  "link": "https://kyivindependent.com/russia-forcibly-relocates-over-30-civilians-from-kinburn-spit-after-ukrainian-humanitarian-mission-delivers-aid-ukrainian-military-says/",
+  "msg_id": 524
  }
 ]
