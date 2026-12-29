@@ -1,14 +1,5 @@
 [
  {
-  "t": 1798448540.2740252,
-  "src": "Ukraine strikes Russian missile plant ahead of second holiday ceasefire",
-  "headline": "🚀 Україна завдала удару по російському ракетному заводу",
-  "summary": "🚀 Україна завдала удару по російському ракетному заводу Сили оборони України уразили ракетний завод у Брянській області РФ. Удар по стратегічному підприємству російського оборонно-промислового комплексу відбувся на тлі заяв про можливе повторне «святкове припинення вогню».",
-  "posted": true,
-  "link": "https://www.independent.co.uk/bulletin/news/ukraine-russia-bryansk-missile-plant-zelensky-b3109016.html",
-  "msg_id": 504
- },
- {
   "t": 1798450369.6676068,
   "src": "EU to ban Russian LNG, representing major challenges for both Europe and Russia",
   "headline": "🇪🇺 ЄС готує заборону на російський ЗПГ: виклики для обох сторін",
@@ -430,5 +421,14 @@
   "posted": true,
   "link": "https://www.france24.com/en/europe/20261229-russian-drone-strikes-ukraine-zaporizhzhia-kill-3-ahead-planned-holiday-ceasefire",
   "msg_id": 550
+ },
+ {
+  "t": 1798578974.897487,
+  "src": "Former Russian deputy defense minister's sentence increased to 13.5 years after new bribery conviction",
+  "headline": "⚖️ Суд у Росії посилив вирок колишньому заступнику міністра оборони",
+  "summary": "⚖️ Суд у Росії посилив вирок колишньому заступнику міністра оборони Московський суд збільшив термін ув'язнення колишньому заступнику міністра оборони РФ до 13,5 років колонії суворого режиму за новими обвинуваченнями в хабарництві.",
+  "posted": true,
+  "link": "https://kyivindependent.com/former-russian-deputy-defense-ministers-sentence-increased-to-13-5-years-after-new-bribery-conviction/",
+  "msg_id": 551
  }
 ]
