@@ -1,35 +1,5 @@
 [
  {
-  "t": 1798452975.8989358,
-  "src": "Ukraine’s FP-7: The homegrown ballistic missile that gives Kyiv much-needed boost",
-  "headline": "(dup) Ukraine’s FP-7: The homegrown ballistic missile that gives Kyiv much-needed boost",
-  "posted": false
- },
- {
-  "t": 1798453098.3261268,
-  "src": "Russian strikes on Ukraine kill 4 and bring new blackouts in the capital, Kyiv",
-  "headline": "🚨 Російські удари по Україні: четверо загиблих та нові знеструмлення у Києві",
-  "summary": "🚨 Російські удари по Україні: четверо загиблих та нові знеструмлення у Києві Внаслідок чергової повітряної атаки російських військ по території України загинули щонайменше чотири людини. Повітряні удари також спричинили нові перебої з електропостачанням у столиці.",
-  "posted": true,
-  "link": "https://www.independent.co.uk/news/kyiv-ukraine-moscow-washington-zaporizhzhia-b3109044.html",
-  "msg_id": 507
- },
- {
-  "t": 1798453218.8755054,
-  "src": "Moscow rules out permanent ceasefire 'regardless of the talks,' Lavrov says",
-  "headline": "❌ Москва виключає припинення вогню незалежно від переговорів, — Лавров",
-  "summary": "❌ Москва виключає припинення вогню незалежно від переговорів, — Лавров Російська Федерація не планує зупиняти бойові дії в Україні, навіть якщо між сторонами триватиме переговорний процес. Про це заявив міністр закордонних справ РФ Сергій Лавров.",
-  "posted": true,
-  "link": "https://kyivindependent.com/moscow-rules-out-permanent-ceasefire-regardless-of-the-talks-lavrov-says/",
-  "msg_id": 508
- },
- {
-  "t": 1798453222.449828,
-  "src": "Putin hosts Slovakian prime minister Fico, a rare visit to Moscow by an EU leader",
-  "headline": "(dup) Putin hosts Slovakian prime minister Fico, a rare visit to Moscow by an EU leader",
-  "posted": false
- },
- {
   "t": 1798453915.2866385,
   "src": "Voices: Trump’s war on Cuba will further destroy American power",
   "headline": "⚠️ Політика Трампа щодо Куби послаблює геополітичний вплив США — The Independent",
@@ -430,5 +400,29 @@
   "posted": true,
   "link": "https://kyivindependent.com/why-russia-is-set-on-destroying-zaporizhzhia-a-ukrainian-city-the-size-of-detroit/",
   "msg_id": 552
+ },
+ {
+  "t": 1798583499.0804884,
+  "src": "Putin threatened Europe when Russian missile crossed into Finland, says UK",
+  "headline": "(dup) Putin threatened Europe when Russian missile crossed into Finland, says UK",
+  "posted": false
+ },
+ {
+  "t": 1798583519.6277087,
+  "src": "‘I wouldn’t have known where to begin’: how our journalists combined skills to investigate Russia’s war deaths",
+  "headline": "📊 Як журналісти The Guardian розслідували реальні втрати армії РФ у війні проти України",
+  "summary": "📊 Як журналісти The Guardian розслідували реальні втрати армії РФ у війні проти України Видання The Guardian висвітлило деталі масштабного розслідування щодо реальних втрат російських військових під час повномасштабної агресії проти України. В основу матеріалу покладено аналіз злитого масиву даних, що містив понад 11 мільйонів свідоцтв про смерть.",
+  "posted": true,
+  "link": "https://www.theguardian.com/membership/2026/dec/29/combining-different-skills-to-investigate-russias-war-deaths",
+  "msg_id": 553
+ },
+ {
+  "t": 1798583640.5038974,
+  "src": "Bulletin world briefing: German police suspect fatal four-storey flat explosion was deliberate",
+  "headline": "💥 Поліція Німеччини підозрює умисний підрив житлового будинку",
+  "summary": "💥 Поліція Німеччини підозрює умисний підрив житлового будинку Німецькі правоохоронці розслідують смертельний вибух у чотириповерховому житловому будинку. За попередніми даними слідства, катастрофа не була випадковістю або технічною несправністю — поліція підозрює, що вибух влаштували навмисно.",
+  "posted": true,
+  "link": "https://www.independent.co.uk/bulletin/news/bulletin-world-briefing-on-tuesday-29-december-b3109701.html",
+  "msg_id": 554
  }
 ]
