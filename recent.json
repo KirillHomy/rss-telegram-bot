@@ -1,14 +1,5 @@
 [
  {
-  "t": 1798403498.3210087,
-  "src": "Russia attacks Volyn Oblast in western Ukraine, killing 1, injuring 1",
-  "headline": "🚨 Росія завдала удару по Волині: одна людина загинула, ще одна дістала поранення",
-  "summary": "🚨 Росія завдала удару по Волині: одна людина загинула, ще одна дістала поранення Російські війська атакували Волинську область на північному заході України. Внаслідок ворожого удару по місту Ковель загинула одна людина, ще одна отримала поранення.",
-  "posted": true,
-  "link": "https://kyivindependent.com/russia-attacks-volyn-oblast-in-western-ukraine-killing-1-injuring-1/",
-  "msg_id": 493
- },
- {
   "t": 1798406017.6266556,
   "src": "Russian strikes kill at least 12 in Ukraine as neighbouring countries report airspace incursions",
   "headline": "🚨 Масовані російські удари по Україні: щонайменше 12 загиблих та порушення повітряного простору сусідніх держав",
@@ -412,5 +403,14 @@
   "posted": true,
   "link": "https://www.spiegel.de/ausland/russland-plant-laut-selenskyj-weitere-grossangriffe-wolfgang-ischinger-haelt-lage-fuer-gefaehrlicher-denn-je-a-84655439-b84e-4e7c-bd94-19d0aa93c793#ref=rss",
   "msg_id": 533
+ },
+ {
+  "t": 1798535008.8183734,
+  "src": "Five updates from the Ukraine-Russia war as Putin admits missile mistake",
+  "headline": "# 🚀 Головні події війни в Україні: заява Путіна про помилку з ракетою та ситуація на фронті",
+  "summary": "# 🚀 Головні події війни в Україні: заява Путіна про помилку з ракетою та ситуація на фронті Президент Росії Володимир Путін публічно визнав технічну помилку під час одного з нещодавніх ракетних ударів, що призвело до непередбачуваних наслідків. Тим часом ситуація на лінії фронту залишається напруженою, тривають активні бойові дії на кількох напрямках.",
+  "posted": true,
+  "link": "https://www.independent.co.uk/bulletin/news/ukraine-russia-war-latest-updates-b3109418.html",
+  "msg_id": 534
  }
 ]
