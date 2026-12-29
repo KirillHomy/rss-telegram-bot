@@ -1,11 +1,5 @@
 [
  {
-  "t": 1798401712.326136,
-  "src": "Finlande : l’engin volant abattu était bien un « missile russe Kh-101 », confirme l’enquête technique",
-  "headline": "(dup) Finlande : l’engin volant abattu était bien un « missile russe Kh-101 », confirme l’enquête technique",
-  "posted": false
- },
- {
   "t": 1798403498.3210087,
   "src": "Russia attacks Volyn Oblast in western Ukraine, killing 1, injuring 1",
   "headline": "🚨 Росія завдала удару по Волині: одна людина загинула, ще одна дістала поранення",
@@ -409,5 +403,14 @@
   "src": "General Staff: Russia has lost 1,711,000 troops in Ukraine since Feb. 24, 2022",
   "headline": "(dup) General Staff: Russia has lost 1,711,000 troops in Ukraine since Feb. 24, 2022",
   "posted": false
+ },
+ {
+  "t": 1798532180.6152625,
+  "src": "Russland plant laut Selenskyj weitere Großangriffe – Wolfgang Ischinger hält Lage für »gefährlicher denn je«",
+  "headline": "⚠️ Росія готує нові масовані удари, а безпекова ситуація в Європі є «небезпечнішою, ніж будь-коли» — Der Spiegel",
+  "summary": "⚠️ Росія готує нові масовані удари, а безпекова ситуація в Європі є «небезпечнішою, ніж будь-коли» — Der Spiegel Президент України Володимир Зеленський розраховує на нові масштабні атаки з боку Росії, спрямовані першочергово на інфраструктуру країни. Водночас обороноздатність України ускладнюється тим, що раніше обіцяні американські системи протиповітряної оборони досі відсутні в необхідній кілько",
+  "posted": true,
+  "link": "https://www.spiegel.de/ausland/russland-plant-laut-selenskyj-weitere-grossangriffe-wolfgang-ischinger-haelt-lage-fuer-gefaehrlicher-denn-je-a-84655439-b84e-4e7c-bd94-19d0aa93c793#ref=rss",
+  "msg_id": 533
  }
 ]
