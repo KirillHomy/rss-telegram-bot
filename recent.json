@@ -1,20 +1,5 @@
 [
  {
-  "t": 1798406017.6266556,
-  "src": "Russian strikes kill at least 12 in Ukraine as neighbouring countries report airspace incursions",
-  "headline": "🚨 Масовані російські удари по Україні: щонайменше 12 загиблих та порушення повітряного простору сусідніх держав",
-  "summary": "🚨 Масовані російські удари по Україні: щонайменше 12 загиблих та порушення повітряного простору сусідніх держав У неділю внаслідок чергової серії російських атак по території України загинули щонайменше 12 осіб, повідомляє офіційна влада. На тлі стагнації сухопутної лінії фронту обидві сторони продовжують активно застосовувати далекобійне озброєння та безпілотники.",
-  "posted": true,
-  "link": "https://www.france24.com/en/europe/20261227-russian-strikes-kill-at-least-12-in-ukraine-as-neighbouring-countries-report-airspace-incursions",
-  "msg_id": 494
- },
- {
-  "t": 1798407090.1011229,
-  "src": "Finland confirms it shot down Russian Kh-101 cruise missile",
-  "headline": "(dup) Finland confirms it shot down Russian Kh-101 cruise missile",
-  "posted": false
- },
- {
   "t": 1798413383.5550482,
   "src": "Ecological war crimes in Ukraine are becoming the focus of an unprecedented legal battle",
   "headline": "🌿 Екологічні воєнні злочини в Україні стали предметом безпрецедентного судового протистояння",
@@ -412,5 +397,14 @@
   "posted": true,
   "link": "https://www.independent.co.uk/bulletin/news/ukraine-russia-war-latest-updates-b3109418.html",
   "msg_id": 534
+ },
+ {
+  "t": 1798539477.2377393,
+  "src": "‘Make It Impossible’: How Ukraine’s Strikes Isolated Russian-Held Crimea",
+  "headline": "🌉 Як удари ЗСУ ізолювали окупований Крим",
+  "summary": "🌉 Як удари ЗСУ ізолювали окупований Крим Україна суттєво посилила військові атаки на Керченський міст та інші логістичні вузли, що призвело до фактичної ізоляції російського угруповання на півострові. Нові супутникові знімки та дані розвідок свідчать про те, що транспортне сполучення між окупованим Кримом та РФ зазнає регулярних обмежень.",
+  "posted": true,
+  "link": "https://www.nytimes.com/2026/12/29/world/europe/crimea-isolation-bridge-strikes.html",
+  "msg_id": 535
  }
 ]
