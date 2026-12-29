@@ -1,14 +1,5 @@
 [
  {
-  "t": 1798454782.4755373,
-  "src": "Russian attacks kill at least 10, injure 66 across Ukraine over past day, power outages in 7 oblasts",
-  "headline": "🚨 Російські обстріли України: щонайменше 10 загиблих та 66 поранених за добу",
-  "summary": "🚨 Російські обстріли України: щонайменше 10 загиблих та 66 поранених за добу Унаслідок масштабних російських атак на території України за останню добу щонайменше 10 людей загинули, ще 66 отримали поранення різного ступеня тяжкості.",
-  "posted": true,
-  "link": "https://kyivindependent.com/russian-attacks-kill-at-least-10-injure-66-across-ukraine-over-past-day-power-outages-in-7-oblasts/",
-  "msg_id": 510
- },
- {
   "t": 1798455783.6930387,
   "src": "Marketing Manager - Store team",
   "headline": "💼 Вакансія: The Kyiv Independent шукає Junior Marketing Manager",
@@ -424,5 +415,14 @@
   "posted": true,
   "link": "https://kyivindependent.com/putin-has-no-intention-of-ending-war-in-next-two-years-ukraines-drone-forces-commander-says/",
   "msg_id": 555
+ },
+ {
+  "t": 1798585334.793301,
+  "src": "Trump hails final stages of Ukraine-Russia prisoner swap, holiday ceasefire",
+  "headline": "🤝 Трамп привітав завершальний етап обміну полоненими між Україною та Росією",
+  "summary": "🤝 Трамп привітав завершальний етап обміну полоненими між Україною та Росією Україна та Росія планують здійснити масштабний обмін близько 1 400 військовополоненими на території Білорусі. Цей процес відбувається на тлі домовленостей про святкове припинення вогню.",
+  "posted": true,
+  "link": "https://www.washingtonpost.com/world/2026/12/29/trump-hails-final-stages-ukraine-russia-prisoner-swap-holiday-ceasefire/",
+  "msg_id": 559
  }
 ]
