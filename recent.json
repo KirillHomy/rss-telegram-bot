@@ -1,14 +1,5 @@
 [
  {
-  "t": 1798450369.6676068,
-  "src": "EU to ban Russian LNG, representing major challenges for both Europe and Russia",
-  "headline": "🇪🇺 ЄС готує заборону на російський ЗПГ: виклики для обох сторін",
-  "summary": "🇪🇺 ЄС готує заборону на російський ЗПГ: виклики для обох сторін Європейський Союз наближається до повної заборони імпорту російського скрапленого природного газу (ЗПГ). Цей крок покликаний остаточно позбавити Москву енергетичних доходів, проте він створює серйозні логістичні та економічні виклики як для країн Європи, так і для самої Росії.",
-  "posted": true,
-  "link": "https://www.lemonde.fr/en/economy/article/2026/12/28/eu-to-ban-russian-lng-representing-major-challenges-for-both-europe-and-russia_6814513_19.html",
-  "msg_id": 505
- },
- {
   "t": 1798452975.8989358,
   "src": "Ukraine’s FP-7: The homegrown ballistic missile that gives Kyiv much-needed boost",
   "headline": "(dup) Ukraine’s FP-7: The homegrown ballistic missile that gives Kyiv much-needed boost",
@@ -430,5 +421,14 @@
   "posted": true,
   "link": "https://kyivindependent.com/former-russian-deputy-defense-ministers-sentence-increased-to-13-5-years-after-new-bribery-conviction/",
   "msg_id": 551
+ },
+ {
+  "t": 1798580794.3010375,
+  "src": "Terror in Zaporizhzhia: As battlefield gains stall, Russia turns to destroying a city the size of Detroit",
+  "headline": "🇪🇺 <strong>Ситуація в Запоріжжі: Росія посилює атаки на місто на тлі застою на фронті</strong>",
+  "summary": "🇪🇺 <strong>Ситуація в Запоріжжі: Росія посилює атаки на місто на тлі застою на фронті</strong> Російські військові значно посилили удари по Запоріжжю, оскільки просування на лінії фронту сповільнилося. Одне з найбільших промислових та урбаністичних центрів південного сходу України опинилося під загрозою систематичного руйнування, подібного до того, яке раніше зазнали інші прифронтові регіони.",
+  "posted": true,
+  "link": "https://kyivindependent.com/why-russia-is-set-on-destroying-zaporizhzhia-a-ukrainian-city-the-size-of-detroit/",
+  "msg_id": 552
  }
 ]
