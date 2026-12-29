@@ -1,14 +1,5 @@
 [
  {
-  "t": 1798434112.0731173,
-  "src": "Ukraine's military helped overthrow Syria's Assad, NYT reports",
-  "headline": "🇺🇦 Українські військові брали участь у поваленні режиму Асада в Сирії — NYT",
-  "summary": "🇺🇦 Українські військові брали участь у поваленні режиму Асада в Сирії — NYT Два підрозділи Збройних сил України наприкінці 2024 року брали участь у бойових діях проти колишнього сирійського лідера Башара аль-Асада. Про це повідомляє The New York Times із посиланням на власні джерела.",
-  "posted": true,
-  "link": "https://kyivindependent.com/ukraines-military-helped-overthrow-syrias-assad-nyt-reports/",
-  "msg_id": 500
- },
- {
   "t": 1798434310.6318989,
   "src": "The photographs that defined 2026 – and the stories behind them",
   "headline": "📸 Головні світлини 2026 року: історії, що стояли за кадром",
@@ -448,5 +439,14 @@
   "posted": true,
   "link": "https://www.spiegel.de/politik/deutschland/spd-leitantrag-zur-aussenpolitik-offenbart-orientierungslosigkeit-kommentar-a-eb5dc686-85f9-460e-ab73-05f5a99a7376#ref=rss",
   "msg_id": 543
+ },
+ {
+  "t": 1798563738.4939075,
+  "src": "Romania allocates $60 million for US weapons for Ukraine through PURL mechanism",
+  "headline": "🇷🇴 Румунія виділить $60 млн на американську зброю для України через механізм PURL",
+  "summary": "🇷🇴 Румунія виділить $60 млн на американську зброю для України через механізм PURL Уряд Румунії ухвалив рішення спрямувати 60 мільйонів доларів США на закупівлю американського озброєння та військового обладнання для потреб Збройних сил України. Фінансування здійснюватиметься через спеціальний механізм PURL (Prioritized Unfunded Requirements List).",
+  "posted": true,
+  "link": "https://kyivindependent.com/romania-allocates-60-million-for-us-weapons-for-ukraine-through-purl-mechanism/",
+  "msg_id": 544
  }
 ]
