@@ -1,14 +1,5 @@
 [
  {
-  "t": 1798455783.6930387,
-  "src": "Marketing Manager - Store team",
-  "headline": "💼 Вакансія: The Kyiv Independent шукає Junior Marketing Manager",
-  "summary": "💼 Вакансія: The Kyiv Independent шукає Junior Marketing Manager Видання The Kyiv Independent оголошує набір на позицію молодшого менеджера з маркетингу до команди внутрішнього магазину (Kyiv Independent Store). Долучитися до команди пропонують фахівцям, які прагнуть розвиватися у сфері медіа-маркетингу та е-комерції в одному з найдинамічніших англомовних видань України.",
-  "posted": true,
-  "link": "https://kyivindependent.com/marketing-manager-store-team/",
-  "msg_id": 511
- },
- {
   "t": 1798458398.8155532,
   "src": "Zelensky hails historic strikes on Russia using only Ukrainian-made missiles",
   "headline": "🚀 Україна успішно застосувала балістичні ракети власного виробництва для ударів по території РФ",
@@ -424,5 +415,20 @@
   "posted": true,
   "link": "https://www.washingtonpost.com/world/2026/12/29/trump-hails-final-stages-ukraine-russia-prisoner-swap-holiday-ceasefire/",
   "msg_id": 559
+ },
+ {
+  "t": 1798586168.5706828,
+  "src": "Ukraine, Russia to exchange 1,400 POWs on last December days, Trump says",
+  "headline": "(dup) Ukraine, Russia to exchange 1,400 POWs on last December days, Trump says",
+  "posted": false
+ },
+ {
+  "t": 1798586176.8131592,
+  "src": "Ukraine's European allies donate locomotives as Russia targets railway infrastructure",
+  "headline": "🚂 Європейські партнери передали Україні нові локомотиви на тлі атак на залізницю",
+  "summary": "🚂 Європейські партнери передали Україні нові локомотиви на тлі атак на залізницю Чехія, Естонія та Швеція передали Україні партію локомотивів для підтримки транспортної інфраструктури. Про це 29 грудня повідомили прем'єр-міністр Естонії Крістен Міхал, посольство Швеції в Україні та керівництво українського уряду.",
+  "posted": true,
+  "link": "https://kyivindependent.com/ukraines-european-allies-donate-locomotives-as-russia-targets-railway-infrastructure/",
+  "msg_id": 560
  }
 ]
