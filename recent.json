@@ -1,14 +1,5 @@
 [
  {
-  "t": 1798417028.6460872,
-  "src": "Ukrainian missiles reportedly strike Russian aerospace plant in Smolensk",
-  "headline": "🔥 Українські ракети уразили авіаційний завод у російському Смоленську",
-  "summary": "🔥 Українські ракети уразили авіаційний завод у російському Смоленську У російському Смоленську внаслідок ракетного удару спалахнула масштабна пожежа на території місцевого авіаційного заводу.",
-  "posted": true,
-  "link": "https://kyivindependent.com/ukrainian-missiles-reportedly-strike-russian-aerospace-plant-in-smolensk/",
-  "msg_id": 498
- },
- {
   "t": 1798427785.4865294,
   "src": "Ukrainian forces strike Russian military post in Sochi, reports say",
   "headline": "💥 Сили оборони України завдали удару по військовому об'єкту в Сочі",
@@ -448,5 +439,14 @@
   "posted": true,
   "link": "https://www.independent.co.uk/news/world/africa/plane-crash-nigeria-jay-jay-okocha-b3109529.html",
   "msg_id": 541
+ },
+ {
+  "t": 1798547597.9664726,
+  "src": "Warning over energy price hike as spend on switching off UK wind farms hits record high",
+  "headline": "📉 Витрати на компенсацію простою вітроелектростанцій у Британії досягли рекордних £2 мільярдів",
+  "summary": "📉 Витрати на компенсацію простою вітроелектростанцій у Британії досягли рекордних £2 мільярдів Цього року витрати Великої Британії на купівлю альтернативної енергії через неможливість прийняти електрику від вітропарків сягнули рекордних 2 мільярдів фунтів стерлінгів. Основною причиною є дефіцит потужностей кабельних мереж, через який оператори змушені вимикати вірнові генератори під час пікового в",
+  "posted": true,
+  "link": "https://www.independent.co.uk/news/uk/home-news/wind-farms-generation-ofgem-neso-energy-b3103041.html",
+  "msg_id": 542
  }
 ]
