@@ -1,23 +1,5 @@
 [
  {
-  "t": 1798389106.4008765,
-  "src": "Serbia votes in presidential election after opposition ends Vucic's 14-year political dominance",
-  "headline": "🗳 Сербія обирає нового президента після завершення 14-річного панування партії Вучича",
-  "summary": "🗳 Сербія обирає нового президента після завершення 14-річного панування партії Вучича 27 грудня в Сербії розпочалося голосування на президентських виборах. Виборчі дільниці відкрилися через два місяці після парламентських виборів, на яких опозиційний рух на чолі зі студентами позбавив влади правлячу «Сербську прогресивну партію» (SNS).",
-  "posted": true,
-  "link": "https://kyivindependent.com/serbia-votes-in-presidential-election-after-opposition-ends-vucics-14-year-political-dominance/",
-  "msg_id": 488
- },
- {
-  "t": 1798390657.2694368,
-  "src": "The uncomfortable questions behind Germany's Nord Stream trial",
-  "headline": "🇩🇪🇺🇦 У Німеччині завершилися слухання у справі про підрив «Північних потоків»",
-  "summary": "🇩🇪🇺🇦 У Німеччині завершилися слухання у справі про підрив «Північних потоків» У Німеччині відбулися судові слухання у справі про підрив російських газопроводів «Північний потік». Обвинуваченим є колишній український військовослужбовець Сергій Кузнєцов — перший підозрюваний, який постав перед німецьким правосуддям у цьому розслідуванні.",
-  "posted": true,
-  "link": "https://kyivindependent.com/the-uncomfortable-questions-behind-germanys-nord-stream-trial/",
-  "msg_id": 489
- },
- {
   "t": 1798392722.698622,
   "src": "Finnland und Russland: »Nicht erwarten, dass solche Vorfälle folgenlos bleiben«",
   "headline": "🇫🇮🇷🇺 Фінляндія та РФ: Порушення повітряного простору фінською крилатою ракетою",
@@ -421,5 +403,11 @@
   "posted": true,
   "link": "https://www.lemonde.fr/en/international/article/2026/12/29/war-in-ukraine-nearly-five-years-after-russia-launched-its-offensive-putin-s-army-struggles-to-recruit_6815206_4.html",
   "msg_id": 528
+ },
+ {
+  "t": 1798521391.0417204,
+  "src": "Guerre en Ukraine : près de cinq ans après le début de l’offensive russe, l’armée de Vladimir Poutine peine à recruter",
+  "headline": "(dup) Guerre en Ukraine : près de cinq ans après le début de l’offensive russe, l’armée de Vladimir Poutine peine à recruter",
+  "posted": false
  }
 ]
