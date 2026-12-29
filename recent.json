@@ -1,14 +1,5 @@
 [
  {
-  "t": 1798413383.5550482,
-  "src": "Ecological war crimes in Ukraine are becoming the focus of an unprecedented legal battle",
-  "headline": "🌿 Екологічні воєнні злочини в Україні стали предметом безпрецедентного судового протистояння",
-  "summary": "🌿 Екологічні воєнні злочини в Україні стали предметом безпрецедентного судового протистояння Масштабні руйнування довкілля, спричинені бойовими діями в Україні, стають центральною темою нової міжнародної юридичної практики. Збитки, завдані природним ресурсам та екосистемам країни, розглядаються правознавцями як потенційні екологічні воєнні злочини.",
-  "posted": true,
-  "link": "https://www.lemonde.fr/en/environment/article/2026/12/27/ecological-war-crimes-in-ukraine-are-becoming-the-focus-of-an-unprecedented-legal-battle_6814315_114.html",
-  "msg_id": 496
- },
- {
   "t": 1798417028.6460872,
   "src": "Ukrainian missiles reportedly strike Russian aerospace plant in Smolensk",
   "headline": "🔥 Українські ракети уразили авіаційний завод у російському Смоленську",
@@ -433,5 +424,14 @@
   "posted": true,
   "link": "https://www.theguardian.com/environment/2026/dec/29/songs-midwifery-chat-technology-understanding-whales-cetaceans-conservation",
   "msg_id": 538
+ },
+ {
+  "t": 1798543979.0986052,
+  "src": "Russian attacks kill at least 8, injure 25 across Ukraine over past day as strikes hit Sumy Oblast's energy infrastructure",
+  "headline": "⚡️ Наслідки російських обстрілів: щонайменше 8 загиблих і 25 поранених за добу",
+  "summary": "⚡️ Наслідки російських обстрілів: щонайменше 8 загиблих і 25 поранених за добу Протягом минулої доби внаслідок російських ударів по території України загинули щонайменше 8 мирних жителів, ще 25 отримали поранення різного ступеня тяжкості. Під вогнем опинилися кілька регіонів країни.",
+  "posted": true,
+  "link": "https://kyivindependent.com/russian-attacks-kill-at-least-8-injure-25-across-ukraine-over-past-day-as-strikes-hit-sumy-oblasts-energy-infrastructure/",
+  "msg_id": 540
  }
 ]
