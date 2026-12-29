@@ -1,14 +1,5 @@
 [
  {
-  "t": 1798427785.4865294,
-  "src": "Ukrainian forces strike Russian military post in Sochi, reports say",
-  "headline": "💥 Сили оборони України завдали удару по військовому об'єкту в Сочі",
-  "summary": "💥 Сили оборони України завдали удару по військовому об'єкту в Сочі Українські військові уразили російський військовий пункт у місті Сочі. За наявними даними, атака на об'єкти агресора в цьому регіоні тривала близько двох годин.",
-  "posted": true,
-  "link": "https://kyivindependent.com/ukrainian-forces-strike-russian-military-post-in-sochi-reports-say/",
-  "msg_id": 499
- },
- {
   "t": 1798434112.0731173,
   "src": "Ukraine's military helped overthrow Syria's Assad, NYT reports",
   "headline": "🇺🇦 Українські військові брали участь у поваленні режиму Асада в Сирії — NYT",
@@ -448,5 +439,14 @@
   "posted": true,
   "link": "https://www.independent.co.uk/news/uk/home-news/wind-farms-generation-ofgem-neso-energy-b3103041.html",
   "msg_id": 542
+ },
+ {
+  "t": 1798558310.6851506,
+  "src": "SPD: Leitantrag zur Außenpolitik offenbart Orientierungslosigkeit – Kommentar",
+  "headline": "🇩🇪 Зовнішньополітична дезорієнтація: У Німеччині критикують новий проєкт резолюції СДПН",
+  "summary": "🇩🇪 Зовнішньополітична дезорієнтація: У Німеччині критикують новий проєкт резолюції СДПН Соціал-демократична партія Німеччини (СДПН) підготувала проєкт резолюції із зовнішньої політики для майбутнього з'їзду партії. Проте документ демонструє відсутність чіткої стратегії та орієнтирів політичної сили в нових геополітичних реаліях.",
+  "posted": true,
+  "link": "https://www.spiegel.de/politik/deutschland/spd-leitantrag-zur-aussenpolitik-offenbart-orientierungslosigkeit-kommentar-a-eb5dc686-85f9-460e-ab73-05f5a99a7376#ref=rss",
+  "msg_id": 543
  }
 ]
