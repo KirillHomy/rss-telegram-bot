@@ -1,14 +1,5 @@
 [
  {
-  "t": 1798453915.2866385,
-  "src": "Voices: Trump’s war on Cuba will further destroy American power",
-  "headline": "⚠️ Політика Трампа щодо Куби послаблює геополітичний вплив США — The Independent",
-  "summary": "⚠️ Політика Трампа щодо Куби послаблює геополітичний вплив США — The Independent Дії Дональда Трампа щодо Куби, аналогічно до його попередньої політики стосовно Венесуели, сприяють подальшій деградації американського впливу на міжнародній арені. Про це у своєму аналітичному матеріалі зазначає редактор з міжнародних справ видання The Independent Сем Кайлі.",
-  "posted": true,
-  "link": "https://www.independent.co.uk/news/world/americas/trump-war-cuba-destroy-us-power-b3109009.html",
-  "msg_id": 509
- },
- {
   "t": 1798454782.4755373,
   "src": "Russian attacks kill at least 10, injure 66 across Ukraine over past day, power outages in 7 oblasts",
   "headline": "🚨 Російські обстріли України: щонайменше 10 загиблих та 66 поранених за добу",
@@ -424,5 +415,14 @@
   "posted": true,
   "link": "https://www.independent.co.uk/bulletin/news/bulletin-world-briefing-on-tuesday-29-december-b3109701.html",
   "msg_id": 554
+ },
+ {
+  "t": 1798584454.802769,
+  "src": "Putin has no intention of ending war in next 2 years, Ukraine's drone forces commander says",
+  "headline": "⚠️ Путін не планує припиняти війну у найближчі два роки, — командувач Сил безпілотних систем",
+  "summary": "⚠️ Путін не планує припиняти війну у найближчі два роки, — командувач Сил безпілотних систем Російська Федерація не має наміру завершувати бойові дії проти України протягом наступних двох років. Відповідне рішення вже ухвалено керівництвом країни-агресорки.",
+  "posted": true,
+  "link": "https://kyivindependent.com/putin-has-no-intention-of-ending-war-in-next-two-years-ukraines-drone-forces-commander-says/",
+  "msg_id": 555
  }
 ]
