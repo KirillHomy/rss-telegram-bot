@@ -1,14 +1,5 @@
 [
  {
-  "t": 1798434310.6318989,
-  "src": "The photographs that defined 2026 – and the stories behind them",
-  "headline": "📸 Головні світлини 2026 року: історії, що стояли за кадром",
-  "summary": "📸 Головні світлини 2026 року: історії, що стояли за кадром Британське видання The Guardian опублікувало підбірку найвиразніших фотографій року, що минає. До огляду увійшли знімки, які зафіксували ключові світові події: від наслідків публікації «файлів Епштейна», що призбили до нових арештів, та масштабних лісових пожеж у Європі до триваючих збройних конфліктів у Газі та в Україні.",
-  "posted": true,
-  "link": "https://www.theguardian.com/lifeandstyle/2026/dec/28/photographs-defined-2026-stories-behind-them",
-  "msg_id": 501
- },
- {
   "t": 1798438568.9332936,
   "src": "Russian drones attack Kyiv, setting fires during waves of air raid alerts",
   "headline": "(dup) Russian drones attack Kyiv, setting fires during waves of air raid alerts",
@@ -448,5 +439,14 @@
   "posted": true,
   "link": "https://kyivindependent.com/romania-allocates-60-million-for-us-weapons-for-ukraine-through-purl-mechanism/",
   "msg_id": 544
+ },
+ {
+  "t": 1798564624.8818102,
+  "src": "Do the Cuba strikes mean a hit to your 401K?",
+  "headline": "📉 Як військові удари США можуть вплинути на фондовий ринок та пенсійні заощадження",
+  "summary": "📉 Як військові удари США можуть вплинути на фондовий ринок та пенсійні заощадження Загострення геополітичної ситуації та військові дії за участю США традиційно спричиняють підвищену волатильність на світових фінансових ринках. На тлі останніх подій аналітики оцінюють потенційні ризики для американських пенсійних накопичувальних рахунків 401(k), які тісно пов'язані з динамікою біржових індексів.",
+  "posted": true,
+  "link": "https://www.independent.co.uk/us/money/cuba-strike-attack-impact-401k-trump-b3109321.html",
+  "msg_id": 546
  }
 ]
