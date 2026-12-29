@@ -1,23 +1,5 @@
 [
  {
-  "t": 1798384585.2966552,
-  "src": "Russian drone attacks on residential buildings in Kremenchuk kill 1, injure 26",
-  "headline": "🚨 Удар російських дронів по Кременчуку: одна людина загинула, 26 поранено",
-  "summary": "🚨 Удар російських дронів по Кременчуку: одна людина загинула, 26 поранено Унаслідок нічної атаки російських безпілотників по житлових будинках у Кременчуці загинула одна особа, ще 26 цивільних дістали поранення різного ступеня тяжкості.",
-  "posted": true,
-  "link": "https://kyivindependent.com/russian-drone-attacks-on-residential-buildings-in-kremenchuk-kill-1-injure-26/",
-  "msg_id": 486
- },
- {
-  "t": 1798385510.1254973,
-  "src": "Mindestens vier Tote bei russischen Angriffen in der Ukraine",
-  "headline": "🚨 Щонайменше четверо загиблих внаслідок нових російських ударів по Україні",
-  "summary": "🚨 Щонайменше четверо загиблих внаслідок нових російських ударів по Україні Внаслідок чергових атак з боку Російської Федерації в Україні загинули щонайменше чотири людини. Ворог продовжує завдавати ударів по українських населених пунктах.",
-  "posted": true,
-  "link": "https://www.tagesschau.de/ausland/europa/ukraine-angriffe-224.html",
-  "msg_id": 487
- },
- {
   "t": 1798389106.4008765,
   "src": "Serbia votes in presidential election after opposition ends Vucic's 14-year political dominance",
   "headline": "🗳 Сербія обирає нового президента після завершення 14-річного панування партії Вучича",
@@ -430,5 +412,14 @@
   "posted": true,
   "link": "https://kyivindependent.com/russian-drone-attack-kills-4-civilians-in-kharkiv-oblast/",
   "msg_id": 527
+ },
+ {
+  "t": 1798518708.558041,
+  "src": "War in Ukraine: Nearly five years after Russia launched its offensive, Putin's army struggles to recruit",
+  "headline": "🪖 Армія РФ відчуває брак новобранців для війни проти України — Le Monde",
+  "summary": "🪖 Армія РФ відчуває брак новобранців для війни проти України — Le Monde Російські збройні сили зіштовхнулися зі значними труднощами під час набору нових військовослужбовців та добровольців для участі в бойових діях в Україні. Попри публічні заходи за участю керівництва РФ, спрямовані на стимулювання вербування, темпи залучення нового особового складу суттєво сповільнилися.",
+  "posted": true,
+  "link": "https://www.lemonde.fr/en/international/article/2026/12/29/war-in-ukraine-nearly-five-years-after-russia-launched-its-offensive-putin-s-army-struggles-to-recruit_6815206_4.html",
+  "msg_id": 528
  }
 ]
