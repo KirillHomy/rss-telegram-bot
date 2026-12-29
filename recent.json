@@ -1,20 +1,5 @@
 [
  {
-  "t": 1798392722.698622,
-  "src": "Finnland und Russland: »Nicht erwarten, dass solche Vorfälle folgenlos bleiben«",
-  "headline": "🇫🇮🇷🇺 Фінляндія та РФ: Порушення повітряного простору фінською крилатою ракетою",
-  "summary": "🇫🇮🇷🇺 Фінляндія та РФ: Порушення повітряного простору фінською крилатою ракетою Поява російської крилатої ракети в повітряному просторі Фінляндії викликала дискусії серед експертів з безпеки щодо того, чи була це навмисна провокація, чи навігаційна помилка. Incident трапився на тлі зростання напруженості між Москвою та Гельсінкі після вступу Фінляндії до НАТО.",
-  "posted": true,
-  "link": "https://www.spiegel.de/ausland/finnland-und-russland-nicht-erwarten-dass-solche-vorfaelle-folgenlos-bleiben-a-ed8a2e36-5e67-4735-ac69-73cdb763b824#ref=rss",
-  "msg_id": 490
- },
- {
-  "t": 1798394509.5246792,
-  "src": "Russian daytime drone strikes on Kyiv kill 1, injure 6, including child, as city braces for mass attack",
-  "headline": "(dup) Russian daytime drone strikes on Kyiv kill 1, injure 6, including child, as city braces for mass attack",
-  "posted": false
- },
- {
   "t": 1798395371.1707745,
   "src": "Ukraine Calls Strike Using Homegrown Ballistic Missiles a Milestone",
   "headline": "(dup) Ukraine Calls Strike Using Homegrown Ballistic Missiles a Milestone",
@@ -409,5 +394,23 @@
   "src": "Guerre en Ukraine : près de cinq ans après le début de l’offensive russe, l’armée de Vladimir Poutine peine à recruter",
   "headline": "(dup) Guerre en Ukraine : près de cinq ans après le début de l’offensive russe, l’armée de Vladimir Poutine peine à recruter",
   "posted": false
+ },
+ {
+  "t": 1798524115.6125493,
+  "src": "« Même en prison, nous avions plus de droits qu’ici… » : comment la Russie a envoyé des détenues au front",
+  "headline": "🪖 Російська армія залучає ув'язнених жінок до війни проти України",
+  "summary": "🪖 Російська армія залучає ув'язнених жінок до війни проти України Російське незалежне видання «Верстка» повідомляє, що з 2024 року міноборони РФ почало експериментувати з вербуванням жінок із виправних колоній. Засуджених відправляють поблизу лінії фронту, де вони стикаються з насильством та погрозами.",
+  "posted": true,
+  "link": "https://www.lemonde.fr/international/article/2026/12/29/meme-en-prison-nous-avions-plus-de-droits-qu-ici-comment-la-russie-a-envoye-des-detenues-au-front_6826220_3210.html",
+  "msg_id": 530
+ },
+ {
+  "t": 1798524236.3616521,
+  "src": "Ukraine on track to connect most renewable energy in almost five years",
+  "headline": "⚡ Україна встановить рекорд із введення відновлюваної енергетики за майже п'ять років",
+  "summary": "⚡ Україна встановить рекорд із введення відновлюваної енергетики за майже п'ять років У 2026 році Україна планує підключити більше потужностей відновлюваної енергетики, ніж у будь-який інший рік з початку повномасштабного вторгнення Росії. Про це свідчать дані профільних галузевих організацій.",
+  "posted": true,
+  "link": "https://www.theguardian.com/environment/2026/dec/29/ukraine-renewable-energy-wind-solar-power",
+  "msg_id": 531
  }
 ]
