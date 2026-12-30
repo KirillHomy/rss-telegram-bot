@@ -1,14 +1,5 @@
 [
  {
-  "t": 1798489905.1457646,
-  "src": "3 killed after Russian drone strikes entrance to shelter in Shostka, officials say",
-  "headline": "🚨 У Шостці троє людей загинули внаслідок удару російського дрона поблизу укриття",
-  "summary": "🚨 У Шостці троє людей загинули внаслідок удару російського дрона поблизу укриття Внаслідок атаки російського безпілотника по місту Шостка Сумської області загинули троє цивільних осіб. Ворожий дрон влучив безпосередньо у вхід до бомбосховища.",
-  "posted": true,
-  "link": "https://kyivindependent.com/3-killed-after-russian-drone-strikes-entrance-to-shelter-in-shostka-officials-say/",
-  "msg_id": 523
- },
- {
   "t": 1798496173.1371353,
   "src": "Russia forcibly relocates over 30 civilians from Kinburn Spit after Ukrainian humanitarian mission delivers aid, Ukrainian military says",
   "headline": "🇷🇺 Російські військові примусово вивезли понад 30 цивільних із Кінбурнської коси",
@@ -424,5 +415,14 @@
   "posted": true,
   "link": "https://www.independent.co.uk/bulletin/news/ukraine-russia-war-updates-latest-b3109938.html",
   "msg_id": 574
+ },
+ {
+  "t": 1798621338.68858,
+  "src": "Revellers, guerillas, bathers and a bobsleigh: the Guardian’s best photographs of 2026",
+  "headline": "📸 Найкращі світлини 2026 року за версією видання The Guardian",
+  "summary": "📸 Найкращі світлини 2026 року за версією видання The Guardian Британська газета The Guardian опублікувала підбірку найкращих фотографій 2026 року, зроблених штатними та залученими фотокореспондентами видання по всьому світу. До галереї увійшли кадри, що задокументували найважливіші глобальні події, соціальні зрушення та повсякденне життя людей.",
+  "posted": true,
+  "link": "https://www.theguardian.com/artanddesign/gallery/2026/dec/30/revellers-guerillas-bathers-bobsleigh-the-guardian-best-photographs-2026",
+  "msg_id": 576
  }
 ]
