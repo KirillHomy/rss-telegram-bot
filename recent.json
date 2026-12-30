@@ -1,32 +1,5 @@
 [
  {
-  "t": 1798473727.539642,
-  "src": "Le Pen, Meloni, Tusk — Key European elections to watch in 2027",
-  "headline": "🗳 2027 рік стане вирішальним для політичного майбутнього Європи",
-  "summary": "🗳 2027 рік стане вирішальним для політичного майбутнього Європи У 2027 році в низці країн континенту — від Естонії та Польщі до Італії та Франції — відбудуться ключові вибори, які можуть суттєво змінити політичний ландшафт Європи.",
-  "posted": true,
-  "link": "https://kyivindependent.com/le-pen-meloni-tusk-key-european-elections-to-watch-in-2027/",
-  "msg_id": 516
- },
- {
-  "t": 1798474598.5349765,
-  "src": "Ales Bialiatski, opposant biélorusse : « En prison, j’ai pensé mettre à profit la notoriété de mon prix Nobel et mes décennies d’expérience dans la défense des droits humains »",
-  "headline": "🕊 Алесь Бяляцький розповів про намір використати Нобелівську премію для захисту прав людини",
-  "summary": "🕊 Алесь Бяляцький розповів про намір використати Нобелівську премію для захисту прав людини Білоруський правозахисник та лауреат Нобелівської премії миру Алесь Бяляцький прокоментував свій досвід перебування в ув'язненні та подальшу діяльність. За його словами, перебуваючи за ґратами, він шукав шляхи продовження боротьби проти репресій режиму в Білорусі.",
-  "posted": true,
-  "link": "https://www.lemonde.fr/international/article/2026/12/28/ales-bialiatski-opposant-bielorusse-en-prison-j-ai-pense-mettre-a-profit-la-notoriete-de-mon-prix-nobel-et-mes-decennies-d-experience-dans-la-defense-des-droits-humains_6826070_3210.html",
-  "msg_id": 517
- },
- {
-  "t": 1798475515.5382128,
-  "src": "Man beaten by SUV driver while crossing street in Kyiv dies in hospital, sparking public outcry",
-  "headline": "🚨 У лікарні помер киянин, якого побив водій позашляховика: справа викликала суспільний резонанс",
-  "summary": "🚨 У лікарні помер киянин, якого побив водій позашляховика: справа викликала суспільний резонанс У лікарні від отриманих травм помер 44-річний Володимир Єрещенко, якого жорстоко побив керманич позашляховика у Києві. Трагічний інцидент викликав хвилю обурення серед громадськості.",
-  "posted": true,
-  "link": "https://kyivindependent.com/man-beaten-by-suv-driver-while-crossing-street-in-kyiv-dies-in-hospital-sparking-public-outcry/",
-  "msg_id": 518
- },
- {
   "t": 1798479220.832651,
   "src": "Bulletin world briefing: Several still missing after fatal building collapse in Germany",
   "headline": "🇩🇪 Кілька людей досі вважаються зниклими безвісти після обвалу будівлі в Німеччині",
@@ -427,5 +400,14 @@
   "src": "Ukraine: Russland mit neuen Angriffen vor der Feuerpause",
   "headline": "(dup) Ukraine: Russland mit neuen Angriffen vor der Feuerpause",
   "posted": false
+ },
+ {
+  "t": 1798605986.6789074,
+  "src": "Hundreds of Ukraine miners trapped by blackout after Russian strike",
+  "headline": "⚡️ Сотні українських шахтарів заблоковані під землею через знеструмлення внаслідок російського удару",
+  "summary": "⚡️ Сотні українських шахтарів заблоковані під землею через знеструмлення внаслідок російського удару Внаслідок масованої російської атаки на енергетичну інфраструктуру України сталася аварія на шахтах, що призвело до знеструмлення. Через відсутність електроенергії сотні гірників опинилися заблокованими під землею. На місцях працюють рятувальні служби, які намагаються відновити живлення для евакуац",
+  "posted": true,
+  "link": "https://www.lemonde.fr/en/international/article/2026/12/30/hundreds-of-ukraine-miners-trapped-by-blackout-after-russian-strike_6816100_4.html",
+  "msg_id": 565
  }
 ]
