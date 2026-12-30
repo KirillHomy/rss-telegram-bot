@@ -1,26 +1,5 @@
 [
  {
-  "t": 1798528573.4153278,
-  "src": "Russia and Ukraine set to swap hundreds more POWs, Moscow lawmaker says",
-  "headline": "(dup) Russia and Ukraine set to swap hundreds more POWs, Moscow lawmaker says",
-  "posted": false
- },
- {
-  "t": 1798529525.6429112,
-  "src": "We asked military experts what to expect from Russia's war in Ukraine in 2027 —  here is their outlook",
-  "headline": "🇪🇺 Військові прогнози на 2027 рік: чого очікувати від війни в Україні",
-  "summary": "🇪🇺 Військові прогнози на 2027 рік: чого очікувати від війни в Україні Ближче до кінця 2026 року перебіг повномасштабної війни Росії проти України залишається невизначеним. Обидві сторони адаптували свої стратегії, проте жодна з них не здобула вирішальної переваги, що робить прогнози на 2027 рік складними для оцінки.",
-  "posted": true,
-  "link": "https://kyivindependent.com/we-asked-military-experts-what-to-expect-from-russias-war-in-ukraine-in-2027-here-is-their-outlook/",
-  "msg_id": 532
- },
- {
-  "t": 1798529528.6466155,
-  "src": "General Staff: Russia has lost 1,711,000 troops in Ukraine since Feb. 24, 2022",
-  "headline": "(dup) General Staff: Russia has lost 1,711,000 troops in Ukraine since Feb. 24, 2022",
-  "posted": false
- },
- {
   "t": 1798532180.6152625,
   "src": "Russland plant laut Selenskyj weitere Großangriffe – Wolfgang Ischinger hält Lage für »gefährlicher denn je«",
   "headline": "⚠️ Росія готує нові масовані удари, а безпекова ситуація в Європі є «небезпечнішою, ніж будь-коли» — Der Spiegel",
@@ -442,5 +421,14 @@
   "posted": true,
   "link": "https://kyivindependent.com/after-eus-unprecedented-crypto-ban-kyrgyzstan-shuts-down-96-companies-amid-russia-sanctions-evasion-concerns/",
   "msg_id": 583
+ },
+ {
+  "t": 1798660025.5168674,
+  "src": "Ukrainians trust EU three times more than US, poll shows",
+  "headline": "🇪🇺🇺🇸 Українці довіряють ЄС утричі більше, ніж США — опитування",
+  "summary": "🇪🇺🇺🇸 Українці довіряють ЄС утричі більше, ніж США — опитування Рівень довіри українського суспільства до Європейського Союзу наразі втричі перевищує показники довіри до Сполучених Штатів Америки. Про це свідчать результати нового соціологічного опитування.",
+  "posted": true,
+  "link": "https://kyivindependent.com/ukrainians-trust-eu-three-times-more-than-us-poll-shows/",
+  "msg_id": 584
  }
 ]
