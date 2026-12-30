@@ -1,14 +1,5 @@
 [
  {
-  "t": 1798539477.2377393,
-  "src": "‘Make It Impossible’: How Ukraine’s Strikes Isolated Russian-Held Crimea",
-  "headline": "🌉 Як удари ЗСУ ізолювали окупований Крим",
-  "summary": "🌉 Як удари ЗСУ ізолювали окупований Крим Україна суттєво посилила військові атаки на Керченський міст та інші логістичні вузли, що призвело до фактичної ізоляції російського угруповання на півострові. Нові супутникові знімки та дані розвідок свідчать про те, що транспортне сполучення між окупованим Кримом та РФ зазнає регулярних обмежень.",
-  "posted": true,
-  "link": "https://www.nytimes.com/2026/12/29/world/europe/crimea-isolation-bridge-strikes.html",
-  "msg_id": 535
- },
- {
   "t": 1798541286.2906268,
   "src": "Finland to buy £66.7 million anti-drone radar system following Russian violation",
   "headline": "🇫🇷 Фінляндія купує систему протидронних радальиів на тлі інцидентів з повітряним простором",
@@ -436,5 +427,14 @@
   "posted": true,
   "link": "https://www.independent.co.uk/bulletin/news/donald-trump-russia-ukraine-prisoners-of-war-b3110236.html",
   "msg_id": 586
+ },
+ {
+  "t": 1798669937.0809076,
+  "src": "Daytime explosion with no air raid alert near Kyiv office of nuclear safety center injures 4",
+  "headline": "💥 Вибух поблизу Центру з ядерної безпеки на Київщині: чотири людини постраждали",
+  "summary": "💥 Вибух поблизу Центру з ядерної безпеки на Київщині: чотири людини постраждали У Київській області стався вибух неподалік офісу Державного науково-технічного центру з ядерної та радіаційної безпеки. Повітряна тривога в регіоні під час інциденту не оголошувалася. За даними Національної поліції, унаслідок події чотири особи отримали поранення.",
+  "posted": true,
+  "link": "https://kyivindependent.com/daytime-explosion-with-no-air-raid-alert-near-kyiv-office-of-nuclear-safety-center-injures-4/",
+  "msg_id": 587
  }
 ]
