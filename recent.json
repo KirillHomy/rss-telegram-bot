@@ -1,14 +1,5 @@
 [
  {
-  "t": 1798541286.2906268,
-  "src": "Finland to buy £66.7 million anti-drone radar system following Russian violation",
-  "headline": "🇫🇷 Фінляндія купує систему протидронних радальиів на тлі інцидентів з повітряним простором",
-  "summary": "🇫🇷 Фінляндія купує систему протидронних радальиів на тлі інцидентів з повітряним простором Фінляндія уклала контракт на закупівлю сучасних систем виявлення та протидії безпілотникам вартістю 66,7 мільйона фунтів стерлінгів. Це рішення ухвалене на тлі зростаючої напруженості та нещодавніх порушень повітряного простору країни.",
-  "posted": true,
-  "link": "https://www.independent.co.uk/news/world/europe/finland-anti-drone-radar-russia-airspace-b3109469.html",
-  "msg_id": 536
- },
- {
   "t": 1798542259.4503295,
   "src": "A rare near-apology from Putin – but was Finland incursion really an accident?",
   "headline": "🇫🇮 Володимир Путін висловив рідкісні вибачення Фінляндії через інцидент із ракетою",
@@ -436,5 +427,14 @@
   "posted": true,
   "link": "https://kyivindependent.com/daytime-explosion-with-no-air-raid-alert-near-kyiv-office-of-nuclear-safety-center-injures-4/",
   "msg_id": 587
+ },
+ {
+  "t": 1798671833.639277,
+  "src": "Ukraine war: The battle goes underground",
+  "headline": "🪖 Війна під землею: як армії адаптуються до загрози дронів",
+  "summary": "🪖 Війна під землею: як армії адаптуються до загрози дронів Через масове використання безпілотників на полі бою російські та українські війська змушені переносити свою діяльність під землю. Глибоко під поверхнею створюються артилерійські позиції, навчальні табори та польові шпиталі для захисту особового складу й забезпечення безперервності військових операцій.",
+  "posted": true,
+  "link": "https://www.france24.com/en/ukraine-war-the-battle-goes-underground",
+  "msg_id": 588
  }
 ]
