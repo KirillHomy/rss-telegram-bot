@@ -1,14 +1,5 @@
 [
  {
-  "t": 1798513319.0336297,
-  "src": "Russian drone attack kills 4 civilians in Kharkiv Oblast",
-  "headline": "🚨 Російська атака дроном на Харківщині: загинули четверо цивільних",
-  "summary": "🚨 Російська атака дроном на Харківщині: загинули четверо цивільних Внаслідок удару російського безпілотника по території Харківської області загинули четверо мирних жителів.",
-  "posted": true,
-  "link": "https://kyivindependent.com/russian-drone-attack-kills-4-civilians-in-kharkiv-oblast/",
-  "msg_id": 527
- },
- {
   "t": 1798518708.558041,
   "src": "War in Ukraine: Nearly five years after Russia launched its offensive, Putin's army struggles to recruit",
   "headline": "🪖 Армія РФ відчуває брак новобранців для війни проти України — Le Monde",
@@ -448,5 +439,14 @@
   "posted": true,
   "link": "https://www.euronews.com/2026/12/30/im-proud-of-you-boxing-champion-usyk-sends-message-to-ukrainian-troops-from-world-sports-s",
   "msg_id": 579
+ },
+ {
+  "t": 1798643864.5943413,
+  "src": "From cyberattacks to assassinations: All the hybrid attacks Putin could launch on Europe in 2027",
+  "headline": "⚠️ Загроза гібридної війни РФ проти Європи",
+  "summary": "⚠️ Загроза гібридної війни РФ проти Європи Вищий військовий керівник Великої Британії попередив про плани Росії суттєво посилити гібридні атаки проти країн НАТО найближчими роками. За оцінками британського командування, Кремль готує широкий спектр дестабілізуючих дій.",
+  "posted": true,
+  "link": "https://www.independent.co.uk/news/world/europe/russia-hybrid-attacks-europe-2027-putin-b3109981.html",
+  "msg_id": 580
  }
 ]
