@@ -1,14 +1,5 @@
 [
  {
-  "t": 1798535008.8183734,
-  "src": "Five updates from the Ukraine-Russia war as Putin admits missile mistake",
-  "headline": "# 🚀 Головні події війни в Україні: заява Путіна про помилку з ракетою та ситуація на фронті",
-  "summary": "# 🚀 Головні події війни в Україні: заява Путіна про помилку з ракетою та ситуація на фронті Президент Росії Володимир Путін публічно визнав технічну помилку під час одного з нещодавніх ракетних ударів, що призвело до непередбачуваних наслідків. Тим часом ситуація на лінії фронту залишається напруженою, тривають активні бойові дії на кількох напрямках.",
-  "posted": true,
-  "link": "https://www.independent.co.uk/bulletin/news/ukraine-russia-war-latest-updates-b3109418.html",
-  "msg_id": 534
- },
- {
   "t": 1798539477.2377393,
   "src": "‘Make It Impossible’: How Ukraine’s Strikes Isolated Russian-Held Crimea",
   "headline": "🌉 Як удари ЗСУ ізолювали окупований Крим",
@@ -436,5 +427,14 @@
   "posted": true,
   "link": "https://kyivindependent.com/ukraine-russia-swap-350-pows-each-in-first-stage-of-new-years-exchange/",
   "msg_id": 585
+ },
+ {
+  "t": 1798665474.0489883,
+  "src": "Donald Trump claims 1,000 prisoners of war exchanged but Russia reports far fewer",
+  "headline": "🇺🇸 Дональд Трамп заявив про обмін 1000 полонених між Україною та РФ, проте дані росії суттєво відрізняються",
+  "summary": "🇺🇸 Дональд Трамп заявив про обмін 1000 полонених між Україною та РФ, проте дані росії суттєво відрізняються Обраний президент США Дональд Трамп повідомив про проведення масштабного обміну військовополоненими між Україною та росією, у результаті якого додому нібито повернулися понад 1000 осіб. Трамп підкреслив, що цей крок став можливим завдяки переговорам і є прикладом дипломатичного прогресу.",
+  "posted": true,
+  "link": "https://www.independent.co.uk/bulletin/news/donald-trump-russia-ukraine-prisoners-of-war-b3110236.html",
+  "msg_id": 586
  }
 ]
