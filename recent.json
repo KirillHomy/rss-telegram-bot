@@ -1,14 +1,5 @@
 [
  {
-  "t": 1798458398.8155532,
-  "src": "Zelensky hails historic strikes on Russia using only Ukrainian-made missiles",
-  "headline": "🚀 Україна успішно застосувала балістичні ракети власного виробництва для ударів по території РФ",
-  "summary": "🚀 Україна успішно застосувала балістичні ракети власного виробництва для ударів по території РФ Президент України Володимир Зеленський заявив про історичне досягнення вітчизняного оборонно-промислового комплексу — успішне застосування нових українських ракет для ураження військових цілей на території Росії.",
-  "posted": true,
-  "link": "https://www.independent.co.uk/bulletin/news/ukraine-ballistic-missiles-volodymyr-zelensky-war-russia-b3109079.html",
-  "msg_id": 512
- },
- {
   "t": 1798460215.504206,
   "src": "Ex-Ukrainian lawmaker sentenced to 6 years for attempting to bribe Dnipro mayor",
   "headline": "⚖️ Екснардепа засудили до 6 років ув'язнення за спробу підкупу міського голови Дніпра",
@@ -430,5 +421,20 @@
   "posted": true,
   "link": "https://kyivindependent.com/ukraines-european-allies-donate-locomotives-as-russia-targets-railway-infrastructure/",
   "msg_id": 560
+ },
+ {
+  "t": 1798588913.0879705,
+  "src": "Zelensky blasts Putin’s ‘absurd’ declaration of solidarity with Cuba as strikes loom",
+  "headline": "(dup) Zelensky blasts Putin’s ‘absurd’ declaration of solidarity with Cuba as strikes loom",
+  "posted": false
+ },
+ {
+  "t": 1798588961.06724,
+  "src": "Russia hits Kyiv with ballistic missiles, injures 3, hours before New Year's ceasefire begins",
+  "headline": "🚀 Росія завдала удару балістичними ракетами по Києву: є поранені",
+  "summary": "🚀 Росія завдала удару балістичними ракетами по Києву: є поранені У ніч на 30 грудня російські війська атакували Київ балістичними ракетами. За повідомленням місцевої влади, внаслідок повітряного удару зазнала ураження будівля соціальної служби.",
+  "posted": true,
+  "link": "https://kyivindependent.com/russia-attacks-kyiv-with-ballistic-missiles-strikes-building/",
+  "msg_id": 561
  }
 ]
