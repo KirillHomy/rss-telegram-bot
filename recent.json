@@ -1,26 +1,5 @@
 [
  {
-  "t": 1798482696.861432,
-  "src": "Missile russe abattu en Finlande : Vladimir Poutine reconnaît la « responsabilité » de la Russie et évoque une erreur technique",
-  "headline": "(dup) Missile russe abattu en Finlande : Vladimir Poutine reconnaît la « responsabilité » de la Russie et évoque une erreur technique",
-  "posted": false
- },
- {
-  "t": 1798484637.32208,
-  "src": "Analysis: The year Russia's war hit a dead end on the battlefield",
-  "headline": "⚔️ Рік, коли війна Росії зайшла в глухий кут на полі бою",
-  "summary": "⚔️ Рік, коли війна Росії зайшла в глухий кут на полі бою Протягом п'ятого року повномасштабної війни проти України, на тлі погіршення відносин зі США та внутрішніх проблем, ситуація на фронті стала відносно позитивним аспектом для Києва у 2026 році. Найбільш очевидним об'єктивним показником зміни ситуації стало втрата Росією територій.",
-  "posted": true,
-  "link": "https://kyivindependent.com/analysis-the-year-russias-war-hit-a-dead-end-on-the-battlefield/",
-  "msg_id": 521
- },
- {
-  "t": 1798484645.975099,
-  "src": "Voices: Trump’s attack on Cuba shows how force is replacing international law",
-  "headline": "(dup) Voices: Trump’s attack on Cuba shows how force is replacing international law",
-  "posted": false
- },
- {
   "t": 1798485463.4024608,
   "src": "European leaders condemn US attack on Cuba, Ukraine highlights Havana's support for Russia",
   "headline": "🇪🇺🇺🇸 Реакція світових лідерів на удар США по Кубі та позиція України",
@@ -424,5 +403,20 @@
   "posted": true,
   "link": "https://www.spiegel.de/wirtschaft/lng-aus-russland-was-der-eu-importstopp-fuer-die-gaspreise-bedeutet-a-42b4188e-9ed4-4035-b5c4-f06c6fb5ce94#ref=rss",
   "msg_id": 571
+ },
+ {
+  "t": 1798614973.0938115,
+  "src": "Ukrainekrieg: Mehr als 220 eingeschlossene Bergleute nach russischem Angriff gemeldet",
+  "headline": "(dup) Ukrainekrieg: Mehr als 220 eingeschlossene Bergleute nach russischem Angriff gemeldet",
+  "posted": false
+ },
+ {
+  "t": 1798614996.26977,
+  "src": "Behind the lights: Moscow's lavish New Year displays try to mask fifth year of war with Ukraine",
+  "headline": "🎄 За фасадом святкових вогнів: у РФ намагаються створити ілюзію миру на тлі війни проти України",
+  "summary": "🎄 За фасадом святкових вогнів: у РФ намагаються створити ілюзію миру на тлі війни проти України Напередодні Нового року російська влада спрямовує значні ресурси на створення для власного населення вигадки нормального та мирного життя. Замість вирішення внутрішніх проблем у російських містах масово організовують розкішні святкові локації.",
+  "posted": true,
+  "link": "https://www.euronews.com/2026/12/30/behind-the-lights-moscows-lavish-new-year-displays-try-to-mask-fifth-year-of-war-with-ukra",
+  "msg_id": 573
  }
 ]
