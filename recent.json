@@ -1,14 +1,5 @@
 [
  {
-  "t": 1798498927.2959917,
-  "src": "A military menace or a ‘garage experiment’? Experts question US claims about Cuban drones",
-  "headline": "🚁 Віійськова загроза чи «гаражний експеримент»? Експерти сумніваються в заявах США про кубинські дрони",
-  "summary": "🚁 Віійськова загроза чи «гаражний експеримент»? Експерти сумніваються в заявах США про кубинські дрони Попри сувору нафтову блокаду з боку США, серед експертів виникають серйозні сумніви щодо спроможності Куби розробляти безпілотники, здатні завдати удару по американській території. Фахівці закликають критично ставитися до заяв адміністрації Дональда Трампа після інциденту в Гавані.",
-  "posted": true,
-  "link": "https://www.independent.co.uk/news/world/americas/donald-trump-elliott-abrams-cuban-iran-experts-b3109326.html",
-  "msg_id": 525
- },
- {
   "t": 1798513319.0336297,
   "src": "Russian drone attack kills 4 civilians in Kharkiv Oblast",
   "headline": "🚨 Російська атака дроном на Харківщині: загинули четверо цивільних",
@@ -448,5 +439,14 @@
   "posted": true,
   "link": "https://www.nytimes.com/2026/12/30/world/europe/ukraine-russia-strikes-cease-fire.html",
   "msg_id": 578
+ },
+ {
+  "t": 1798629493.77387,
+  "src": "'I'm proud of you': Boxing champion Usyk sends message to Ukrainian troops from World Sports Summit in Dubai",
+  "headline": "🥊 Олександр Усик звернувся до українських військових із Дубая",
+  "summary": "🥊 Олександр Усик звернувся до українських військових із Дубая Під час Всесвітнього спортивного саміту в Дубаї, який об'єднав провідних світових спортсменів для підсумків року, український чемпіон світу з боксу у надважкій вазі Олександр Усик висловив слова підтримки українським захисникам.",
+  "posted": true,
+  "link": "https://www.euronews.com/2026/12/30/im-proud-of-you-boxing-champion-usyk-sends-message-to-ukrainian-troops-from-world-sports-s",
+  "msg_id": 579
  }
 ]
