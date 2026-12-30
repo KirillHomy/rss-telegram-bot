@@ -1,29 +1,5 @@
 [
  {
-  "t": 1798521391.0417204,
-  "src": "Guerre en Ukraine : près de cinq ans après le début de l’offensive russe, l’armée de Vladimir Poutine peine à recruter",
-  "headline": "(dup) Guerre en Ukraine : près de cinq ans après le début de l’offensive russe, l’armée de Vladimir Poutine peine à recruter",
-  "posted": false
- },
- {
-  "t": 1798524115.6125493,
-  "src": "« Même en prison, nous avions plus de droits qu’ici… » : comment la Russie a envoyé des détenues au front",
-  "headline": "🪖 Російська армія залучає ув'язнених жінок до війни проти України",
-  "summary": "🪖 Російська армія залучає ув'язнених жінок до війни проти України Російське незалежне видання «Верстка» повідомляє, що з 2024 року міноборони РФ почало експериментувати з вербуванням жінок із виправних колоній. Засуджених відправляють поблизу лінії фронту, де вони стикаються з насильством та погрозами.",
-  "posted": true,
-  "link": "https://www.lemonde.fr/international/article/2026/12/29/meme-en-prison-nous-avions-plus-de-droits-qu-ici-comment-la-russie-a-envoye-des-detenues-au-front_6826220_3210.html",
-  "msg_id": 530
- },
- {
-  "t": 1798524236.3616521,
-  "src": "Ukraine on track to connect most renewable energy in almost five years",
-  "headline": "⚡ Україна встановить рекорд із введення відновлюваної енергетики за майже п'ять років",
-  "summary": "⚡ Україна встановить рекорд із введення відновлюваної енергетики за майже п'ять років У 2026 році Україна планує підключити більше потужностей відновлюваної енергетики, ніж у будь-який інший рік з початку повномасштабного вторгнення Росії. Про це свідчать дані профільних галузевих організацій.",
-  "posted": true,
-  "link": "https://www.theguardian.com/environment/2026/dec/29/ukraine-renewable-energy-wind-solar-power",
-  "msg_id": 531
- },
- {
   "t": 1798528573.4153278,
   "src": "Russia and Ukraine set to swap hundreds more POWs, Moscow lawmaker says",
   "headline": "(dup) Russia and Ukraine set to swap hundreds more POWs, Moscow lawmaker says",
@@ -448,5 +424,23 @@
   "posted": true,
   "link": "https://kyivindependent.com/latin-american-volunteers-retake-three-kharkiv-oblast-border-villages-regiment-says/",
   "msg_id": 581
+ },
+ {
+  "t": 1798654626.2351635,
+  "src": "Russia threatened Musk with strikes on Starlink satellites being used by Ukraine, says report",
+  "headline": "🛰 Росія погрожувала Ілону Маску ударами по супутниках Starlink, які використовує Україна",
+  "summary": "🛰 Росія погрожувала Ілону Маску ударами по супутниках Starlink, які використовує Україна РФ висунула погрози американському підприємцю Ілону Маску щодо можливого знищення супутників зв'язку Starlink, які відіграють критичну роль у забезпеченні комунікації Сил оборони України.",
+  "posted": true,
+  "link": "https://www.independent.co.uk/news/world/europe/russia-musk-starlink-ukraine-trump-b3110071.html",
+  "msg_id": 582
+ },
+ {
+  "t": 1798654746.825083,
+  "src": "After EU's unprecedented crypto ban, Kyrgyzstan shuts down 96 companies amid Russia sanctions evasion concerns",
+  "headline": "🇰🇬 У Киргизстані закрили 96 компаній через ризики обходу санкцій проти РФ",
+  "summary": "🇰🇬 У Киргизстані закрили 96 компаній через ризики обходу санкцій проти РФ У Киргизстані припинили діяльність 96 компаній та заблокували 381 банківський рахунок. Це сталося за кілька тижнів після того, як Європейський Союз запровадив безпрецедентні обмеження проти криптосектору цієї країни через занепокоєння щодо допомоги Росії в ухиленні від санкцій.",
+  "posted": true,
+  "link": "https://kyivindependent.com/after-eus-unprecedented-crypto-ban-kyrgyzstan-shuts-down-96-companies-amid-russia-sanctions-evasion-concerns/",
+  "msg_id": 583
  }
 ]
