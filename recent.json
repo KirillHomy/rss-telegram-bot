@@ -1,14 +1,5 @@
 [
  {
-  "t": 1798468316.0675373,
-  "src": "Russia preparing 'another massive strike,' Ukraine's military intelligence warns as New Year ceasefire approaches",
-  "headline": "🚨 Росія готує новий масований удар, — воєнна розвідка України",
-  "summary": "🚨 Росія готує новий масований удар, — воєнна розвідка України Головне управління розвідки Міністерства оборони України попереджає, що РФ готується завдати чергового масованого удару по території України. Намір здійснити нову атаку фіксують на тлі наближення новорічних свят та обговорень можливого припинення вогню.",
-  "posted": true,
-  "link": "https://kyivindependent.com/russia-preparing-another-massive-strike-ukraines-military-intelligence-warns-as-new-year-ceasefire-approaches/",
-  "msg_id": 514
- },
- {
   "t": 1798470109.8513153,
   "src": "Russian overnight strikes kill at least four in Ukraine and trigger blackout in Kyiv",
   "headline": "(dup) Russian overnight strikes kill at least four in Ukraine and trigger blackout in Kyiv",
@@ -436,5 +427,14 @@
   "posted": true,
   "link": "https://www.independent.co.uk/news/kim-jong-un-donald-trump-south-korea-pyongyang-cuba-b3109848.html",
   "msg_id": 562
+ },
+ {
+  "t": 1798598776.9827845,
+  "src": "Ukrainian missile reportedly strikes southern Russian air base",
+  "headline": "🔥 Удар по російській авіабазі",
+  "summary": "🔥 Удар по російській авіабазі У ніч на суботу внаслідок атаки зафіксовано вибухи та пожежу на військовому аеродромі «Ханська» в Республіці Адигея, РФ. Про це свідчать відеоматеріали очевидців, опубліковані українським моніторинговим каналом Exilenova Plus.",
+  "posted": true,
+  "link": "https://kyivindependent.com/ukrainian-missiles-reportedly-strike-southern-russian-air-base/",
+  "msg_id": 564
  }
 ]
