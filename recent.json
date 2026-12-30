@@ -1,14 +1,5 @@
 [
  {
-  "t": 1798496173.1371353,
-  "src": "Russia forcibly relocates over 30 civilians from Kinburn Spit after Ukrainian humanitarian mission delivers aid, Ukrainian military says",
-  "headline": "🇷🇺 Російські військові примусово вивезли понад 30 цивільних із Кінбурнської коси",
-  "summary": "🇷🇺 Російські військові примусово вивезли понад 30 цивільних із Кінбурнської коси Російські окупаційні війська здійснили примусове переміщення понад 30 мирних жителів із Кінбурнської коси. Це сталося одразу після того, як українська гуманітарна місія доставила на півострів допомогу місцевим жителям.",
-  "posted": true,
-  "link": "https://kyivindependent.com/russia-forcibly-relocates-over-30-civilians-from-kinburn-spit-after-ukrainian-humanitarian-mission-delivers-aid-ukrainian-military-says/",
-  "msg_id": 524
- },
- {
   "t": 1798498927.2959917,
   "src": "A military menace or a ‘garage experiment’? Experts question US claims about Cuban drones",
   "headline": "🚁 Віійськова загроза чи «гаражний експеримент»? Експерти сумніваються в заявах США про кубинські дрони",
@@ -424,5 +415,38 @@
   "posted": true,
   "link": "https://www.theguardian.com/artanddesign/gallery/2026/dec/30/revellers-guerillas-bathers-bobsleigh-the-guardian-best-photographs-2026",
   "msg_id": 576
+ },
+ {
+  "t": 1798626690.304022,
+  "src": "Ukraine: Blasts ring out across Kyiv",
+  "headline": "(dup) Ukraine: Blasts ring out across Kyiv",
+  "posted": false
+ },
+ {
+  "t": 1798626700.2030041,
+  "src": "Widespread power cuts as Russia strikes ahead of truce",
+  "headline": "(dup) Widespread power cuts as Russia strikes ahead of truce",
+  "posted": false
+ },
+ {
+  "t": 1798626703.8821678,
+  "src": "Russia fires missiles on Kyiv hours before New Year truce",
+  "headline": "(dup) Russia fires missiles on Kyiv hours before New Year truce",
+  "posted": false
+ },
+ {
+  "t": 1798626707.3785348,
+  "src": "Russian attacks cut power, heating and water hours before New Year's ceasefire, as 8 killed, 56 injured across Ukraine",
+  "headline": "(dup) Russian attacks cut power, heating and water hours before New Year's ceasefire, as 8 killed, 56 injured across Ukraine",
+  "posted": false
+ },
+ {
+  "t": 1798626744.9417064,
+  "src": "Russia Strikes Ukrainian Cities Hours Before a Truce, Again",
+  "headline": "🚨 Росія знову завдала ударів по українських містах за кілька годин до анонсованого перемир’я",
+  "summary": "🚨 Росія знову завдала ударів по українських містах за кілька годин до анонсованого перемир’я Російські війська здійснили чергову повітряну атаку на українську інфраструктуру та населені пункти напередодні запланованого припинення вогню. У більшості областей України тривала повітряна тривога через загрозу застосування ракетного озброєння та безпілотників.",
+  "posted": true,
+  "link": "https://www.nytimes.com/2026/12/30/world/europe/ukraine-russia-strikes-cease-fire.html",
+  "msg_id": 578
  }
 ]
