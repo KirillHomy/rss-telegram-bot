@@ -1,14 +1,5 @@
 [
  {
-  "t": 1798485463.4024608,
-  "src": "European leaders condemn US attack on Cuba, Ukraine highlights Havana's support for Russia",
-  "headline": "🇪🇺🇺🇸 Реакція світових лідерів на удар США по Кубі та позиція України",
-  "summary": "🇪🇺🇺🇸 Реакція світових лідерів на удар США по Кубі та позиція України Європейські лідери засудили військовий удар США по Кубі, завданий 28 грудня, а деякі з них поставили під сумнів його законність з погляду міжнародного права.",
-  "posted": true,
-  "link": "https://kyivindependent.com/european-leaders-condemn-us-attack-on-cuba-ukraine-highlights-havanas-support-for-russia/",
-  "msg_id": 522
- },
- {
   "t": 1798489905.1457646,
   "src": "3 killed after Russian drone strikes entrance to shelter in Shostka, officials say",
   "headline": "🚨 У Шостці троє людей загинули внаслідок удару російського дрона поблизу укриття",
@@ -418,5 +409,11 @@
   "posted": true,
   "link": "https://www.euronews.com/2026/12/30/behind-the-lights-moscows-lavish-new-year-displays-try-to-mask-fifth-year-of-war-with-ukra",
   "msg_id": 573
+ },
+ {
+  "t": 1798616769.348858,
+  "src": "General Staff: Russia has lost 1,713,144 troops in Ukraine since Feb. 24, 2022",
+  "headline": "(dup) General Staff: Russia has lost 1,713,144 troops in Ukraine since Feb. 24, 2022",
+  "posted": false
  }
 ]
