@@ -1,14 +1,5 @@
 [
  {
-  "t": 1798532180.6152625,
-  "src": "Russland plant laut Selenskyj weitere Großangriffe – Wolfgang Ischinger hält Lage für »gefährlicher denn je«",
-  "headline": "⚠️ Росія готує нові масовані удари, а безпекова ситуація в Європі є «небезпечнішою, ніж будь-коли» — Der Spiegel",
-  "summary": "⚠️ Росія готує нові масовані удари, а безпекова ситуація в Європі є «небезпечнішою, ніж будь-коли» — Der Spiegel Президент України Володимир Зеленський розраховує на нові масштабні атаки з боку Росії, спрямовані першочергово на інфраструктуру країни. Водночас обороноздатність України ускладнюється тим, що раніше обіцяні американські системи протиповітряної оборони досі відсутні в необхідній кілько",
-  "posted": true,
-  "link": "https://www.spiegel.de/ausland/russland-plant-laut-selenskyj-weitere-grossangriffe-wolfgang-ischinger-haelt-lage-fuer-gefaehrlicher-denn-je-a-84655439-b84e-4e7c-bd94-19d0aa93c793#ref=rss",
-  "msg_id": 533
- },
- {
   "t": 1798535008.8183734,
   "src": "Five updates from the Ukraine-Russia war as Putin admits missile mistake",
   "headline": "# 🚀 Головні події війни в Україні: заява Путіна про помилку з ракетою та ситуація на фронті",
@@ -430,5 +421,20 @@
   "posted": true,
   "link": "https://kyivindependent.com/ukrainians-trust-eu-three-times-more-than-us-poll-shows/",
   "msg_id": 584
+ },
+ {
+  "t": 1798662702.9886365,
+  "src": "Russland-Ukraine-Krieg: Größter Gefangenenaustausch auf der Zielgeraden",
+  "headline": "(dup) Russland-Ukraine-Krieg: Größter Gefangenenaustausch auf der Zielgeraden",
+  "posted": false
+ },
+ {
+  "t": 1798662725.253925,
+  "src": "Ukraine, Russia swap 350 POWs each in first stage of New Year's exchange",
+  "headline": "🔄 Україна та РФ провели перший етап новорічного обміну військовополоненими",
+  "summary": "🔄 Україна та РФ провели перший етап новорічного обміну військовополоненими Україна та Росія провели масштабний обмін військовополоненими у форматі «350 на 350». Цей процес став першим етапом у межах запланованого новорічного обміну між сторонами.",
+  "posted": true,
+  "link": "https://kyivindependent.com/ukraine-russia-swap-350-pows-each-in-first-stage-of-new-years-exchange/",
+  "msg_id": 585
  }
 ]
