@@ -1,14 +1,5 @@
 [
  {
-  "t": 1798543979.0986052,
-  "src": "Russian attacks kill at least 8, injure 25 across Ukraine over past day as strikes hit Sumy Oblast's energy infrastructure",
-  "headline": "⚡️ Наслідки російських обстрілів: щонайменше 8 загиблих і 25 поранених за добу",
-  "summary": "⚡️ Наслідки російських обстрілів: щонайменше 8 загиблих і 25 поранених за добу Протягом минулої доби внаслідок російських ударів по території України загинули щонайменше 8 мирних жителів, ще 25 отримали поранення різного ступеня тяжкості. Під вогнем опинилися кілька регіонів країни.",
-  "posted": true,
-  "link": "https://kyivindependent.com/russian-attacks-kill-at-least-8-injure-25-across-ukraine-over-past-day-as-strikes-hit-sumy-oblasts-energy-infrastructure/",
-  "msg_id": 540
- },
- {
   "t": 1798545703.7567081,
   "src": "Ukraine und Russland vereinbaren weiteren Gefangenenaustausch",
   "headline": "(dup) Ukraine und Russland vereinbaren weiteren Gefangenenaustausch",
@@ -436,5 +427,20 @@
   "posted": true,
   "link": "https://kyivindependent.com/ukraine-2026-year-in-photos/",
   "msg_id": 591
+ },
+ {
+  "t": 1798674378.0135465,
+  "src": "Russia and Ukraine exchange more prisoners of war ahead of planned 48-hour ceasefire",
+  "headline": "(dup) Russia and Ukraine exchange more prisoners of war ahead of planned 48-hour ceasefire",
+  "posted": false
+ },
+ {
+  "t": 1798674400.0978117,
+  "src": "Court rules in favor of 90-year-old artist Ivan Marchuk's fight to protect rights to his work",
+  "headline": "⚖️ Суд захистив авторські права 90-річного художника Івана Марчука",
+  "summary": "⚖️ Суд захистив авторські права 90-річного художника Івана Марчука Суд ухвалив рішення на користь видатного українського художника Івана Марчука у справі щодо захисту авторських прав на його мистецькі твори.",
+  "posted": true,
+  "link": "https://kyivindependent.com/court-rules-in-favor-of-90-year-old-artist-ivan-marchuks-fight-to-protect-rights-to-his-work/",
+  "msg_id": 592
  }
 ]
