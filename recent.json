@@ -1,14 +1,5 @@
 [
  {
-  "t": 1798518708.558041,
-  "src": "War in Ukraine: Nearly five years after Russia launched its offensive, Putin's army struggles to recruit",
-  "headline": "🪖 Армія РФ відчуває брак новобранців для війни проти України — Le Monde",
-  "summary": "🪖 Армія РФ відчуває брак новобранців для війни проти України — Le Monde Російські збройні сили зіштовхнулися зі значними труднощами під час набору нових військовослужбовців та добровольців для участі в бойових діях в Україні. Попри публічні заходи за участю керівництва РФ, спрямовані на стимулювання вербування, темпи залучення нового особового складу суттєво сповільнилися.",
-  "posted": true,
-  "link": "https://www.lemonde.fr/en/international/article/2026/12/29/war-in-ukraine-nearly-five-years-after-russia-launched-its-offensive-putin-s-army-struggles-to-recruit_6815206_4.html",
-  "msg_id": 528
- },
- {
   "t": 1798521391.0417204,
   "src": "Guerre en Ukraine : près de cinq ans après le début de l’offensive russe, l’armée de Vladimir Poutine peine à recruter",
   "headline": "(dup) Guerre en Ukraine : près de cinq ans après le début de l’offensive russe, l’armée de Vladimir Poutine peine à recruter",
@@ -448,5 +439,14 @@
   "posted": true,
   "link": "https://www.independent.co.uk/news/world/europe/russia-hybrid-attacks-europe-2027-putin-b3109981.html",
   "msg_id": 580
+ },
+ {
+  "t": 1798649263.687171,
+  "src": "Latin American volunteers retake three Kharkiv Oblast border villages, regiment says",
+  "headline": "🎖️ Латиноамериканські добровольці звільнили три прикордонні села на Харківщині",
+  "summary": "🎖️ Латиноамериканські добровольці звільнили три прикордонні села на Харківщині Українські бійці зі складу полку, до якого входять добровольці з країн Латинської Америки, деокупували три прикордонні населені пункти в Харківській області.",
+  "posted": true,
+  "link": "https://kyivindependent.com/latin-american-volunteers-retake-three-kharkiv-oblast-border-villages-regiment-says/",
+  "msg_id": 581
  }
 ]
