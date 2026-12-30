@@ -1,14 +1,5 @@
 [
  {
-  "t": 1798460215.504206,
-  "src": "Ex-Ukrainian lawmaker sentenced to 6 years for attempting to bribe Dnipro mayor",
-  "headline": "⚖️ Екснардепа засудили до 6 років ув'язнення за спробу підкупу міського голови Дніпра",
-  "summary": "⚖️ Екснардепа засудили до 6 років ув'язнення за спробу підкупу міського голови Дніпра Колишнього народного депутата України визнали винним у спробі дати хабар міському голові Дніпра Борису Філатову та засудили до 6 років позбавлення волі. Судовий вердикт доповнив низку корупційних справ, у яких фігурує ексдепутат Максим Микитась.",
-  "posted": true,
-  "link": "https://kyivindependent.com/ex-ukrainian-lawmaker-sentenced-to-6-years-for-attempting-to-bribe-dnipro-mayor/",
-  "msg_id": 513
- },
- {
   "t": 1798468316.0675373,
   "src": "Russia preparing 'another massive strike,' Ukraine's military intelligence warns as New Year ceasefire approaches",
   "headline": "🚨 Росія готує новий масований удар, — воєнна розвідка України",
@@ -436,5 +427,14 @@
   "posted": true,
   "link": "https://kyivindependent.com/russia-attacks-kyiv-with-ballistic-missiles-strikes-building/",
   "msg_id": 561
+ },
+ {
+  "t": 1798590698.7505932,
+  "src": "North Korean leader vows to expand nuclear arsenal and condemns US over Cuba strike",
+  "headline": "nuclear arsenal",
+  "summary": "nuclear arsenal Kim Jong Un",
+  "posted": true,
+  "link": "https://www.independent.co.uk/news/kim-jong-un-donald-trump-south-korea-pyongyang-cuba-b3109848.html",
+  "msg_id": 562
  }
 ]
