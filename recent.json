@@ -1,14 +1,5 @@
 [
  {
-  "t": 1798479220.832651,
-  "src": "Bulletin world briefing: Several still missing after fatal building collapse in Germany",
-  "headline": "🇩🇪 Кілька людей досі вважаються зниклими безвісти після обвалу будівлі в Німеччині",
-  "summary": "🇩🇪 Кілька людей досі вважаються зниклими безвісти після обвалу будівлі в Німеччині У Німеччині тривають пошуково-рятувальні операції на місці трагічного обвалу будівлі, що стався напередодні. Внаслідок інциденту є загиблі, проте точна кількість жертв поки остаточно не встановлена через складність розбору завалів.",
-  "posted": true,
-  "link": "https://www.independent.co.uk/bulletin/news/bulletin-world-briefing-on-monday-28-december-b3109209.html",
-  "msg_id": 519
- },
- {
   "t": 1798481776.9189348,
   "src": "Putin tells Finnish president Russian missile entered its airspace by mistake",
   "headline": "(dup) Putin tells Finnish president Russian missile entered its airspace by mistake",
@@ -436,5 +427,14 @@
   "posted": true,
   "link": "https://kyivindependent.com/russias-arctic-lng-fleet-is-empty-with-nowhere-to-go-days-before-eu-ban/",
   "msg_id": 569
+ },
+ {
+  "t": 1798610528.8060272,
+  "src": "Three brilliant cookbooks you might have missed in 2026 – and the recipes to try from them",
+  "headline": "📚 Три кулінарні книги 2026 року, які варто уваги",
+  "summary": "📚 Три кулінарні книги 2026 року, які варто уваги Окрім гучних релізів від відомих шеф-кухарів, цього року вийшло кілька менш помітних, але надзвичайно цікавих кулінарних видань. Оглядачка Лорен Тейлор виділяє три книги, які несправедливо залишилися поза увагою широкого загалу, проте заслуговують на місце на кухні.",
+  "posted": true,
+  "link": "https://www.independent.co.uk/life-style/food-and-drink/recipes/best-cookbooks-2026-recipes-tamila-jewish-bakery-mark-wignall-b3107479.html",
+  "msg_id": 570
  }
 ]
