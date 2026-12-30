@@ -1,26 +1,5 @@
 [
  {
-  "t": 1798481776.9189348,
-  "src": "Putin tells Finnish president Russian missile entered its airspace by mistake",
-  "headline": "(dup) Putin tells Finnish president Russian missile entered its airspace by mistake",
-  "posted": false
- },
- {
-  "t": 1798481780.5708158,
-  "src": "Russian strikes on Ukraine kill at least 4, cut power in Kyiv ahead of planned holiday ceasefire",
-  "headline": "(dup) Russian strikes on Ukraine kill at least 4, cut power in Kyiv ahead of planned holiday ceasefire",
-  "posted": false
- },
- {
-  "t": 1798481847.378162,
-  "src": "700 Ukrainian POWs to return home in Dec. 30 exchange, top negotiator says",
-  "headline": "🇺🇦 До України повернуться 700 військовополонених під час обміну 30 грудня",
-  "summary": "🇺🇦 До України повернуться 700 військовополонених під час обміну 30 грудня 30 грудня заплановано черговий обмін військовополоненими, у результаті якого додому повернуться 700 українських захисників. Про це 28 грудня повідомив керівник фракції «Слуга народу» та один із головних українських перемовників Давид Арахамія.",
-  "posted": true,
-  "link": "https://kyivindependent.com/700-ukrainian-pows-to-return-home-in-dec-30-exchange-top-negotiator-says/",
-  "msg_id": 520
- },
- {
   "t": 1798482696.861432,
   "src": "Missile russe abattu en Finlande : Vladimir Poutine reconnaît la « responsabilité » de la Russie et évoque une erreur technique",
   "headline": "(dup) Missile russe abattu en Finlande : Vladimir Poutine reconnaît la « responsabilité » de la Russie et évoque une erreur technique",
@@ -436,5 +415,14 @@
   "posted": true,
   "link": "https://www.independent.co.uk/life-style/food-and-drink/recipes/best-cookbooks-2026-recipes-tamila-jewish-bakery-mark-wignall-b3107479.html",
   "msg_id": 570
+ },
+ {
+  "t": 1798612310.7626603,
+  "src": "LNG: Was der Stopp russischer Gasimporte für die EU bedeutet",
+  "headline": "🇪🇺 Кінець епохи: що означає для ЄС повна заборона на імпорт російського газу",
+  "summary": "🇪🇺 Кінець епохи: що означає для ЄС повна заборона на імпорт російського газу Європейський Союз із початком нового року повністю припиняє імпорт блакитного палива з Росії. Це рішення завершує 80-річний період енергетичних відносин між Європою та Москвою, який тривалий час використовувався Кремлем як інструмент політичного тиску та шантажу.",
+  "posted": true,
+  "link": "https://www.spiegel.de/wirtschaft/lng-aus-russland-was-der-eu-importstopp-fuer-die-gaspreise-bedeutet-a-42b4188e-9ed4-4035-b5c4-f06c6fb5ce94#ref=rss",
+  "msg_id": 571
  }
 ]
