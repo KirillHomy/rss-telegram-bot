@@ -1,14 +1,5 @@
 [
  {
-  "t": 1798578974.897487,
-  "src": "Former Russian deputy defense minister's sentence increased to 13.5 years after new bribery conviction",
-  "headline": "⚖️ Суд у Росії посилив вирок колишньому заступнику міністра оборони",
-  "summary": "⚖️ Суд у Росії посилив вирок колишньому заступнику міністра оборони Московський суд збільшив термін ув'язнення колишньому заступнику міністра оборони РФ до 13,5 років колонії суворого режиму за новими обвинуваченнями в хабарництві.",
-  "posted": true,
-  "link": "https://kyivindependent.com/former-russian-deputy-defense-ministers-sentence-increased-to-13-5-years-after-new-bribery-conviction/",
-  "msg_id": 551
- },
- {
   "t": 1798580794.3010375,
   "src": "Terror in Zaporizhzhia: As battlefield gains stall, Russia turns to destroying a city the size of Detroit",
   "headline": "🇪🇺 <strong>Ситуація в Запоріжжі: Росія посилює атаки на місто на тлі застою на фронті</strong>",
@@ -442,5 +433,38 @@
   "posted": true,
   "link": "https://www.spiegel.de/wirtschaft/unternehmen/ruestung-start-up-uforce-sucht-partner-in-der-autoindustrie-a-c47f6771-db45-4656-807a-35b95af7b81a#ref=rss",
   "msg_id": 600
+ },
+ {
+  "t": 1798709491.607354,
+  "src": "Thursday briefing: What was it like to report on the biggest stories of 2026?",
+  "headline": "(dup) Thursday briefing: What was it like to report on the biggest stories of 2026?",
+  "posted": false
+ },
+ {
+  "t": 1798709494.6108518,
+  "src": "General Staff: Russia has lost 1,715,077 troops in Ukraine since Feb. 24, 2022",
+  "headline": "(dup) General Staff: Russia has lost 1,715,077 troops in Ukraine since Feb. 24, 2022",
+  "posted": false
+ },
+ {
+  "t": 1798709501.2396615,
+  "src": "Russia and Ukraine enter 2-day New Year ceasefire, set to swap more prisoners",
+  "headline": "(dup) Russia and Ukraine enter 2-day New Year ceasefire, set to swap more prisoners",
+  "posted": false
+ },
+ {
+  "t": 1798709505.2929633,
+  "src": "Russian attacks kill at least 2, injure 37 across Ukraine over past day as US-monitored New Year's ceasefire begins",
+  "headline": "(dup) Russian attacks kill at least 2, injure 37 across Ukraine over past day as US-monitored New Year's ceasefire begins",
+  "posted": false
+ },
+ {
+  "t": 1798709661.5821435,
+  "src": "Death toll from Serbia's factory blasts climbs to 21",
+  "headline": "💥 Кількість жертв вибухів на заводі вибухівки в Сербії зросла до 21",
+  "summary": "💥 Кількість жертв вибухів на заводі вибухівки в Сербії зросла до 21 Кількість загиблих унаслідок серії потужних вибухів на заводі з виробництва вибухових речовин поблизу Белграда зросла до 21 особи. Про це повідомила влада Сербії після того, як один із постраждалих помер у лікарні від отриманих травм.",
+  "posted": true,
+  "link": "https://www.independent.co.uk/news/serbia-europe-belgrade-aleksandar-vucic-ukraine-b3110540.html",
+  "msg_id": 601
  }
 ]
