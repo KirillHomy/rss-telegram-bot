@@ -1,23 +1,5 @@
 [
  {
-  "t": 1798607821.5599272,
-  "src": "Court sentences man to 15 years in prison for attempting to coordinate Russian strikes on military targets in Rivne",
-  "headline": "⚖️ Суд засудив агента РФ до 15 років ув'язнення за спробу наведення ударів на Рівненщині",
-  "summary": "⚖️ Суд засудив агента РФ до 15 років ув'язнення за спробу наведення ударів на Рівненщині Рівненський суд виніс вирок у справі про державну зраду в умовах воєнного стану. Фігуранта визнано винним у спробі скоригувати російські ракетні та дронові удари по військових об'єктах у регіоні.",
-  "posted": true,
-  "link": "https://kyivindependent.com/court-sentences-man-to-15-years-in-prison-for-attempting-to-coordinate-russian-strikes-on-military-targets-in-rivne/",
-  "msg_id": 568
- },
- {
-  "t": 1798607941.953484,
-  "src": "Russia's Arctic LNG fleet is empty with nowhere to go days before EU ban",
-  "headline": "🛢️ Флот «Арктик СПГ» простоює без покупців напередодні заборони ЄС",
-  "summary": "🛢️ Флот «Арктик СПГ» простоює без покупців напередодні заборони ЄС Судна російської компанії «Новатэк» залишаються порожніми та не мають чіткого пункту призначення за кілька днів до набуття чинності нових санкційних обмежень Європейського Союзу. Попри заяви керівництва компанії про наявність альтернативних ринків збуту, ситуація демонструє серйозні проблеми для ключового проєкту зрідженого природн",
-  "posted": true,
-  "link": "https://kyivindependent.com/russias-arctic-lng-fleet-is-empty-with-nowhere-to-go-days-before-eu-ban/",
-  "msg_id": 569
- },
- {
   "t": 1798610528.8060272,
   "src": "Three brilliant cookbooks you might have missed in 2026 – and the recipes to try from them",
   "headline": "📚 Три кулінарні книги 2026 року, які варто уваги",
@@ -472,5 +454,14 @@
   "src": "Charkiw: Russischer Drohnenangriff inmitten von Waffenruhe – ein Kind getötet",
   "headline": "(dup) Charkiw: Russischer Drohnenangriff inmitten von Waffenruhe – ein Kind getötet",
   "posted": false
+ },
+ {
+  "t": 1798739210.5083442,
+  "src": "Russian FPV drone kills 33-year-old civic activist fighting on Ukraine's front line",
+  "headline": "🕯 На фронті загинув 33-річний громадський активіст Віталій Устименко",
+  "summary": "🕯 На фронті загинув 33-річний громадський активіст Віталій Устименко На передовій під час виконання бойового завдання загинув відомий одеський громадський діяч і військовослужбовець Віталій Устименко. Життя 33-річного захисника обірвалося внаслідок влучання російського FPV-дрона.",
+  "posted": true,
+  "link": "https://kyivindependent.com/russian-fpv-drone-kills-33-year-old-civic-activist-fighting-on-ukraines-front-line/",
+  "msg_id": 610
  }
 ]
