@@ -1,14 +1,5 @@
 [
  {
-  "t": 1798558310.6851506,
-  "src": "SPD: Leitantrag zur Außenpolitik offenbart Orientierungslosigkeit – Kommentar",
-  "headline": "🇩🇪 Зовнішньополітична дезорієнтація: У Німеччині критикують новий проєкт резолюції СДПН",
-  "summary": "🇩🇪 Зовнішньополітична дезорієнтація: У Німеччині критикують новий проєкт резолюції СДПН Соціал-демократична партія Німеччини (СДПН) підготувала проєкт резолюції із зовнішньої політики для майбутнього з'їзду партії. Проте документ демонструє відсутність чіткої стратегії та орієнтирів політичної сили в нових геополітичних реаліях.",
-  "posted": true,
-  "link": "https://www.spiegel.de/politik/deutschland/spd-leitantrag-zur-aussenpolitik-offenbart-orientierungslosigkeit-kommentar-a-eb5dc686-85f9-460e-ab73-05f5a99a7376#ref=rss",
-  "msg_id": 543
- },
- {
   "t": 1798563738.4939075,
   "src": "Romania allocates $60 million for US weapons for Ukraine through PURL mechanism",
   "headline": "🇷🇴 Румунія виділить $60 млн на американську зброю для України через механізм PURL",
@@ -436,5 +427,14 @@
   "posted": true,
   "link": "https://www.lemonde.fr/international/article/2026/12/30/l-italie-suspend-ses-livraisons-d-armes-a-l-ukraine_6826636_3210.html",
   "msg_id": 594
+ },
+ {
+  "t": 1798688788.9554658,
+  "src": "Ukrainian attack on Kursk Oblast kills 18, injures 40, Russian official claims",
+  "headline": "🚨 У Курській області заявили про 18 загиблих внаслідок атаки",
+  "summary": "🚨 У Курській області заявили про 18 загиблих внаслідок атаки У РФ заявили про удар по Курській області, внаслідок якого, за даними місцевої влади, загинули 18 осіб, а ще 40 отримали поранення різного ступеня тяжкості.",
+  "posted": true,
+  "link": "https://kyivindependent.com/russian-governor-claims-ukrainian-attack-on-kursk-oblast-killed-18-injured-40/",
+  "msg_id": 595
  }
 ]
