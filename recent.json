@@ -1,14 +1,5 @@
 [
  {
-  "t": 1798606914.2255917,
-  "src": "‘I didn’t want to join a war’: claims of trafficking as Russian military enlists record numbers of foreign fighters",
-  "headline": "🌍 Росія масово вербує іноземців на війну проти України: поширено скарги на торгівлю людьми",
-  "summary": "🌍 Росія масово вербує іноземців на війну проти України: поширено скарги на торгівлю людьми Цього року Росія залучила до війни проти України понад 16 000 іноземних громадян, переважно з країн Азії, Африки та Латинської Америки. За даними розслідувань, значна частина новобранців заявляє, що стала жертвами обману та торгівлі людьми під час підписання контрактів із російською армією.",
-  "posted": true,
-  "link": "https://www.theguardian.com/world/2026/dec/30/russia-war-ukraine-military-foreign-fighters-recuitment-trafficking",
-  "msg_id": 566
- },
- {
   "t": 1798607821.5599272,
   "src": "Court sentences man to 15 years in prison for attempting to coordinate Russian strikes on military targets in Rivne",
   "headline": "⚖️ Суд засудив агента РФ до 15 років ув'язнення за спробу наведення ударів на Рівненщині",
@@ -474,6 +465,12 @@
   "t": 1798736510.6111748,
   "src": "Wiener Neujahrskonzert: Sender-Boykott aus Solidarität mit Ukraine",
   "headline": "(dup) Wiener Neujahrskonzert: Sender-Boykott aus Solidarität mit Ukraine",
+  "posted": false
+ },
+ {
+  "t": 1798737370.988987,
+  "src": "Charkiw: Russischer Drohnenangriff inmitten von Waffenruhe – ein Kind getötet",
+  "headline": "(dup) Charkiw: Russischer Drohnenangriff inmitten von Waffenruhe – ein Kind getötet",
   "posted": false
  }
 ]
