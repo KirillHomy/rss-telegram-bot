@@ -1,20 +1,5 @@
 [
  {
-  "t": 1798545703.7567081,
-  "src": "Ukraine und Russland vereinbaren weiteren Gefangenenaustausch",
-  "headline": "(dup) Ukraine und Russland vereinbaren weiteren Gefangenenaustausch",
-  "posted": false
- },
- {
-  "t": 1798546664.9284935,
-  "src": "At least four dead after plane crash in Nigeria",
-  "headline": "✈️ Авіакатастрофа в Нігерії: щонайменше четверо загиблих",
-  "summary": "✈️ Авіакатастрофа в Нігерії: щонайменше четверо загиблих У Нігерії сталася авіаційна катастрофа, внаслідок якої загинули щонайменше чотири людини. Наразі на місці події працюють рятувальні служби та слідчі органи, які з'ясовують обставити трагедії.",
-  "posted": true,
-  "link": "https://www.independent.co.uk/news/world/africa/plane-crash-nigeria-jay-jay-okocha-b3109529.html",
-  "msg_id": 541
- },
- {
   "t": 1798547597.9664726,
   "src": "Warning over energy price hike as spend on switching off UK wind farms hits record high",
   "headline": "📉 Витрати на компенсацію простою вітроелектростанцій у Британії досягли рекордних £2 мільярдів",
@@ -442,5 +427,14 @@
   "posted": true,
   "link": "https://kyivindependent.com/court-rules-in-favor-of-90-year-old-artist-ivan-marchuks-fight-to-protect-rights-to-his-work/",
   "msg_id": 592
+ },
+ {
+  "t": 1798677100.0403035,
+  "src": "'All he really wants is to inflict pain' — Zelensky rebuffs Trump's claim Putin wants peace",
+  "headline": "🛑 Зеленський відкинув заяви Трампа про нібито прагнення Путіна до миру",
+  "summary": "🛑 Зеленський відкинув заяви Трампа про нібито прагнення Путіна до миру Президент України Володимир Зеленський спростував твердження обраного президента США Дональда Трампа про те, що Володимир Путін бажає припинення війни. За словами українського лідера, дії та риторика Кремля свідчать про протилежне.",
+  "posted": true,
+  "link": "https://kyivindependent.com/all-he-really-wants-is-to-inflict-pain-zelensky-rebuffs-trumps-claim-putin-wants-peace/",
+  "msg_id": 593
  }
 ]
