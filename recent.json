@@ -1,14 +1,5 @@
 [
  {
-  "t": 1798605986.6789074,
-  "src": "Hundreds of Ukraine miners trapped by blackout after Russian strike",
-  "headline": "⚡️ Сотні українських шахтарів заблоковані під землею через знеструмлення внаслідок російського удару",
-  "summary": "⚡️ Сотні українських шахтарів заблоковані під землею через знеструмлення внаслідок російського удару Внаслідок масованої російської атаки на енергетичну інфраструктуру України сталася аварія на шахтах, що призвело до знеструмлення. Через відсутність електроенергії сотні гірників опинилися заблокованими під землею. На місцях працюють рятувальні служби, які намагаються відновити живлення для евакуац",
-  "posted": true,
-  "link": "https://www.lemonde.fr/en/international/article/2026/12/30/hundreds-of-ukraine-miners-trapped-by-blackout-after-russian-strike_6816100_4.html",
-  "msg_id": 565
- },
- {
   "t": 1798606914.2255917,
   "src": "‘I didn’t want to join a war’: claims of trafficking as Russian military enlists record numbers of foreign fighters",
   "headline": "🌍 Росія масово вербує іноземців на війну проти України: поширено скарги на торгівлю людьми",
@@ -477,6 +468,12 @@
   "t": 1798734696.7293878,
   "src": "Jahreswechsel in der Ukraine zwischen Freude und gebrochener Waffenruhe",
   "headline": "(dup) Jahreswechsel in der Ukraine zwischen Freude und gebrochener Waffenruhe",
+  "posted": false
+ },
+ {
+  "t": 1798736510.6111748,
+  "src": "Wiener Neujahrskonzert: Sender-Boykott aus Solidarität mit Ukraine",
+  "headline": "(dup) Wiener Neujahrskonzert: Sender-Boykott aus Solidarität mit Ukraine",
   "posted": false
  }
 ]
