@@ -1,14 +1,5 @@
 [
  {
-  "t": 1798586176.8131592,
-  "src": "Ukraine's European allies donate locomotives as Russia targets railway infrastructure",
-  "headline": "🚂 Європейські партнери передали Україні нові локомотиви на тлі атак на залізницю",
-  "summary": "🚂 Європейські партнери передали Україні нові локомотиви на тлі атак на залізницю Чехія, Естонія та Швеція передали Україні партію локомотивів для підтримки транспортної інфраструктури. Про це 29 грудня повідомили прем'єр-міністр Естонії Крістен Міхал, посольство Швеції в Україні та керівництво українського уряду.",
-  "posted": true,
-  "link": "https://kyivindependent.com/ukraines-european-allies-donate-locomotives-as-russia-targets-railway-infrastructure/",
-  "msg_id": 560
- },
- {
   "t": 1798588913.0879705,
   "src": "Zelensky blasts Putin’s ‘absurd’ declaration of solidarity with Cuba as strikes loom",
   "headline": "(dup) Zelensky blasts Putin’s ‘absurd’ declaration of solidarity with Cuba as strikes loom",
@@ -451,5 +442,14 @@
   "src": "Ukraine-Krieg: Größter Gefangenenaustausch abgeschlossen",
   "headline": "(dup) Ukraine-Krieg: Größter Gefangenenaustausch abgeschlossen",
   "posted": false
+ },
+ {
+  "t": 1798717442.8979516,
+  "src": "From Telegram to the kitchen table. That’s how manipulative narratives travel in Ukraine",
+  "headline": "📲 Як дезінформація з Telegram потрапляє в побутові розмови українців",
+  "summary": "📲 Як дезінформація з Telegram потрапляє в побутові розмови українців Як і більшість людей у світі, українці найчастіше отримують новини із соціальних мереж. Головною особливістю українського медіаполю є висока популярність платформи Telegram, відомої розгалуженою мережею анонімних каналів, які функціонують без жодного редакційного нагляду чи регулювання.",
+  "posted": true,
+  "link": "https://kyivindependent.com/from-telegram-to-the-kitchen-table-thats-how-manipulative-narratives-travel-in-ukraine/",
+  "msg_id": 604
  }
 ]
