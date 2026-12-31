@@ -1,11 +1,5 @@
 [
  {
-  "t": 1798626690.304022,
-  "src": "Ukraine: Blasts ring out across Kyiv",
-  "headline": "(dup) Ukraine: Blasts ring out across Kyiv",
-  "posted": false
- },
- {
   "t": 1798626700.2030041,
   "src": "Widespread power cuts as Russia strikes ahead of truce",
   "headline": "(dup) Widespread power cuts as Russia strikes ahead of truce",
@@ -436,5 +430,14 @@
   "src": "Russia and Ukraine swap hundreds more prisoners on first day of New Year ceasefire",
   "headline": "(dup) Russia and Ukraine swap hundreds more prisoners on first day of New Year ceasefire",
   "posted": false
+ },
+ {
+  "t": 1798756369.589338,
+  "src": "Zelensky formally dismisses Zaluzhnyi from UK ambassador post",
+  "headline": "🇬🇧 Зеленський офіційно звільнив Залужного з посади посла у Великій Британії",
+  "summary": "🇬🇧 Зеленський офіційно звільнив Залужного з посади посла у Великій Британії Президент України Володимир Зеленський підписав указ про звільнення Валерія Залужного з посади надзвичайного і повноважного посла України у Сполученому Королівстві Великої Британії та Північної Ірландії.",
+  "posted": true,
+  "link": "https://kyivindependent.com/zelensky-formally-dismisses-zaluzhnyi-from-uk-ambassador-post/",
+  "msg_id": 613
  }
 ]
