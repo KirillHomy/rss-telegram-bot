@@ -1,14 +1,5 @@
 [
  {
-  "t": 1798598776.9827845,
-  "src": "Ukrainian missile reportedly strikes southern Russian air base",
-  "headline": "🔥 Удар по російській авіабазі",
-  "summary": "🔥 Удар по російській авіабазі У ніч на суботу внаслідок атаки зафіксовано вибухи та пожежу на військовому аеродромі «Ханська» в Республіці Адигея, РФ. Про це свідчать відеоматеріали очевидців, опубліковані українським моніторинговим каналом Exilenova Plus.",
-  "posted": true,
-  "link": "https://kyivindependent.com/ukrainian-missiles-reportedly-strike-southern-russian-air-base/",
-  "msg_id": 564
- },
- {
   "t": 1798602375.6764784,
   "src": "Russian missile attack hits Kyiv hours before New Year ceasefire",
   "headline": "(dup) Russian missile attack hits Kyiv hours before New Year ceasefire",
@@ -478,5 +469,11 @@
   "posted": true,
   "link": "https://kyivindependent.com/ukraines-2026-in-10-charts/",
   "msg_id": 607
+ },
+ {
+  "t": 1798729306.8856783,
+  "src": "Ukrainians endure mass power outages on New Year's Eve after Russia pounds energy infrastructure ahead of ceasefire",
+  "headline": "(dup) Ukrainians endure mass power outages on New Year's Eve after Russia pounds energy infrastructure ahead of ceasefire",
+  "posted": false
  }
 ]
