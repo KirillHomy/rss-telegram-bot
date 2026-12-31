@@ -1,23 +1,5 @@
 [
  {
-  "t": 1798610528.8060272,
-  "src": "Three brilliant cookbooks you might have missed in 2026 – and the recipes to try from them",
-  "headline": "📚 Три кулінарні книги 2026 року, які варто уваги",
-  "summary": "📚 Три кулінарні книги 2026 року, які варто уваги Окрім гучних релізів від відомих шеф-кухарів, цього року вийшло кілька менш помітних, але надзвичайно цікавих кулінарних видань. Оглядачка Лорен Тейлор виділяє три книги, які несправедливо залишилися поза увагою широкого загалу, проте заслуговують на місце на кухні.",
-  "posted": true,
-  "link": "https://www.independent.co.uk/life-style/food-and-drink/recipes/best-cookbooks-2026-recipes-tamila-jewish-bakery-mark-wignall-b3107479.html",
-  "msg_id": 570
- },
- {
-  "t": 1798612310.7626603,
-  "src": "LNG: Was der Stopp russischer Gasimporte für die EU bedeutet",
-  "headline": "🇪🇺 Кінець епохи: що означає для ЄС повна заборона на імпорт російського газу",
-  "summary": "🇪🇺 Кінець епохи: що означає для ЄС повна заборона на імпорт російського газу Європейський Союз із початком нового року повністю припиняє імпорт блакитного палива з Росії. Це рішення завершує 80-річний період енергетичних відносин між Європою та Москвою, який тривалий час використовувався Кремлем як інструмент політичного тиску та шантажу.",
-  "posted": true,
-  "link": "https://www.spiegel.de/wirtschaft/lng-aus-russland-was-der-eu-importstopp-fuer-die-gaspreise-bedeutet-a-42b4188e-9ed4-4035-b5c4-f06c6fb5ce94#ref=rss",
-  "msg_id": 571
- },
- {
   "t": 1798614973.0938115,
   "src": "Ukrainekrieg: Mehr als 220 eingeschlossene Bergleute nach russischem Angriff gemeldet",
   "headline": "(dup) Ukrainekrieg: Mehr als 220 eingeschlossene Bergleute nach russischem Angriff gemeldet",
@@ -463,5 +445,14 @@
   "posted": true,
   "link": "https://kyivindependent.com/russian-fpv-drone-kills-33-year-old-civic-activist-fighting-on-ukraines-front-line/",
   "msg_id": 610
+ },
+ {
+  "t": 1798742890.808636,
+  "src": "Zelensky dismisses head of State Investigation Bureau",
+  "headline": "🇭🇷 🇺🇦 Зеленський звільнив очільника Державного бюро розслідувань",
+  "summary": "🇭🇷 🇺🇦 Зеленський звільнив очільника Державного бюро розслідувань Президент Володимир Зеленський 31 грудня звільнив голову Державного бюро розслідувань Олексія Сухачова у зв'язку із закінченням його п'ятирічного терміну повноважень.",
+  "posted": true,
+  "link": "https://kyivindependent.com/zelensky-dismisses-head-of-state-investigation-bureau/",
+  "msg_id": 611
  }
 ]
