@@ -1,23 +1,5 @@
 [
  {
-  "t": 1798588961.06724,
-  "src": "Russia hits Kyiv with ballistic missiles, injures 3, hours before New Year's ceasefire begins",
-  "headline": "🚀 Росія завдала удару балістичними ракетами по Києву: є поранені",
-  "summary": "🚀 Росія завдала удару балістичними ракетами по Києву: є поранені У ніч на 30 грудня російські війська атакували Київ балістичними ракетами. За повідомленням місцевої влади, внаслідок повітряного удару зазнала ураження будівля соціальної служби.",
-  "posted": true,
-  "link": "https://kyivindependent.com/russia-attacks-kyiv-with-ballistic-missiles-strikes-building/",
-  "msg_id": 561
- },
- {
-  "t": 1798590698.7505932,
-  "src": "North Korean leader vows to expand nuclear arsenal and condemns US over Cuba strike",
-  "headline": "nuclear arsenal",
-  "summary": "nuclear arsenal Kim Jong Un",
-  "posted": true,
-  "link": "https://www.independent.co.uk/news/kim-jong-un-donald-trump-south-korea-pyongyang-cuba-b3109848.html",
-  "msg_id": 562
- },
- {
   "t": 1798598776.9827845,
   "src": "Ukrainian missile reportedly strikes southern Russian air base",
   "headline": "🔥 Удар по російській авіабазі",
@@ -450,6 +432,27 @@
   "t": 1798718515.3010054,
   "src": "Ukraine and Russia observe New Year's truce, despite Russian claims of violations",
   "headline": "(dup) Ukraine and Russia observe New Year's truce, despite Russian claims of violations",
+  "posted": false
+ },
+ {
+  "t": 1798723025.4925208,
+  "src": "Russia moves to restore World War II-era airfields near Estonian border, minister says",
+  "headline": "🪖 Росія відновлює аеродроми часів Другої світової війни поблизу кордону з Естонією",
+  "summary": "🪖 Росія відновлює аеродроми часів Другої світової війни поблизу кордону з Естонією Російська Федерація розпочала роботи з відновлення аеродромів часів Другої світової війни, розташованих у безпосередній близькості до кордону з Естонією.",
+  "posted": true,
+  "link": "https://kyivindependent.com/russia-moves-to-restore-world-war-ii-era-airfields-near-estonian-border-minister-says/",
+  "msg_id": 605
+ },
+ {
+  "t": 1798723028.9749277,
+  "src": "Xi calls on more people in Taiwan to join the 'reunification' cause in New Year message",
+  "headline": "(dup) Xi calls on more people in Taiwan to join the 'reunification' cause in New Year message",
+  "posted": false
+ },
+ {
+  "t": 1798723032.559565,
+  "src": "Ukrainians to enter new year with power outages and threat of attacks as ceasefire ends",
+  "headline": "(dup) Ukrainians to enter new year with power outages and threat of attacks as ceasefire ends",
   "posted": false
  }
 ]
