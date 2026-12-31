@@ -1,14 +1,5 @@
 [
  {
-  "t": 1798563738.4939075,
-  "src": "Romania allocates $60 million for US weapons for Ukraine through PURL mechanism",
-  "headline": "🇷🇴 Румунія виділить $60 млн на американську зброю для України через механізм PURL",
-  "summary": "🇷🇴 Румунія виділить $60 млн на американську зброю для України через механізм PURL Уряд Румунії ухвалив рішення спрямувати 60 мільйонів доларів США на закупівлю американського озброєння та військового обладнання для потреб Збройних сил України. Фінансування здійснюватиметься через спеціальний механізм PURL (Prioritized Unfunded Requirements List).",
-  "posted": true,
-  "link": "https://kyivindependent.com/romania-allocates-60-million-for-us-weapons-for-ukraine-through-purl-mechanism/",
-  "msg_id": 544
- },
- {
   "t": 1798564624.8818102,
   "src": "Do the Cuba strikes mean a hit to your 401K?",
   "headline": "📉 Як військові удари США можуть вплинути на фондовий ринок та пенсійні заощадження",
@@ -436,5 +427,14 @@
   "posted": true,
   "link": "https://kyivindependent.com/russian-governor-claims-ukrainian-attack-on-kursk-oblast-killed-18-injured-40/",
   "msg_id": 595
+ },
+ {
+  "t": 1798694192.2089257,
+  "src": "New Year ceasefire between Russia and Ukraine takes effect",
+  "headline": "🕊️ Новорічне перемир'я між Україною та Росією набуло чинності",
+  "summary": "🕊️ Новорічне перемир'я між Україною та Росією набуло чинності Між Україною та Росією розпочалося тимчасове припинення вогню, приурочене до новорічних свят. Цій події передував черговий масований обстріл Києва з боку російських військ, наслідки якого зафіксували фотокореспонденти.",
+  "posted": true,
+  "link": "https://news.sky.com/story/new-year-ceasefire-between-russia-and-ukraine-takes-effect-after-two-sides-exchange-prisoners-of-war-13628815",
+  "msg_id": 597
  }
 ]
