@@ -1,11 +1,5 @@
 [
  {
-  "t": 1798614973.0938115,
-  "src": "Ukrainekrieg: Mehr als 220 eingeschlossene Bergleute nach russischem Angriff gemeldet",
-  "headline": "(dup) Ukrainekrieg: Mehr als 220 eingeschlossene Bergleute nach russischem Angriff gemeldet",
-  "posted": false
- },
- {
   "t": 1798614996.26977,
   "src": "Behind the lights: Moscow's lavish New Year displays try to mask fifth year of war with Ukraine",
   "headline": "🎄 За фасадом святкових вогнів: у РФ намагаються створити ілюзію миру на тлі війни проти України",
@@ -454,5 +448,14 @@
   "posted": true,
   "link": "https://kyivindependent.com/zelensky-dismisses-head-of-state-investigation-bureau/",
   "msg_id": 611
+ },
+ {
+  "t": 1798744597.8269327,
+  "src": "Pourquoi Vladimir Poutine ménage la Finlande après le tir de missile dans son espace aérien",
+  "headline": "🇫🇮 Le Monde: Чому Путін утримується від ескалації з Фінляндією після інциденту з ракетою",
+  "summary": "🇫🇮 Le Monde: Чому Путін утримується від ескалації з Фінляндією після інциденту з ракетою Президент Росії Володимир Путін під час зустрічі з журналістами в Москві продемонстрував стриману позицію щодо Фінляндії після того, як російська ракета порушила повітряний простір цієї країни.",
+  "posted": true,
+  "link": "https://www.lemonde.fr/international/article/2026/12/31/pourquoi-vladimir-poutine-menage-la-finlande-apres-le-tir-de-missile-dans-son-espace-aerien_6827013_3210.html",
+  "msg_id": 612
  }
 ]
