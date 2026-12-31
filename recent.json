@@ -1,14 +1,5 @@
 [
  {
-  "t": 1798580794.3010375,
-  "src": "Terror in Zaporizhzhia: As battlefield gains stall, Russia turns to destroying a city the size of Detroit",
-  "headline": "🇪🇺 <strong>Ситуація в Запоріжжі: Росія посилює атаки на місто на тлі застою на фронті</strong>",
-  "summary": "🇪🇺 <strong>Ситуація в Запоріжжі: Росія посилює атаки на місто на тлі застою на фронті</strong> Російські військові значно посилили удари по Запоріжжю, оскільки просування на лінії фронту сповільнилося. Одне з найбільших промислових та урбаністичних центрів південного сходу України опинилося під загрозою систематичного руйнування, подібного до того, яке раніше зазнали інші прифронтові регіони.",
-  "posted": true,
-  "link": "https://kyivindependent.com/why-russia-is-set-on-destroying-zaporizhzhia-a-ukrainian-city-the-size-of-detroit/",
-  "msg_id": 552
- },
- {
   "t": 1798583499.0804884,
   "src": "Putin threatened Europe when Russian missile crossed into Finland, says UK",
   "headline": "(dup) Putin threatened Europe when Russian missile crossed into Finland, says UK",
@@ -466,5 +457,14 @@
   "posted": true,
   "link": "https://www.independent.co.uk/news/serbia-europe-belgrade-aleksandar-vucic-ukraine-b3110540.html",
   "msg_id": 601
+ },
+ {
+  "t": 1798711424.3414314,
+  "src": "'In defiance of death' — In Kyiv, a Christmas ballet tells a story of resistance and immortality",
+  "headline": "🎭 Балет як символ спротиву: у Києві презентували виставу про творця «Щедрика»",
+  "summary": "🎭 Балет як символ спротиву: у Києві презентували виставу про творця «Щедрика» На сцені Національної опери України відбувся балет, присвячений життю та долі українського композитора Миколи Леонтовича — автора всесвітньо відомої різдвяної мелодії «Щедрик» (Carol of the Bells).",
+  "posted": true,
+  "link": "https://kyivindependent.com/in-defiance-of-death-in-kyiv-a-christmas-ballet-tells-a-story-of-resistance-and-immortality/",
+  "msg_id": 602
  }
 ]
