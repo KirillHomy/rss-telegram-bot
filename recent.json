@@ -1,23 +1,5 @@
 [
  {
-  "t": 1798619517.7750735,
-  "src": "Five updates from the Ukraine-Russia war ahead of 48-hour truce",
-  "headline": "🕊 Головні події війни в Україні напередодні 48-годинного припинення вогню",
-  "summary": "🕊 Головні події війни в Україні напередодні 48-годинного припинення вогню Напередодні оголошеного 48-годинного перемир'я ситуація вздовж лінії фронту залишається напруженою. Попри заяви про тимчасове припинення бойових дій, сторони продовжують фіксувати локальні обстріли та активність сил супротивника.",
-  "posted": true,
-  "link": "https://www.independent.co.uk/bulletin/news/ukraine-russia-war-updates-latest-b3109938.html",
-  "msg_id": 574
- },
- {
-  "t": 1798621338.68858,
-  "src": "Revellers, guerillas, bathers and a bobsleigh: the Guardian’s best photographs of 2026",
-  "headline": "📸 Найкращі світлини 2026 року за версією видання The Guardian",
-  "summary": "📸 Найкращі світлини 2026 року за версією видання The Guardian Британська газета The Guardian опублікувала підбірку найкращих фотографій 2026 року, зроблених штатними та залученими фотокореспондентами видання по всьому світу. До галереї увійшли кадри, що задокументували найважливіші глобальні події, соціальні зрушення та повсякденне життя людей.",
-  "posted": true,
-  "link": "https://www.theguardian.com/artanddesign/gallery/2026/dec/30/revellers-guerillas-bathers-bobsleigh-the-guardian-best-photographs-2026",
-  "msg_id": 576
- },
- {
   "t": 1798626690.304022,
   "src": "Ukraine: Blasts ring out across Kyiv",
   "headline": "(dup) Ukraine: Blasts ring out across Kyiv",
@@ -447,6 +429,12 @@
   "t": 1798748171.8334637,
   "src": "Krieg gegen die Ukraine: Kyjiw wirft Russland massive Verstöße gegen Neujahrswaffenruhe vor",
   "headline": "(dup) Krieg gegen die Ukraine: Kyjiw wirft Russland massive Verstöße gegen Neujahrswaffenruhe vor",
+  "posted": false
+ },
+ {
+  "t": 1798754507.4886527,
+  "src": "Russia and Ukraine swap hundreds more prisoners on first day of New Year ceasefire",
+  "headline": "(dup) Russia and Ukraine swap hundreds more prisoners on first day of New Year ceasefire",
   "posted": false
  }
 ]
