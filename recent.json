@@ -1,29 +1,5 @@
 [
  {
-  "t": 1798583499.0804884,
-  "src": "Putin threatened Europe when Russian missile crossed into Finland, says UK",
-  "headline": "(dup) Putin threatened Europe when Russian missile crossed into Finland, says UK",
-  "posted": false
- },
- {
-  "t": 1798583519.6277087,
-  "src": "‘I wouldn’t have known where to begin’: how our journalists combined skills to investigate Russia’s war deaths",
-  "headline": "📊 Як журналісти The Guardian розслідували реальні втрати армії РФ у війні проти України",
-  "summary": "📊 Як журналісти The Guardian розслідували реальні втрати армії РФ у війні проти України Видання The Guardian висвітлило деталі масштабного розслідування щодо реальних втрат російських військових під час повномасштабної агресії проти України. В основу матеріалу покладено аналіз злитого масиву даних, що містив понад 11 мільйонів свідоцтв про смерть.",
-  "posted": true,
-  "link": "https://www.theguardian.com/membership/2026/dec/29/combining-different-skills-to-investigate-russias-war-deaths",
-  "msg_id": 553
- },
- {
-  "t": 1798583640.5038974,
-  "src": "Bulletin world briefing: German police suspect fatal four-storey flat explosion was deliberate",
-  "headline": "💥 Поліція Німеччини підозрює умисний підрив житлового будинку",
-  "summary": "💥 Поліція Німеччини підозрює умисний підрив житлового будинку Німецькі правоохоронці розслідують смертельний вибух у чотириповерховому житловому будинку. За попередніми даними слідства, катастрофа не була випадковістю або технічною несправністю — поліція підозрює, що вибух влаштували навмисно.",
-  "posted": true,
-  "link": "https://www.independent.co.uk/bulletin/news/bulletin-world-briefing-on-tuesday-29-december-b3109701.html",
-  "msg_id": 554
- },
- {
   "t": 1798584454.802769,
   "src": "Putin has no intention of ending war in next 2 years, Ukraine's drone forces commander says",
   "headline": "⚠️ Путін не планує припиняти війну у найближчі два роки, — командувач Сил безпілотних систем",
@@ -466,5 +442,32 @@
   "posted": true,
   "link": "https://kyivindependent.com/in-defiance-of-death-in-kyiv-a-christmas-ballet-tells-a-story-of-resistance-and-immortality/",
   "msg_id": 602
+ },
+ {
+  "t": 1798713967.0898337,
+  "src": "Russia and Ukraine enter 2-day New Year ceasefire, set to swap more prisoners",
+  "headline": "(dup) Russia and Ukraine enter 2-day New Year ceasefire, set to swap more prisoners",
+  "posted": false
+ },
+ {
+  "t": 1798714016.0575328,
+  "src": "The Year When Ukraine Went Back on the Offensive",
+  "headline": "🇺🇦 Сили оборони України повернулися до наступальних дій: деталі операції «Кит»",
+  "summary": "🇺🇦 Сили оборони України повернулися до наступальних дій: деталі операції «Кит» Українські військові відновили масштабні контрнаступальні операції на південно-східному напрямку. Зокрема, стало відомо про проведення спеціальної операції під кодовою назвою «Кит» (Operation Whale).",
+  "posted": true,
+  "link": "https://www.nytimes.com/2026/12/31/world/europe/ukraine-counteroffensive-operation-whale.html",
+  "msg_id": 603
+ },
+ {
+  "t": 1798714019.5752816,
+  "src": "Ukrainian forces regain more territory in 2026 than in previous 3 years altogether, commander-in-chief says",
+  "headline": "(dup) Ukrainian forces regain more territory in 2026 than in previous 3 years altogether, commander-in-chief says",
+  "posted": false
+ },
+ {
+  "t": 1798714023.1847048,
+  "src": "Ukraine returns 350 POWs from Russian captivity in 2nd stage of New Year's exchange",
+  "headline": "(dup) Ukraine returns 350 POWs from Russian captivity in 2nd stage of New Year's exchange",
+  "posted": false
  }
 ]
