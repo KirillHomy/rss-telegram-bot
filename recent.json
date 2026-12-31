@@ -1,23 +1,5 @@
 [
  {
-  "t": 1798574547.6845312,
-  "src": "Russia trying to ‘divide’ NATO allies over airspace violations, warns Poland",
-  "headline": "⚠️ Росія намагається розділити союзників НАТО через порушення повітряного простору — МЗС Польщі",
-  "summary": "⚠️ Росія намагається розділити союзників НАТО через порушення повітряного простору — МЗС Польщі РФ свідомо провокує порушення повітряного простору країн Альянсу, щоб протестувати їхню реакцію та створити розкол між союзниками. Про це заявив міністр закордонних справ Польщі Радослав Сікорський після серії останніх інцидентів на східному фланзі НАТО.",
-  "posted": true,
-  "link": "https://www.independent.co.uk/news/world/europe/russia-nato-allies-airspace-violations-b3109599.html",
-  "msg_id": 548
- },
- {
-  "t": 1798574668.4382784,
-  "src": "Russian strikes on Ukraine's Zaporizhzhia kill several ahead of second holiday ceasefire",
-  "headline": "🚨 Внаслідок російського обстрілу Запоріжжя загинули щонайменше п'ятеро людей",
-  "summary": "🚨 Внаслідок російського обстрілу Запоріжжя загинули щонайменше п'ятеро людей Унаслідок чергової атаки російських безпілотників та ракет по Запоріжжю загинули щонайменше п'ятеро осіб. Про це у вівторок повідомив голова Запорізької обласної військової адміністрації Михайло Семикін.",
-  "posted": true,
-  "link": "https://www.france24.com/en/europe/20261229-russian-drone-strikes-ukraine-zaporizhzhia-kill-3-ahead-planned-holiday-ceasefire",
-  "msg_id": 550
- },
- {
   "t": 1798578974.897487,
   "src": "Former Russian deputy defense minister's sentence increased to 13.5 years after new bribery conviction",
   "headline": "⚖️ Суд у Росії посилив вирок колишньому заступнику міністра оборони",
@@ -436,5 +418,29 @@
   "posted": true,
   "link": "https://www.independent.co.uk/asia/china/taiwan-2027-invasion-china-xi-jinping-us-militaries-b3100086.html",
   "msg_id": 598
+ },
+ {
+  "t": 1798705082.8584707,
+  "src": "Chinese engines are powering new wave of Russian drones, experts say",
+  "headline": "🇨🇳 Нова хвиля російських реактивних дронів оснащена двигунами з Китаю — експерти",
+  "summary": "🇨🇳 Нова хвиля російських реактивних дронів оснащена двигунами з Китаю — експерти Нове покоління російських ударних безпілотників, які завдають ударів по території України, працює переважно на двигунах китайського виробництва. Про це повідомляє видання The Guardian з посиланням на результати аналізу фахівців.",
+  "posted": true,
+  "link": "https://www.theguardian.com/world/2026/dec/31/russia-drones-engines-made-china-ukraine",
+  "msg_id": 599
+ },
+ {
+  "t": 1798705089.2336795,
+  "src": "US monitors New Year ceasefire as 2nd Russia-Ukraine holiday truce underway",
+  "headline": "(dup) US monitors New Year ceasefire as 2nd Russia-Ukraine holiday truce underway",
+  "posted": false
+ },
+ {
+  "t": 1798705203.3704221,
+  "src": "Rüstung: Start-up Uforce sucht Partner in der Autoindustrie",
+  "headline": "🛡 Українсько-британський стартап Uforce шукає партнерів у німецькому автопромі",
+  "summary": "🛡 Українсько-британський стартап Uforce шукає партнерів у німецькому автопромі Українсько-британська компанія Uforce, яка вважається одним із найцінніших оборонних стартапів Європи, розпочала пошук нових промислових партнерів.",
+  "posted": true,
+  "link": "https://www.spiegel.de/wirtschaft/unternehmen/ruestung-start-up-uforce-sucht-partner-in-der-autoindustrie-a-c47f6771-db45-4656-807a-35b95af7b81a#ref=rss",
+  "msg_id": 600
  }
 ]
