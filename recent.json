@@ -1,14 +1,5 @@
 [
  {
-  "t": 1798547597.9664726,
-  "src": "Warning over energy price hike as spend on switching off UK wind farms hits record high",
-  "headline": "📉 Витрати на компенсацію простою вітроелектростанцій у Британії досягли рекордних £2 мільярдів",
-  "summary": "📉 Витрати на компенсацію простою вітроелектростанцій у Британії досягли рекордних £2 мільярдів Цього року витрати Великої Британії на купівлю альтернативної енергії через неможливість прийняти електрику від вітропарків сягнули рекордних 2 мільярдів фунтів стерлінгів. Основною причиною є дефіцит потужностей кабельних мереж, через який оператори змушені вимикати вірнові генератори під час пікового в",
-  "posted": true,
-  "link": "https://www.independent.co.uk/news/uk/home-news/wind-farms-generation-ofgem-neso-energy-b3103041.html",
-  "msg_id": 542
- },
- {
   "t": 1798558310.6851506,
   "src": "SPD: Leitantrag zur Außenpolitik offenbart Orientierungslosigkeit – Kommentar",
   "headline": "🇩🇪 Зовнішньополітична дезорієнтація: У Німеччині критикують новий проєкт резолюції СДПН",
@@ -436,5 +427,14 @@
   "posted": true,
   "link": "https://kyivindependent.com/all-he-really-wants-is-to-inflict-pain-zelensky-rebuffs-trumps-claim-putin-wants-peace/",
   "msg_id": 593
+ },
+ {
+  "t": 1798678010.5256648,
+  "src": "L’Italie suspend ses livraisons d’armes à l’Ukraine",
+  "headline": "🇮🇹 Італія призупиняє постачання зброї Україні",
+  "summary": "🇮🇹 Італія призупиняє постачання зброї Україні Уряд Італії ухвалив рішення тимчасово призупинити передачу нових пакетів військової допомоги Україні. Про це повідомляє видання Le Monde.",
+  "posted": true,
+  "link": "https://www.lemonde.fr/international/article/2026/12/30/l-italie-suspend-ses-livraisons-d-armes-a-l-ukraine_6826636_3210.html",
+  "msg_id": 594
  }
 ]
