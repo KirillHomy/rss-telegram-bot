@@ -1,20 +1,5 @@
 [
  {
-  "t": 1798614996.26977,
-  "src": "Behind the lights: Moscow's lavish New Year displays try to mask fifth year of war with Ukraine",
-  "headline": "🎄 За фасадом святкових вогнів: у РФ намагаються створити ілюзію миру на тлі війни проти України",
-  "summary": "🎄 За фасадом святкових вогнів: у РФ намагаються створити ілюзію миру на тлі війни проти України Напередодні Нового року російська влада спрямовує значні ресурси на створення для власного населення вигадки нормального та мирного життя. Замість вирішення внутрішніх проблем у російських містах масово організовують розкішні святкові локації.",
-  "posted": true,
-  "link": "https://www.euronews.com/2026/12/30/behind-the-lights-moscows-lavish-new-year-displays-try-to-mask-fifth-year-of-war-with-ukra",
-  "msg_id": 573
- },
- {
-  "t": 1798616769.348858,
-  "src": "General Staff: Russia has lost 1,713,144 troops in Ukraine since Feb. 24, 2022",
-  "headline": "(dup) General Staff: Russia has lost 1,713,144 troops in Ukraine since Feb. 24, 2022",
-  "posted": false
- },
- {
   "t": 1798619517.7750735,
   "src": "Five updates from the Ukraine-Russia war ahead of 48-hour truce",
   "headline": "🕊 Головні події війни в Україні напередодні 48-годинного припинення вогню",
@@ -457,5 +442,11 @@
   "posted": true,
   "link": "https://www.lemonde.fr/international/article/2026/12/31/pourquoi-vladimir-poutine-menage-la-finlande-apres-le-tir-de-missile-dans-son-espace-aerien_6827013_3210.html",
   "msg_id": 612
+ },
+ {
+  "t": 1798748171.8334637,
+  "src": "Krieg gegen die Ukraine: Kyjiw wirft Russland massive Verstöße gegen Neujahrswaffenruhe vor",
+  "headline": "(dup) Krieg gegen die Ukraine: Kyjiw wirft Russland massive Verstöße gegen Neujahrswaffenruhe vor",
+  "posted": false
  }
 ]
