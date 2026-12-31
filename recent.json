@@ -1,17 +1,5 @@
 [
  {
-  "t": 1798602375.6764784,
-  "src": "Russian missile attack hits Kyiv hours before New Year ceasefire",
-  "headline": "(dup) Russian missile attack hits Kyiv hours before New Year ceasefire",
-  "posted": false
- },
- {
-  "t": 1798603299.1465933,
-  "src": "Ukraine: Russland mit neuen Angriffen vor der Feuerpause",
-  "headline": "(dup) Ukraine: Russland mit neuen Angriffen vor der Feuerpause",
-  "posted": false
- },
- {
   "t": 1798605986.6789074,
   "src": "Hundreds of Ukraine miners trapped by blackout after Russian strike",
   "headline": "⚡️ Сотні українських шахтарів заблоковані під землею через знеструмлення внаслідок російського удару",
@@ -475,5 +463,14 @@
   "src": "Ukrainians endure mass power outages on New Year's Eve after Russia pounds energy infrastructure ahead of ceasefire",
   "headline": "(dup) Ukrainians endure mass power outages on New Year's Eve after Russia pounds energy infrastructure ahead of ceasefire",
   "posted": false
+ },
+ {
+  "t": 1798733811.5699267,
+  "src": "Russia loses nearly 100,000 more troops in 2026 than in 2025, military says",
+  "headline": "📉 Втрати російської армії у 2026 році зросли майже на 100 тисяч осіб — Генштаб ЗСУ",
+  "summary": "📉 Втрати російської армії у 2026 році зросли майже на 100 тисяч осіб — Генштаб ЗСУ За даними Генерального штабу Збройних сил України, втрати російських окупаційних військ у 2026 році виявилися майже на 100 000 осіб більшими, ніж за аналогічний період 2025 року.",
+  "posted": true,
+  "link": "https://kyivindependent.com/russia-loses-nearly-100-000-more-troops-in-2026-than-in-2025-military-says/",
+  "msg_id": 609
  }
 ]
