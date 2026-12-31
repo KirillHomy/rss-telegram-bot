@@ -1,11 +1,5 @@
 [
  {
-  "t": 1798588913.0879705,
-  "src": "Zelensky blasts Putin’s ‘absurd’ declaration of solidarity with Cuba as strikes loom",
-  "headline": "(dup) Zelensky blasts Putin’s ‘absurd’ declaration of solidarity with Cuba as strikes loom",
-  "posted": false
- },
- {
   "t": 1798588961.06724,
   "src": "Russia hits Kyiv with ballistic missiles, injures 3, hours before New Year's ceasefire begins",
   "headline": "🚀 Росія завдала удару балістичними ракетами по Києву: є поранені",
@@ -451,5 +445,11 @@
   "posted": true,
   "link": "https://kyivindependent.com/from-telegram-to-the-kitchen-table-thats-how-manipulative-narratives-travel-in-ukraine/",
   "msg_id": 604
+ },
+ {
+  "t": 1798718515.3010054,
+  "src": "Ukraine and Russia observe New Year's truce, despite Russian claims of violations",
+  "headline": "(dup) Ukraine and Russia observe New Year's truce, despite Russian claims of violations",
+  "posted": false
  }
 ]
