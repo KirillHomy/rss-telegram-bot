@@ -1,29 +1,5 @@
 [
  {
-  "t": 1798584454.802769,
-  "src": "Putin has no intention of ending war in next 2 years, Ukraine's drone forces commander says",
-  "headline": "⚠️ Путін не планує припиняти війну у найближчі два роки, — командувач Сил безпілотних систем",
-  "summary": "⚠️ Путін не планує припиняти війну у найближчі два роки, — командувач Сил безпілотних систем Російська Федерація не має наміру завершувати бойові дії проти України протягом наступних двох років. Відповідне рішення вже ухвалено керівництвом країни-агресорки.",
-  "posted": true,
-  "link": "https://kyivindependent.com/putin-has-no-intention-of-ending-war-in-next-two-years-ukraines-drone-forces-commander-says/",
-  "msg_id": 555
- },
- {
-  "t": 1798585334.793301,
-  "src": "Trump hails final stages of Ukraine-Russia prisoner swap, holiday ceasefire",
-  "headline": "🤝 Трамп привітав завершальний етап обміну полоненими між Україною та Росією",
-  "summary": "🤝 Трамп привітав завершальний етап обміну полоненими між Україною та Росією Україна та Росія планують здійснити масштабний обмін близько 1 400 військовополоненими на території Білорусі. Цей процес відбувається на тлі домовленостей про святкове припинення вогню.",
-  "posted": true,
-  "link": "https://www.washingtonpost.com/world/2026/12/29/trump-hails-final-stages-ukraine-russia-prisoner-swap-holiday-ceasefire/",
-  "msg_id": 559
- },
- {
-  "t": 1798586168.5706828,
-  "src": "Ukraine, Russia to exchange 1,400 POWs on last December days, Trump says",
-  "headline": "(dup) Ukraine, Russia to exchange 1,400 POWs on last December days, Trump says",
-  "posted": false
- },
- {
   "t": 1798586176.8131592,
   "src": "Ukraine's European allies donate locomotives as Russia targets railway infrastructure",
   "headline": "🚂 Європейські партнери передали Україні нові локомотиви на тлі атак на залізницю",
@@ -468,6 +444,12 @@
   "t": 1798714023.1847048,
   "src": "Ukraine returns 350 POWs from Russian captivity in 2nd stage of New Year's exchange",
   "headline": "(dup) Ukraine returns 350 POWs from Russian captivity in 2nd stage of New Year's exchange",
+  "posted": false
+ },
+ {
+  "t": 1798715774.9983623,
+  "src": "Ukraine-Krieg: Größter Gefangenenaustausch abgeschlossen",
+  "headline": "(dup) Ukraine-Krieg: Größter Gefangenenaustausch abgeschlossen",
   "posted": false
  }
 ]
