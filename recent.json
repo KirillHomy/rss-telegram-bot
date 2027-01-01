@@ -1,14 +1,5 @@
 [
  {
-  "t": 1798669937.0809076,
-  "src": "Daytime explosion with no air raid alert near Kyiv office of nuclear safety center injures 4",
-  "headline": "💥 Вибух поблизу Центру з ядерної безпеки на Київщині: чотири людини постраждали",
-  "summary": "💥 Вибух поблизу Центру з ядерної безпеки на Київщині: чотири людини постраждали У Київській області стався вибух неподалік офісу Державного науково-технічного центру з ядерної та радіаційної безпеки. Повітряна тривога в регіоні під час інциденту не оголошувалася. За даними Національної поліції, унаслідок події чотири особи отримали поранення.",
-  "posted": true,
-  "link": "https://kyivindependent.com/daytime-explosion-with-no-air-raid-alert-near-kyiv-office-of-nuclear-safety-center-injures-4/",
-  "msg_id": 587
- },
- {
   "t": 1798671833.639277,
   "src": "Ukraine war: The battle goes underground",
   "headline": "🪖 Війна під землею: як армії адаптуються до загрози дронів",
@@ -400,5 +391,11 @@
   "posted": true,
   "link": "https://www.nytimes.com/2027/01/01/world/europe/ukraine-drones-russia-war.html",
   "msg_id": 621
+ },
+ {
+  "t": 1798800372.6364515,
+  "src": "Ukraine says Russian attacks kill 6 as both sides trade accusations of ceasefire violations",
+  "headline": "(dup) Ukraine says Russian attacks kill 6 as both sides trade accusations of ceasefire violations",
+  "posted": false
  }
 ]
