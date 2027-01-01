@@ -1,23 +1,5 @@
 [
  {
-  "t": 1798677100.0403035,
-  "src": "'All he really wants is to inflict pain' — Zelensky rebuffs Trump's claim Putin wants peace",
-  "headline": "🛑 Зеленський відкинув заяви Трампа про нібито прагнення Путіна до миру",
-  "summary": "🛑 Зеленський відкинув заяви Трампа про нібито прагнення Путіна до миру Президент України Володимир Зеленський спростував твердження обраного президента США Дональда Трампа про те, що Володимир Путін бажає припинення війни. За словами українського лідера, дії та риторика Кремля свідчать про протилежне.",
-  "posted": true,
-  "link": "https://kyivindependent.com/all-he-really-wants-is-to-inflict-pain-zelensky-rebuffs-trumps-claim-putin-wants-peace/",
-  "msg_id": 593
- },
- {
-  "t": 1798678010.5256648,
-  "src": "L’Italie suspend ses livraisons d’armes à l’Ukraine",
-  "headline": "🇮🇹 Італія призупиняє постачання зброї Україні",
-  "summary": "🇮🇹 Італія призупиняє постачання зброї Україні Уряд Італії ухвалив рішення тимчасово призупинити передачу нових пакетів військової допомоги Україні. Про це повідомляє видання Le Monde.",
-  "posted": true,
-  "link": "https://www.lemonde.fr/international/article/2026/12/30/l-italie-suspend-ses-livraisons-d-armes-a-l-ukraine_6826636_3210.html",
-  "msg_id": 594
- },
- {
   "t": 1798688788.9554658,
   "src": "Ukrainian attack on Kursk Oblast kills 18, injures 40, Russian official claims",
   "headline": "🚨 У Курській області заявили про 18 загиблих внаслідок атаки",
@@ -384,6 +366,12 @@
   "t": 1798806685.2929313,
   "src": "Brüchige Waffenruhe - Kiew meldet sechs Tote bei russischen Angriffen",
   "headline": "(dup) Brüchige Waffenruhe - Kiew meldet sechs Tote bei russischen Angriffen",
+  "posted": false
+ },
+ {
+  "t": 1798810294.6998305,
+  "src": "Russia violated New Year ceasefire killing six people, says Ukraine",
+  "headline": "(dup) Russia violated New Year ceasefire killing six people, says Ukraine",
   "posted": false
  }
 ]
