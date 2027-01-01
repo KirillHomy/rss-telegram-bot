@@ -373,5 +373,23 @@
   "src": "Russia violated New Year ceasefire killing six people, says Ukraine",
   "headline": "(dup) Russia violated New Year ceasefire killing six people, says Ukraine",
   "posted": false
+ },
+ {
+  "t": 1798812181.125958,
+  "src": "SBU arrests barista allegedly recruited by Russia to poison Ukrainian soldiers' coffee",
+  "headline": "☕️ СБУ затримала баристку, яку підозрюють у спробі отруїти українських військових",
+  "summary": "☕️ СБУ затримала баристку, яку підозрюють у спробі отруїти українських військових Служба безпеки України затримала баристку в Запорізькій області, яку підозрюють у роботі на російські спецслужби. За версією слідства, жінка планувала додавати хімічну отруту до кави, яку замовляли українські військовослужбовці.",
+  "posted": true,
+  "link": "https://kyivindependent.com/sbu-arrests-barista-allegedly-recruited-by-russia-to-poison-ukrainian-soldiers-coffee/",
+  "msg_id": 625
+ },
+ {
+  "t": 1798812308.6988432,
+  "src": "Love, death and money: exiled novelist explores impact of Ukraine war on Russian society",
+  "headline": "📖 Любов, смерть і гроші: Дмитро Глуховський досліджує вплив війни на російське суспільство",
+  "summary": "📖 Любов, смерть і гроші: Дмитро Глуховський досліджує вплив війни на російське суспільство У своєму новому романі «Реєстрація» відомий російський письменник-емігрант описує жорстку реальність путінської війни у провінційних містах Росії та серед міського середнього класу, який раніше виступав проти режиму. Сюжет зосереджений навколо життя мешканців Вологди, де герої намагаються вижити в умовах еко",
+  "posted": true,
+  "link": "https://www.theguardian.com/world/2027/jan/01/russia-dmitry-glukhovsky-registration-ukraine-war",
+  "msg_id": 627
  }
 ]
