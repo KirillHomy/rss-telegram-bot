@@ -1,20 +1,5 @@
 [
  {
-  "t": 1798711424.3414314,
-  "src": "'In defiance of death' — In Kyiv, a Christmas ballet tells a story of resistance and immortality",
-  "headline": "🎭 Балет як символ спротиву: у Києві презентували виставу про творця «Щедрика»",
-  "summary": "🎭 Балет як символ спротиву: у Києві презентували виставу про творця «Щедрика» На сцені Національної опери України відбувся балет, присвячений життю та долі українського композитора Миколи Леонтовича — автора всесвітньо відомої різдвяної мелодії «Щедрик» (Carol of the Bells).",
-  "posted": true,
-  "link": "https://kyivindependent.com/in-defiance-of-death-in-kyiv-a-christmas-ballet-tells-a-story-of-resistance-and-immortality/",
-  "msg_id": 602
- },
- {
-  "t": 1798713967.0898337,
-  "src": "Russia and Ukraine enter 2-day New Year ceasefire, set to swap more prisoners",
-  "headline": "(dup) Russia and Ukraine enter 2-day New Year ceasefire, set to swap more prisoners",
-  "posted": false
- },
- {
   "t": 1798714016.0575328,
   "src": "The Year When Ukraine Went Back on the Offensive",
   "headline": "🇺🇦 Сили оборони України повернулися до наступальних дій: деталі операції «Кит»",
@@ -387,6 +372,12 @@
   "t": 1798840909.7673655,
   "src": "Russia, Ukraine accuse each other of violations as fragile New Year ceasefire ends",
   "headline": "(dup) Russia, Ukraine accuse each other of violations as fragile New Year ceasefire ends",
+  "posted": false
+ },
+ {
+  "t": 1798843572.41803,
+  "src": "New Year truce between Russia and Ukraine ends",
+  "headline": "(dup) New Year truce between Russia and Ukraine ends",
   "posted": false
  }
 ]
