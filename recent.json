@@ -1,50 +1,5 @@
 [
  {
-  "t": 1798626700.2030041,
-  "src": "Widespread power cuts as Russia strikes ahead of truce",
-  "headline": "(dup) Widespread power cuts as Russia strikes ahead of truce",
-  "posted": false
- },
- {
-  "t": 1798626703.8821678,
-  "src": "Russia fires missiles on Kyiv hours before New Year truce",
-  "headline": "(dup) Russia fires missiles on Kyiv hours before New Year truce",
-  "posted": false
- },
- {
-  "t": 1798626707.3785348,
-  "src": "Russian attacks cut power, heating and water hours before New Year's ceasefire, as 8 killed, 56 injured across Ukraine",
-  "headline": "(dup) Russian attacks cut power, heating and water hours before New Year's ceasefire, as 8 killed, 56 injured across Ukraine",
-  "posted": false
- },
- {
-  "t": 1798626744.9417064,
-  "src": "Russia Strikes Ukrainian Cities Hours Before a Truce, Again",
-  "headline": "🚨 Росія знову завдала ударів по українських містах за кілька годин до анонсованого перемир’я",
-  "summary": "🚨 Росія знову завдала ударів по українських містах за кілька годин до анонсованого перемир’я Російські війська здійснили чергову повітряну атаку на українську інфраструктуру та населені пункти напередодні запланованого припинення вогню. У більшості областей України тривала повітряна тривога через загрозу застосування ракетного озброєння та безпілотників.",
-  "posted": true,
-  "link": "https://www.nytimes.com/2026/12/30/world/europe/ukraine-russia-strikes-cease-fire.html",
-  "msg_id": 578
- },
- {
-  "t": 1798629493.77387,
-  "src": "'I'm proud of you': Boxing champion Usyk sends message to Ukrainian troops from World Sports Summit in Dubai",
-  "headline": "🥊 Олександр Усик звернувся до українських військових із Дубая",
-  "summary": "🥊 Олександр Усик звернувся до українських військових із Дубая Під час Всесвітнього спортивного саміту в Дубаї, який об'єднав провідних світових спортсменів для підсумків року, український чемпіон світу з боксу у надважкій вазі Олександр Усик висловив слова підтримки українським захисникам.",
-  "posted": true,
-  "link": "https://www.euronews.com/2026/12/30/im-proud-of-you-boxing-champion-usyk-sends-message-to-ukrainian-troops-from-world-sports-s",
-  "msg_id": 579
- },
- {
-  "t": 1798643864.5943413,
-  "src": "From cyberattacks to assassinations: All the hybrid attacks Putin could launch on Europe in 2027",
-  "headline": "⚠️ Загроза гібридної війни РФ проти Європи",
-  "summary": "⚠️ Загроза гібридної війни РФ проти Європи Вищий військовий керівник Великої Британії попередив про плани Росії суттєво посилити гібридні атаки проти країн НАТО найближчими роками. За оцінками британського командування, Кремль готує широкий спектр дестабілізуючих дій.",
-  "posted": true,
-  "link": "https://www.independent.co.uk/news/world/europe/russia-hybrid-attacks-europe-2027-putin-b3109981.html",
-  "msg_id": 580
- },
- {
   "t": 1798649263.687171,
   "src": "Latin American volunteers retake three Kharkiv Oblast border villages, regiment says",
   "headline": "🎖️ Латиноамериканські добровольці звільнили три прикордонні села на Харківщині",
@@ -439,5 +394,14 @@
   "posted": true,
   "link": "https://kyivindependent.com/zelensky-formally-dismisses-zaluzhnyi-from-uk-ambassador-post/",
   "msg_id": 613
+ },
+ {
+  "t": 1798774319.294348,
+  "src": "Ukraine brought home 3,738 people from Russian captivity in 2026, Zelensky says in New Year's address",
+  "headline": "🇺🇦 Україна повернула з російського полону 3 738 людей у 2026 році, — Зеленський",
+  "summary": "🇺🇦 Україна повернула з російського полону 3 738 людей у 2026 році, — Зеленський У своєму новорічному зверненні Президент України Володимир Зеленський заявив, що протягом 2026 року з російського полону вдалося повернути 3 738 українців.",
+  "posted": true,
+  "link": "https://kyivindependent.com/ukraine-brought-home-3-738-people-from-russian-captivity-in-2026-zelensky-says-in-new-years-address/",
+  "msg_id": 615
  }
 ]
