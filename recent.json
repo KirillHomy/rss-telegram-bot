@@ -1,23 +1,5 @@
 [
  {
-  "t": 1798694192.2089257,
-  "src": "New Year ceasefire between Russia and Ukraine takes effect",
-  "headline": "🕊️ Новорічне перемир'я між Україною та Росією набуло чинності",
-  "summary": "🕊️ Новорічне перемир'я між Україною та Росією набуло чинності Між Україною та Росією розпочалося тимчасове припинення вогню, приурочене до новорічних свят. Цій події передував черговий масований обстріл Києва з боку російських військ, наслідки якого зафіксували фотокореспонденти.",
-  "posted": true,
-  "link": "https://news.sky.com/story/new-year-ceasefire-between-russia-and-ukraine-takes-effect-after-two-sides-exchange-prisoners-of-war-13628815",
-  "msg_id": 597
- },
- {
-  "t": 1798695098.108996,
-  "src": "China is preparing to attack Taiwan. Is the world ready?",
-  "headline": "taiwan-2027-invasion-china-xi-jinping-us-militaries-b3100086.html🇹🇼 Пекін готується до можливого нападу на Тайвань до 2027 року, що ставить перед світовою спіль",
-  "summary": "taiwan-2027-invasion-china-xi-jinping-us-militaries-b3100086.html🇹🇼 Пекін готується до можливого нападу на Тайвань до 2027 року, що ставить перед світовою спільнотою питання готовності до потенційного конфлікту з глобальними наслідками. Видання The Independent зазначає, що 2027 рік визначено китайським керівництвом як термін досягнення готовності до активних дій. У зв'язку з цим експерти та західн",
-  "posted": true,
-  "link": "https://www.independent.co.uk/asia/china/taiwan-2027-invasion-china-xi-jinping-us-militaries-b3100086.html",
-  "msg_id": 598
- },
- {
   "t": 1798705082.8584707,
   "src": "Chinese engines are powering new wave of Russian drones, experts say",
   "headline": "🇨🇳 Нова хвиля російських реактивних дронів оснащена двигунами з Китаю — експерти",
@@ -432,6 +414,12 @@
   "t": 1798822908.504887,
   "src": "Ukraine and Russia allege ceasefire violations with tense truce under pressure",
   "headline": "(dup) Ukraine and Russia allege ceasefire violations with tense truce under pressure",
+  "posted": false
+ },
+ {
+  "t": 1798830105.408842,
+  "src": "Ukraine-Krieg: Mindestens sechs Tote trotz Silvesterwaffenruhe",
+  "headline": "(dup) Ukraine-Krieg: Mindestens sechs Tote trotz Silvesterwaffenruhe",
   "posted": false
  }
 ]
