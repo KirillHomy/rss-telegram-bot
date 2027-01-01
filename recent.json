@@ -1,14 +1,5 @@
 [
  {
-  "t": 1798665474.0489883,
-  "src": "Donald Trump claims 1,000 prisoners of war exchanged but Russia reports far fewer",
-  "headline": "🇺🇸 Дональд Трамп заявив про обмін 1000 полонених між Україною та РФ, проте дані росії суттєво відрізняються",
-  "summary": "🇺🇸 Дональд Трамп заявив про обмін 1000 полонених між Україною та РФ, проте дані росії суттєво відрізняються Обраний президент США Дональд Трамп повідомив про проведення масштабного обміну військовополоненими між Україною та росією, у результаті якого додому нібито повернулися понад 1000 осіб. Трамп підкреслив, що цей крок став можливим завдяки переговорам і є прикладом дипломатичного прогресу.",
-  "posted": true,
-  "link": "https://www.independent.co.uk/bulletin/news/donald-trump-russia-ukraine-prisoners-of-war-b3110236.html",
-  "msg_id": 586
- },
- {
   "t": 1798669937.0809076,
   "src": "Daytime explosion with no air raid alert near Kyiv office of nuclear safety center injures 4",
   "headline": "💥 Вибух поблизу Центру з ядерної безпеки на Київщині: чотири людини постраждали",
@@ -385,5 +376,14 @@
   "posted": true,
   "link": "https://www.independent.co.uk/asia/east-asia/kim-jong-un-putin-north-korea-russia-ties-b3110970.html",
   "msg_id": 619
+ },
+ {
+  "t": 1798795918.1853375,
+  "src": "15 injured since ceasefire began on December 30, Kyiv says",
+  "headline": "⚠️ Київ заявив про 15 поранених від початку новорічного припинення вогню",
+  "summary": "⚠️ Київ заявив про 15 поранених від початку новорічного припинення вогню Українці та росіяни зустріли Новий рік в умовах крихкої паузи у бойових діях. Наразі триває другий із трьох запланованих етапів святкового припинення вогню.",
+  "posted": true,
+  "link": "https://www.france24.com/en/15-injured-since-ceasefire-began-on-december-30-kyiv-says",
+  "msg_id": 620
  }
 ]
