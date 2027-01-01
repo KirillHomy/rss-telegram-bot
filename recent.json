@@ -1,32 +1,5 @@
 [
  {
-  "t": 1798649263.687171,
-  "src": "Latin American volunteers retake three Kharkiv Oblast border villages, regiment says",
-  "headline": "🎖️ Латиноамериканські добровольці звільнили три прикордонні села на Харківщині",
-  "summary": "🎖️ Латиноамериканські добровольці звільнили три прикордонні села на Харківщині Українські бійці зі складу полку, до якого входять добровольці з країн Латинської Америки, деокупували три прикордонні населені пункти в Харківській області.",
-  "posted": true,
-  "link": "https://kyivindependent.com/latin-american-volunteers-retake-three-kharkiv-oblast-border-villages-regiment-says/",
-  "msg_id": 581
- },
- {
-  "t": 1798654626.2351635,
-  "src": "Russia threatened Musk with strikes on Starlink satellites being used by Ukraine, says report",
-  "headline": "🛰 Росія погрожувала Ілону Маску ударами по супутниках Starlink, які використовує Україна",
-  "summary": "🛰 Росія погрожувала Ілону Маску ударами по супутниках Starlink, які використовує Україна РФ висунула погрози американському підприємцю Ілону Маску щодо можливого знищення супутників зв'язку Starlink, які відіграють критичну роль у забезпеченні комунікації Сил оборони України.",
-  "posted": true,
-  "link": "https://www.independent.co.uk/news/world/europe/russia-musk-starlink-ukraine-trump-b3110071.html",
-  "msg_id": 582
- },
- {
-  "t": 1798654746.825083,
-  "src": "After EU's unprecedented crypto ban, Kyrgyzstan shuts down 96 companies amid Russia sanctions evasion concerns",
-  "headline": "🇰🇬 У Киргизстані закрили 96 компаній через ризики обходу санкцій проти РФ",
-  "summary": "🇰🇬 У Киргизстані закрили 96 компаній через ризики обходу санкцій проти РФ У Киргизстані припинили діяльність 96 компаній та заблокували 381 банківський рахунок. Це сталося за кілька тижнів після того, як Європейський Союз запровадив безпрецедентні обмеження проти криптосектору цієї країни через занепокоєння щодо допомоги Росії в ухиленні від санкцій.",
-  "posted": true,
-  "link": "https://kyivindependent.com/after-eus-unprecedented-crypto-ban-kyrgyzstan-shuts-down-96-companies-amid-russia-sanctions-evasion-concerns/",
-  "msg_id": 583
- },
- {
   "t": 1798660025.5168674,
   "src": "Ukrainians trust EU three times more than US, poll shows",
   "headline": "🇪🇺🇺🇸 Українці довіряють ЄС утричі більше, ніж США — опитування",
@@ -403,5 +376,14 @@
   "posted": true,
   "link": "https://kyivindependent.com/ukraine-brought-home-3-738-people-from-russian-captivity-in-2026-zelensky-says-in-new-years-address/",
   "msg_id": 615
+ },
+ {
+  "t": 1798789608.4828775,
+  "src": "Ukraine: Wolodymyr Selenskyj verspricht Erfolge, EU-Mitgliedschaft und erste Gripen-Kampfjets",
+  "headline": "✈️ Перші винищувачі Gripen та рух до ЄС: Зеленський окреслив пріоритети України",
+  "summary": "✈️ Перші винищувачі Gripen та рух до ЄС: Зеленський окреслив пріоритети України Президент України Володимир Зеленський у своєму зверненні висловив упевненість у майбутніх військових і політичних успіхах країни. Серед ключових очікувань глава держави відзначив анонсовану поставку перших шведських винищувачів Gripen та подальший поступ на шляху до членства в Європейському Союзі.",
+  "posted": true,
+  "link": "https://www.spiegel.de/ausland/ukraine-wolodymyr-selenskyj-verspricht-erfolge-und-eu-mitgliedschaft-a-1ce05ddc-ce68-4ec7-b1ab-74874ab75ee3#ref=rss",
+  "msg_id": 616
  }
 ]
