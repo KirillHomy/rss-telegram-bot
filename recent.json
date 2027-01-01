@@ -1,29 +1,5 @@
 [
  {
-  "t": 1798705082.8584707,
-  "src": "Chinese engines are powering new wave of Russian drones, experts say",
-  "headline": "🇨🇳 Нова хвиля російських реактивних дронів оснащена двигунами з Китаю — експерти",
-  "summary": "🇨🇳 Нова хвиля російських реактивних дронів оснащена двигунами з Китаю — експерти Нове покоління російських ударних безпілотників, які завдають ударів по території України, працює переважно на двигунах китайського виробництва. Про це повідомляє видання The Guardian з посиланням на результати аналізу фахівців.",
-  "posted": true,
-  "link": "https://www.theguardian.com/world/2026/dec/31/russia-drones-engines-made-china-ukraine",
-  "msg_id": 599
- },
- {
-  "t": 1798705089.2336795,
-  "src": "US monitors New Year ceasefire as 2nd Russia-Ukraine holiday truce underway",
-  "headline": "(dup) US monitors New Year ceasefire as 2nd Russia-Ukraine holiday truce underway",
-  "posted": false
- },
- {
-  "t": 1798705203.3704221,
-  "src": "Rüstung: Start-up Uforce sucht Partner in der Autoindustrie",
-  "headline": "🛡 Українсько-британський стартап Uforce шукає партнерів у німецькому автопромі",
-  "summary": "🛡 Українсько-британський стартап Uforce шукає партнерів у німецькому автопромі Українсько-британська компанія Uforce, яка вважається одним із найцінніших оборонних стартапів Європи, розпочала пошук нових промислових партнерів.",
-  "posted": true,
-  "link": "https://www.spiegel.de/wirtschaft/unternehmen/ruestung-start-up-uforce-sucht-partner-in-der-autoindustrie-a-c47f6771-db45-4656-807a-35b95af7b81a#ref=rss",
-  "msg_id": 600
- },
- {
   "t": 1798709491.607354,
   "src": "Thursday briefing: What was it like to report on the biggest stories of 2026?",
   "headline": "(dup) Thursday briefing: What was it like to report on the biggest stories of 2026?",
@@ -430,5 +406,14 @@
   "posted": true,
   "link": "https://www.lemonde.fr/international/article/2027/01/01/a-kiev-des-adieux-a-un-soldat-dans-un-cimetiere-a-une-soiree-festive-en-club-techno-un-reveillon-entre-gravite-et-determination-j-aimerais-que-ca-aille-mieux-en-2027-mais-on-n-y-croit-plus-vraiment_6827337_3210.html",
   "msg_id": 632
+ },
+ {
+  "t": 1798835497.7327995,
+  "src": "Hybrid warfare from Russia 'may intensify significantly' in 2027, Donald Tusk says",
+  "headline": "⚠️ Гібридна війна з боку Росії може значно посилитися у 2027 році, — Дональд Туск",
+  "summary": "⚠️ Гібридна війна з боку Росії може значно посилитися у 2027 році, — Дональд Туск Прем'єр-міністр Польщі Дональд Туск заявив про ризик суттєвого зростання гібридних загроз із боку Російської Федерації у 2027 році. За його словами, міжнародній спільноті слід готуватися до тривалого періоду геополітичної нестабільності та зростання тиску з боку Москви.",
+  "posted": true,
+  "link": "https://kyivindependent.com/hybrid-warfare-from-russia-may-intensify-significantly-in-2027-donald-tusk-says/",
+  "msg_id": 634
  }
 ]
