@@ -391,5 +391,14 @@
   "src": "Moscow violates New Year ceasefire over 5,000 times as Russian attacks kill at least 6, injure 15 across Ukraine over past day",
   "headline": "(dup) Moscow violates New Year ceasefire over 5,000 times as Russian attacks kill at least 6, injure 15 across Ukraine over past day",
   "posted": false
+ },
+ {
+  "t": 1798798625.3828773,
+  "src": "From Manicures to Munitions: Ukraine’s Drone Makers Find a Hidden Weapon",
+  "headline": "🛠 Від манікюру до боєприпасів: як цивільні українці розбудовують виробництво дронів",
+  "summary": "🛠 Від манікюру до боєприпасів: як цивільні українці розбудовують виробництво дронів В Україні триває масштабна розбудова децентралізованого виробництва безпілотників для потреб Збройних сил. До збирання FPV-дронів та розвідувальних апаратів дедалі частіше залучають цивільних фахівців із найрізноманітніших сфер — від б'юті-індустрії до IT.",
+  "posted": true,
+  "link": "https://www.nytimes.com/2027/01/01/world/europe/ukraine-drones-russia-war.html",
+  "msg_id": 621
  }
 ]
