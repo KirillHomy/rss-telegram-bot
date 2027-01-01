@@ -1,14 +1,5 @@
 [
  {
-  "t": 1798688788.9554658,
-  "src": "Ukrainian attack on Kursk Oblast kills 18, injures 40, Russian official claims",
-  "headline": "🚨 У Курській області заявили про 18 загиблих внаслідок атаки",
-  "summary": "🚨 У Курській області заявили про 18 загиблих внаслідок атаки У РФ заявили про удар по Курській області, внаслідок якого, за даними місцевої влади, загинули 18 осіб, а ще 40 отримали поранення різного ступеня тяжкості.",
-  "posted": true,
-  "link": "https://kyivindependent.com/russian-governor-claims-ukrainian-attack-on-kursk-oblast-killed-18-injured-40/",
-  "msg_id": 595
- },
- {
   "t": 1798694192.2089257,
   "src": "New Year ceasefire between Russia and Ukraine takes effect",
   "headline": "🕊️ Новорічне перемир'я між Україною та Росією набуло чинності",
@@ -418,5 +409,11 @@
   "posted": true,
   "link": "https://www.spiegel.de/politik/deutschland/wie-angela-merkel-und-olaf-scholz-beim-umgang-mit-dem-problem-donald-trump-versagten-a-5bf98553-e454-44d0-93e5-c2e01398b173#ref=rss",
   "msg_id": 631
+ },
+ {
+  "t": 1798820168.7152917,
+  "src": "EU bans Russian LNG, posing challenges for both Europe and Russia",
+  "headline": "(dup) EU bans Russian LNG, posing challenges for both Europe and Russia",
+  "posted": false
  }
 ]
