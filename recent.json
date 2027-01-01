@@ -1,32 +1,5 @@
 [
  {
-  "t": 1798671833.639277,
-  "src": "Ukraine war: The battle goes underground",
-  "headline": "🪖 Війна під землею: як армії адаптуються до загрози дронів",
-  "summary": "🪖 Війна під землею: як армії адаптуються до загрози дронів Через масове використання безпілотників на полі бою російські та українські війська змушені переносити свою діяльність під землю. Глибоко під поверхнею створюються артилерійські позиції, навчальні табори та польові шпиталі для захисту особового складу й забезпечення безперервності військових операцій.",
-  "posted": true,
-  "link": "https://www.france24.com/en/ukraine-war-the-battle-goes-underground",
-  "msg_id": 588
- },
- {
-  "t": 1798672642.4491794,
-  "src": "Guerre en Ukraine : « Pendant que des missiles tombent sur Kiev, des femmes accouchent dans les abris »",
-  "headline": "🤱 Пологи під обстрілами: як працюють київські пологові будинки",
-  "summary": "🤱 Пологи під обстрілами: як працюють київські пологові будинки У київському пологовому будинку №5 медики продовжують працювати попри постійні повітряні тривоги та ракетні удари. Через загрозу обстрілів вагітні жінки та породіллі змушені народжувати й проводити час у підземних укриттях.",
-  "posted": true,
-  "link": "https://www.lemonde.fr/international/article/2026/12/30/guerre-en-ukraine-pendant-que-des-missiles-tombent-sur-kiev-des-femmes-accouchent-dans-les-abris_6826628_3210.html",
-  "msg_id": 590
- },
- {
-  "t": 1798672762.861435,
-  "src": "Ukraine 2026: Year in photos",
-  "headline": "📸 2026 рік в Україні через об'єктиви фотокамер",
-  "summary": "📸 2026 рік в Україні через об'єктиви фотокамер Видання The Kyiv Independent опублікувало масштабну фотогалерею, що документує реалії життя в Україні у 2026 році. Серія з 51 знімка відображає ключові події та наслідки триваючої війни.",
-  "posted": true,
-  "link": "https://kyivindependent.com/ukraine-2026-year-in-photos/",
-  "msg_id": 591
- },
- {
   "t": 1798674378.0135465,
   "src": "Russia and Ukraine exchange more prisoners of war ahead of planned 48-hour ceasefire",
   "headline": "(dup) Russia and Ukraine exchange more prisoners of war ahead of planned 48-hour ceasefire",
@@ -397,5 +370,20 @@
   "src": "Ukraine says Russian attacks kill 6 as both sides trade accusations of ceasefire violations",
   "headline": "(dup) Ukraine says Russian attacks kill 6 as both sides trade accusations of ceasefire violations",
   "posted": false
+ },
+ {
+  "t": 1798803967.1086154,
+  "src": "General Staff: Russia has lost 1,715,836 troops in Ukraine since Feb. 24, 2022",
+  "headline": "(dup) General Staff: Russia has lost 1,715,836 troops in Ukraine since Feb. 24, 2022",
+  "posted": false
+ },
+ {
+  "t": 1798803990.5439575,
+  "src": "Six civilians killed in Ukraine truce",
+  "headline": "🚨 France 24: Шість цивільних загинули під час тимчасового перемир'я в Україні",
+  "summary": "🚨 France 24: Шість цивільних загинули під час тимчасового перемир'я в Україні Україна та Росія зустріли Новий рік в умовах тимчасової паузи у бойових діях. Це друга з трьох запланованих святкових тиш, однак про деескалацію на фронті наразі не йдеться.",
+  "posted": true,
+  "link": "https://www.france24.com/en/six-civilians-killed-in-ukraine-truce",
+  "msg_id": 623
  }
 ]
