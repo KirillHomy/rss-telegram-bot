@@ -1,14 +1,5 @@
 [
  {
-  "t": 1798660025.5168674,
-  "src": "Ukrainians trust EU three times more than US, poll shows",
-  "headline": "🇪🇺🇺🇸 Українці довіряють ЄС утричі більше, ніж США — опитування",
-  "summary": "🇪🇺🇺🇸 Українці довіряють ЄС утричі більше, ніж США — опитування Рівень довіри українського суспільства до Європейського Союзу наразі втричі перевищує показники довіри до Сполучених Штатів Америки. Про це свідчать результати нового соціологічного опитування.",
-  "posted": true,
-  "link": "https://kyivindependent.com/ukrainians-trust-eu-three-times-more-than-us-poll-shows/",
-  "msg_id": 584
- },
- {
   "t": 1798662702.9886365,
   "src": "Russland-Ukraine-Krieg: Größter Gefangenenaustausch auf der Zielgeraden",
   "headline": "(dup) Russland-Ukraine-Krieg: Größter Gefangenenaustausch auf der Zielgeraden",
@@ -385,5 +376,14 @@
   "posted": true,
   "link": "https://www.spiegel.de/ausland/ukraine-wolodymyr-selenskyj-verspricht-erfolge-und-eu-mitgliedschaft-a-1ce05ddc-ce68-4ec7-b1ab-74874ab75ee3#ref=rss",
   "msg_id": 616
+ },
+ {
+  "t": 1798792298.562461,
+  "src": "Verbot in Kraft: EU verbietet Importe von russischem Flüssiggas",
+  "headline": "🚫 ЄС повністю заборонив імпорт російського скрапленого газу",
+  "summary": "🚫 ЄС повністю заборонив імпорт російського скрапленого газу З початком нового року набрав чинності офіційна заборона Європейського Союзу на імпорт скрапленого природного газу (СПГ) з Росії. Це рішення стало черговим кроком у рамках системного обмеження російських енергоресурсів на європейському ринку.",
+  "posted": true,
+  "link": "https://www.tagesschau.de/ausland/fluessiggas-eu-russland-100.html",
+  "msg_id": 618
  }
 ]
