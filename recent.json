@@ -1,20 +1,5 @@
 [
  {
-  "t": 1798674378.0135465,
-  "src": "Russia and Ukraine exchange more prisoners of war ahead of planned 48-hour ceasefire",
-  "headline": "(dup) Russia and Ukraine exchange more prisoners of war ahead of planned 48-hour ceasefire",
-  "posted": false
- },
- {
-  "t": 1798674400.0978117,
-  "src": "Court rules in favor of 90-year-old artist Ivan Marchuk's fight to protect rights to his work",
-  "headline": "⚖️ Суд захистив авторські права 90-річного художника Івана Марчука",
-  "summary": "⚖️ Суд захистив авторські права 90-річного художника Івана Марчука Суд ухвалив рішення на користь видатного українського художника Івана Марчука у справі щодо захисту авторських прав на його мистецькі твори.",
-  "posted": true,
-  "link": "https://kyivindependent.com/court-rules-in-favor-of-90-year-old-artist-ivan-marchuks-fight-to-protect-rights-to-his-work/",
-  "msg_id": 592
- },
- {
   "t": 1798677100.0403035,
   "src": "'All he really wants is to inflict pain' — Zelensky rebuffs Trump's claim Putin wants peace",
   "headline": "🛑 Зеленський відкинув заяви Трампа про нібито прагнення Путіна до миру",
@@ -385,5 +370,14 @@
   "posted": true,
   "link": "https://www.france24.com/en/six-civilians-killed-in-ukraine-truce",
   "msg_id": 623
+ },
+ {
+  "t": 1798805037.501143,
+  "src": "European leaders call for end to Russia's 'nightmare' war in New Year's speeches, pledge continued support for Ukraine",
+  "headline": "Європейські лідери у новорічних зверненнях закликали покласти край «кошмарній» війні Росії проти України та пообецяли подальшу підтримку Києву. Провідні політич",
+  "summary": "Європейські лідери у новорічних зверненнях закликали покласти край «кошмарній» війні Росії проти України та пообецяли подальшу підтримку Києву. Провідні політичні діячі Європи наголосили на незмінності своєї позиції на тлі триваючих бойових дій. Президент Фінляндії Александр Стубб у своєму новорічному зверненні зазначив, що наразі не бачить перспектив швидкого завершення конфлікту, попри наявні ми",
+  "posted": true,
+  "link": "https://kyivindependent.com/european-leaders-call-for-end-to-russias-nightmare-war-in-new-years-speeches-pledge-continued-support-for-ukraine/",
+  "msg_id": 624
  }
 ]
