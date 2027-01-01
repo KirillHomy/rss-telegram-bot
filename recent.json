@@ -1,20 +1,5 @@
 [
  {
-  "t": 1798662702.9886365,
-  "src": "Russland-Ukraine-Krieg: Größter Gefangenenaustausch auf der Zielgeraden",
-  "headline": "(dup) Russland-Ukraine-Krieg: Größter Gefangenenaustausch auf der Zielgeraden",
-  "posted": false
- },
- {
-  "t": 1798662725.253925,
-  "src": "Ukraine, Russia swap 350 POWs each in first stage of New Year's exchange",
-  "headline": "🔄 Україна та РФ провели перший етап новорічного обміну військовополоненими",
-  "summary": "🔄 Україна та РФ провели перший етап новорічного обміну військовополоненими Україна та Росія провели масштабний обмін військовополоненими у форматі «350 на 350». Цей процес став першим етапом у межах запланованого новорічного обміну між сторонами.",
-  "posted": true,
-  "link": "https://kyivindependent.com/ukraine-russia-swap-350-pows-each-in-first-stage-of-new-years-exchange/",
-  "msg_id": 585
- },
- {
   "t": 1798665474.0489883,
   "src": "Donald Trump claims 1,000 prisoners of war exchanged but Russia reports far fewer",
   "headline": "🇺🇸 Дональд Трамп заявив про обмін 1000 полонених між Україною та РФ, проте дані росії суттєво відрізняються",
@@ -385,5 +370,11 @@
   "posted": true,
   "link": "https://www.tagesschau.de/ausland/fluessiggas-eu-russland-100.html",
   "msg_id": 618
+ },
+ {
+  "t": 1798794109.0362835,
+  "src": "Russia loses largest LNG market as EU ban takes effect",
+  "headline": "(dup) Russia loses largest LNG market as EU ban takes effect",
+  "posted": false
  }
 ]
