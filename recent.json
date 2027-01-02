@@ -1,11 +1,5 @@
 [
  {
-  "t": 1798748171.8334637,
-  "src": "Krieg gegen die Ukraine: Kyjiw wirft Russland massive Verstöße gegen Neujahrswaffenruhe vor",
-  "headline": "(dup) Krieg gegen die Ukraine: Kyjiw wirft Russland massive Verstöße gegen Neujahrswaffenruhe vor",
-  "posted": false
- },
- {
   "t": 1798754507.4886527,
   "src": "Russia and Ukraine swap hundreds more prisoners on first day of New Year ceasefire",
   "headline": "(dup) Russia and Ukraine swap hundreds more prisoners on first day of New Year ceasefire",
@@ -277,5 +271,14 @@
   "src": "General Staff: Russia has lost 1,716,529 troops in Ukraine since Feb. 24, 2022",
   "headline": "(dup) General Staff: Russia has lost 1,716,529 troops in Ukraine since Feb. 24, 2022",
   "posted": false
+ },
+ {
+  "t": 1798879669.8768044,
+  "src": "Russia kills 3, injures over 20 in Ukraine over past day despite New Year's ceasefire",
+  "headline": "⚠️ Наслідки російських обстрілів в Україні",
+  "summary": "⚠️ Наслідки російських обстрілів в Україні За минулу добу внаслідок російських атак в Україні загинули щонайменше троє мирних жителів, ще понад 20 людей дістали поранення різного ступеня тяжкості.",
+  "posted": true,
+  "link": "https://kyivindependent.com/russia-kills-3-injures-over-20-in-ukraine-over-past-day-despite-new-years-ceasefire/",
+  "msg_id": 639
  }
 ]
