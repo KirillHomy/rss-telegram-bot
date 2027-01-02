@@ -1,20 +1,5 @@
 [
  {
-  "t": 1798754507.4886527,
-  "src": "Russia and Ukraine swap hundreds more prisoners on first day of New Year ceasefire",
-  "headline": "(dup) Russia and Ukraine swap hundreds more prisoners on first day of New Year ceasefire",
-  "posted": false
- },
- {
-  "t": 1798756369.589338,
-  "src": "Zelensky formally dismisses Zaluzhnyi from UK ambassador post",
-  "headline": "🇬🇧 Зеленський офіційно звільнив Залужного з посади посла у Великій Британії",
-  "summary": "🇬🇧 Зеленський офіційно звільнив Залужного з посади посла у Великій Британії Президент України Володимир Зеленський підписав указ про звільнення Валерія Залужного з посади надзвичайного і повноважного посла України у Сполученому Королівстві Великої Британії та Північної Ірландії.",
-  "posted": true,
-  "link": "https://kyivindependent.com/zelensky-formally-dismisses-zaluzhnyi-from-uk-ambassador-post/",
-  "msg_id": 613
- },
- {
   "t": 1798774319.294348,
   "src": "Ukraine brought home 3,738 people from Russian captivity in 2026, Zelensky says in New Year's address",
   "headline": "🇺🇦 Україна повернула з російського полону 3 738 людей у 2026 році, — Зеленський",
@@ -289,5 +274,14 @@
   "posted": true,
   "link": "https://www.independent.co.uk/news/world/europe/estonian-civil-defence-weapons-drones-b3105719.html",
   "msg_id": 640
+ },
+ {
+  "t": 1798893104.0654647,
+  "src": "Mass energy outages hit Ukraine after Russian strikes, Kryvyi Rih 'completely without power'",
+  "headline": "⚡ Масові відключення світла в Україні через російські удари: Кривий Ріг повністю знеструмлено",
+  "summary": "⚡ Масові відключення світла в Україні через російські удари: Кривий Ріг повністю знеструмлено Внаслідок чергових обстрілів з боку РФ у семи областях України зафіксовано масштабні збої в електропостачанні. Про це повідомив національний оператор системи передачі «Укренерго».",
+  "posted": true,
+  "link": "https://kyivindependent.com/mass-outages-hit-ukraine-after-russian-strikes-kryvyi-rih-completely-without-power/",
+  "msg_id": 641
  }
 ]
