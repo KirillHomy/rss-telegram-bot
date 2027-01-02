@@ -1,71 +1,5 @@
 [
  {
-  "t": 1798718515.3010054,
-  "src": "Ukraine and Russia observe New Year's truce, despite Russian claims of violations",
-  "headline": "(dup) Ukraine and Russia observe New Year's truce, despite Russian claims of violations",
-  "posted": false
- },
- {
-  "t": 1798723025.4925208,
-  "src": "Russia moves to restore World War II-era airfields near Estonian border, minister says",
-  "headline": "🪖 Росія відновлює аеродроми часів Другої світової війни поблизу кордону з Естонією",
-  "summary": "🪖 Росія відновлює аеродроми часів Другої світової війни поблизу кордону з Естонією Російська Федерація розпочала роботи з відновлення аеродромів часів Другої світової війни, розташованих у безпосередній близькості до кордону з Естонією.",
-  "posted": true,
-  "link": "https://kyivindependent.com/russia-moves-to-restore-world-war-ii-era-airfields-near-estonian-border-minister-says/",
-  "msg_id": 605
- },
- {
-  "t": 1798723028.9749277,
-  "src": "Xi calls on more people in Taiwan to join the 'reunification' cause in New Year message",
-  "headline": "(dup) Xi calls on more people in Taiwan to join the 'reunification' cause in New Year message",
-  "posted": false
- },
- {
-  "t": 1798723032.559565,
-  "src": "Ukrainians to enter new year with power outages and threat of attacks as ceasefire ends",
-  "headline": "(dup) Ukrainians to enter new year with power outages and threat of attacks as ceasefire ends",
-  "posted": false
- },
- {
-  "t": 1798724773.386701,
-  "src": "Child killed, 2 other people injured in Kharkiv as Russia violates New Year's ceasefire",
-  "headline": "(dup) Child killed, 2 other people injured in Kharkiv as Russia violates New Year's ceasefire",
-  "posted": false
- },
- {
-  "t": 1798727512.548419,
-  "src": "‘Literally a matter of life and death’: Ukraine’s budget chief on why EU support is crucial in 2027",
-  "headline": "🇪🇺 🇺🇦 «Буквально питання життя і смерті»: чому підтримка ЄС у 2027 році є критичною для України",
-  "summary": "🇪🇺 🇺🇦 «Буквально питання життя і смерті»: чому підтримка ЄС у 2027 році є критичною для України Україна ризикує увійти у 2027 рік із дефіцитом фінансування у розмірі 75 мільярдів доларів, стагнуючою економікою та борговими зобов'язаннями на сотні мільярдів. Наразі міжнародні партнери ще не надали повних гарантій щодо надання коштів, необхідних для покриття цього бюджетного дефіциту.",
-  "posted": true,
-  "link": "https://kyivindependent.com/literally-a-matter-of-life-and-death-ukraines-budget-chief-on-why-eu-support-is-crucial-in-2027/",
-  "msg_id": 606
- },
- {
-  "t": 1798728415.0242364,
-  "src": "Ukraine's 2026 in 10 charts",
-  "headline": "📊 Війна в Україні у 10 графіках: підсумки аналізу The Kyiv Independent",
-  "summary": "📊 Війна в Україні у 10 графіках: підсумки аналізу The Kyiv Independent Видання The Kyiv Independent оприлюднило аналітичний матеріал із 10 графіками, що демонструють ключові тенденції російсько-української війни. Серед головних показників року — рекордна кількість російських повітряних атак, зростання втрат армії РФ, криза в енергосистемі через блекаути, а також структура міжнародної військової до",
-  "posted": true,
-  "link": "https://kyivindependent.com/ukraines-2026-in-10-charts/",
-  "msg_id": 607
- },
- {
-  "t": 1798729306.8856783,
-  "src": "Ukrainians endure mass power outages on New Year's Eve after Russia pounds energy infrastructure ahead of ceasefire",
-  "headline": "(dup) Ukrainians endure mass power outages on New Year's Eve after Russia pounds energy infrastructure ahead of ceasefire",
-  "posted": false
- },
- {
-  "t": 1798733811.5699267,
-  "src": "Russia loses nearly 100,000 more troops in 2026 than in 2025, military says",
-  "headline": "📉 Втрати російської армії у 2026 році зросли майже на 100 тисяч осіб — Генштаб ЗСУ",
-  "summary": "📉 Втрати російської армії у 2026 році зросли майже на 100 тисяч осіб — Генштаб ЗСУ За даними Генерального штабу Збройних сил України, втрати російських окупаційних військ у 2026 році виявилися майже на 100 000 осіб більшими, ніж за аналогічний період 2025 року.",
-  "posted": true,
-  "link": "https://kyivindependent.com/russia-loses-nearly-100-000-more-troops-in-2026-than-in-2025-military-says/",
-  "msg_id": 609
- },
- {
   "t": 1798734696.7293878,
   "src": "Jahreswechsel in der Ukraine zwischen Freude und gebrochener Waffenruhe",
   "headline": "(dup) Jahreswechsel in der Ukraine zwischen Freude und gebrochener Waffenruhe",
@@ -352,5 +286,11 @@
   "posted": true,
   "link": "https://kyivindependent.com/trump-announces-new-us-strikes-on-iran-threatens-to-destroy-energy-infrastructure/",
   "msg_id": 636
+ },
+ {
+  "t": 1798864289.4446702,
+  "src": "Krieg gegen die Ukraine: Waffenruhe endet - Raketenalarm ausgelöst",
+  "headline": "(dup) Krieg gegen die Ukraine: Waffenruhe endet - Raketenalarm ausgelöst",
+  "posted": false
  }
 ]
