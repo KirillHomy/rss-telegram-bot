@@ -1,32 +1,5 @@
 [
  {
-  "t": 1798739210.5083442,
-  "src": "Russian FPV drone kills 33-year-old civic activist fighting on Ukraine's front line",
-  "headline": "🕯 На фронті загинув 33-річний громадський активіст Віталій Устименко",
-  "summary": "🕯 На фронті загинув 33-річний громадський активіст Віталій Устименко На передовій під час виконання бойового завдання загинув відомий одеський громадський діяч і військовослужбовець Віталій Устименко. Життя 33-річного захисника обірвалося внаслідок влучання російського FPV-дрона.",
-  "posted": true,
-  "link": "https://kyivindependent.com/russian-fpv-drone-kills-33-year-old-civic-activist-fighting-on-ukraines-front-line/",
-  "msg_id": 610
- },
- {
-  "t": 1798742890.808636,
-  "src": "Zelensky dismisses head of State Investigation Bureau",
-  "headline": "🇭🇷 🇺🇦 Зеленський звільнив очільника Державного бюро розслідувань",
-  "summary": "🇭🇷 🇺🇦 Зеленський звільнив очільника Державного бюро розслідувань Президент Володимир Зеленський 31 грудня звільнив голову Державного бюро розслідувань Олексія Сухачова у зв'язку із закінченням його п'ятирічного терміну повноважень.",
-  "posted": true,
-  "link": "https://kyivindependent.com/zelensky-dismisses-head-of-state-investigation-bureau/",
-  "msg_id": 611
- },
- {
-  "t": 1798744597.8269327,
-  "src": "Pourquoi Vladimir Poutine ménage la Finlande après le tir de missile dans son espace aérien",
-  "headline": "🇫🇮 Le Monde: Чому Путін утримується від ескалації з Фінляндією після інциденту з ракетою",
-  "summary": "🇫🇮 Le Monde: Чому Путін утримується від ескалації з Фінляндією після інциденту з ракетою Президент Росії Володимир Путін під час зустрічі з журналістами в Москві продемонстрував стриману позицію щодо Фінляндії після того, як російська ракета порушила повітряний простір цієї країни.",
-  "posted": true,
-  "link": "https://www.lemonde.fr/international/article/2026/12/31/pourquoi-vladimir-poutine-menage-la-finlande-apres-le-tir-de-missile-dans-son-espace-aerien_6827013_3210.html",
-  "msg_id": 612
- },
- {
   "t": 1798748171.8334637,
   "src": "Krieg gegen die Ukraine: Kyjiw wirft Russland massive Verstöße gegen Neujahrswaffenruhe vor",
   "headline": "(dup) Krieg gegen die Ukraine: Kyjiw wirft Russland massive Verstöße gegen Neujahrswaffenruhe vor",
@@ -298,5 +271,11 @@
   "posted": true,
   "link": "https://www.lemonde.fr/international/article/2027/01/02/l-ideal-universaliste-de-l-onu-ebranle-par-les-guerres-du-xxi-siecle_6827457_3210.html",
   "msg_id": 638
+ },
+ {
+  "t": 1798875080.8022656,
+  "src": "General Staff: Russia has lost 1,716,529 troops in Ukraine since Feb. 24, 2022",
+  "headline": "(dup) General Staff: Russia has lost 1,716,529 troops in Ukraine since Feb. 24, 2022",
+  "posted": false
  }
 ]
