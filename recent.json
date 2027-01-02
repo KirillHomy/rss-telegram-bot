@@ -1,11 +1,5 @@
 [
  {
-  "t": 1798737370.988987,
-  "src": "Charkiw: Russischer Drohnenangriff inmitten von Waffenruhe – ein Kind getötet",
-  "headline": "(dup) Charkiw: Russischer Drohnenangriff inmitten von Waffenruhe – ein Kind getötet",
-  "posted": false
- },
- {
   "t": 1798739210.5083442,
   "src": "Russian FPV drone kills 33-year-old civic activist fighting on Ukraine's front line",
   "headline": "🕯 На фронті загинув 33-річний громадський активіст Віталій Устименко",
@@ -295,5 +289,14 @@
   "src": "New Year passes without mass Russian attack, despite Moscow's 9,775 ceasefire violations, military says",
   "headline": "(dup) New Year passes without mass Russian attack, despite Moscow's 9,775 ceasefire violations, military says",
   "posted": false
+ },
+ {
+  "t": 1798868770.2295132,
+  "src": "L’idéal universaliste de l’ONU ébranlé par les guerres du XXIᵉ siècle",
+  "headline": "🌍 Універсалізм ООН під загрозою через війни XXI століття",
+  "summary": "🌍 Універсалізм ООН під загрозою через війни XXI століття Організація Об'єднаних Націй переживає найглибшу кризу за всю свою історію. Війни в Україні та Газі стали найяскравішими символами неефективності сучасного міжнародного права та глибокого розколу у світовій політиці.",
+  "posted": true,
+  "link": "https://www.lemonde.fr/international/article/2027/01/02/l-ideal-universaliste-de-l-onu-ebranle-par-les-guerres-du-xxi-siecle_6827457_3210.html",
+  "msg_id": 638
  }
 ]
