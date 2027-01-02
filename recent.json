@@ -1,41 +1,5 @@
 [
  {
-  "t": 1798714016.0575328,
-  "src": "The Year When Ukraine Went Back on the Offensive",
-  "headline": "🇺🇦 Сили оборони України повернулися до наступальних дій: деталі операції «Кит»",
-  "summary": "🇺🇦 Сили оборони України повернулися до наступальних дій: деталі операції «Кит» Українські військові відновили масштабні контрнаступальні операції на південно-східному напрямку. Зокрема, стало відомо про проведення спеціальної операції під кодовою назвою «Кит» (Operation Whale).",
-  "posted": true,
-  "link": "https://www.nytimes.com/2026/12/31/world/europe/ukraine-counteroffensive-operation-whale.html",
-  "msg_id": 603
- },
- {
-  "t": 1798714019.5752816,
-  "src": "Ukrainian forces regain more territory in 2026 than in previous 3 years altogether, commander-in-chief says",
-  "headline": "(dup) Ukrainian forces regain more territory in 2026 than in previous 3 years altogether, commander-in-chief says",
-  "posted": false
- },
- {
-  "t": 1798714023.1847048,
-  "src": "Ukraine returns 350 POWs from Russian captivity in 2nd stage of New Year's exchange",
-  "headline": "(dup) Ukraine returns 350 POWs from Russian captivity in 2nd stage of New Year's exchange",
-  "posted": false
- },
- {
-  "t": 1798715774.9983623,
-  "src": "Ukraine-Krieg: Größter Gefangenenaustausch abgeschlossen",
-  "headline": "(dup) Ukraine-Krieg: Größter Gefangenenaustausch abgeschlossen",
-  "posted": false
- },
- {
-  "t": 1798717442.8979516,
-  "src": "From Telegram to the kitchen table. That’s how manipulative narratives travel in Ukraine",
-  "headline": "📲 Як дезінформація з Telegram потрапляє в побутові розмови українців",
-  "summary": "📲 Як дезінформація з Telegram потрапляє в побутові розмови українців Як і більшість людей у світі, українці найчастіше отримують новини із соціальних мереж. Головною особливістю українського медіаполю є висока популярність платформи Telegram, відомої розгалуженою мережею анонімних каналів, які функціонують без жодного редакційного нагляду чи регулювання.",
-  "posted": true,
-  "link": "https://kyivindependent.com/from-telegram-to-the-kitchen-table-thats-how-manipulative-narratives-travel-in-ukraine/",
-  "msg_id": 604
- },
- {
   "t": 1798718515.3010054,
   "src": "Ukraine and Russia observe New Year's truce, despite Russian claims of violations",
   "headline": "(dup) Ukraine and Russia observe New Year's truce, despite Russian claims of violations",
@@ -379,5 +343,14 @@
   "src": "New Year truce between Russia and Ukraine ends",
   "headline": "(dup) New Year truce between Russia and Ukraine ends",
   "posted": false
+ },
+ {
+  "t": 1798848167.164621,
+  "src": "Trump announces new US strikes on Iran, threatens to destroy energy infrastructure",
+  "headline": "🚨 США оголосили про нові удари по Ірану та погрожують знищенням енергетичної інфраструктури",
+  "summary": "🚨 США оголосили про нові удари по Ірану та погрожують знищенням енергетичної інфраструктури 2 січня за місцевим часом іранські державні медіа повідомили про вибухи в Тегерані та кількох інших містах країни. Це сталося на тлі різкого загострення відносин та нових погроз з боку Вашингтона.",
+  "posted": true,
+  "link": "https://kyivindependent.com/trump-announces-new-us-strikes-on-iran-threatens-to-destroy-energy-infrastructure/",
+  "msg_id": 636
  }
 ]
